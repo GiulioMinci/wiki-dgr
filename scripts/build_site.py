@@ -93,22 +93,22 @@ def page(rel, key, title, body):
 
 HOME = r"""
 <h1>Siti e servizi digitali</h1>
-<p class="lead">Regole semplici per pubblicare un servizio nell’app UmbriaFacile, sul portale Accesso Unico, e per costruire i siti dell’amministrazione regionale.</p>
-<div class="banner">Bozza di lavoro. Le pagine accorciano e ordinano i testi, senza cambiarne il senso.</div>
+<p class="lead">Qui trovi le indicazioni per pubblicare un servizio su UmbriaFacile o Accesso Unico e per realizzare i siti dell’amministrazione regionale.</p>
+<div class="banner">Questa è una bozza di lavoro: i contenuti sono stati riordinati e semplificati, senza modificarne il significato.</div>
 <div class="cards">
   <a class="tile" href="umbria-facile/index.html"><strong>UmbriaFacile</strong><span>Come un servizio entra nell’app, chi lo valuta e chi lo pubblica.</span></a>
   <a class="tile" href="accesso-unico/index.html"><strong>Accesso Unico</strong><span>Come un servizio entra nel portale, tra scheda informativa e modulo.</span></a>
   <a class="tile" href="design/index.html"><strong>Design</strong><span>Cosa è obbligatorio nei siti: identità, menu, schede e card.</span></a>
 </div>
-<h2>Come sono divise</h2>
+<h2>Da dove iniziare</h2>
 <ul>
-  <li><a href="umbria-facile/index.html">UmbriaFacile</a> vale per l’app. Dice chi decide, con quali criteri e in quali passi si pubblica.</li>
-  <li><a href="accesso-unico/index.html">Accesso Unico</a> vale per il portale dei servizi. Distingue la scheda che spiega il servizio dal punto in cui il cittadino invia la pratica.</li>
-  <li><a href="design/index.html">Design</a> vale per i siti e, dove c’entra, per le interfacce dei servizi. Qui ci sono le regole e la libreria di schede e card.</li>
+  <li>Vai a <a href="umbria-facile/index.html">UmbriaFacile</a> per capire come proporre e pubblicare un servizio nell’app.</li>
+  <li>Vai a <a href="accesso-unico/index.html">Accesso Unico</a> per pubblicare un servizio nel portale e distinguere le informazioni dalla procedura online.</li>
+  <li>Vai a <a href="design/index.html">Design</a> per progettare siti e interfacce: trovi le regole comuni e i modelli di schede e card.</li>
 </ul>
-<p>Un servizio può comparire in più sezioni. La scheda che lo descrive sta nel <a href="design/schede/index.html#servizio">design</a>. Il modo in cui si pubblica sul portale sta nell’<a href="accesso-unico/index.html">Accesso Unico</a>. Il modo in cui entra in app sta in <a href="umbria-facile/index.html">UmbriaFacile</a>.</p>
-<h2>Parole usate nel design</h2>
-<p>Nel design ogni regola ha un peso.</p>
+<p>Le tre sezioni sono collegate. Per esempio, le regole di design spiegano come presentare un servizio; le sezioni Accesso Unico e UmbriaFacile spiegano come pubblicarlo nei rispettivi canali.</p>
+<h2>Come leggere le regole di design</h2>
+<p>Le etichette indicano quanto è vincolante ogni regola.</p>
 <ul>
   <li><span class="badge deve">Deve</span> è obbligatorio. Se manca, il sito non è conforme.</li>
   <li><span class="badge dovrebbe">Dovrebbe</span> è il modo consigliato. Ci si può discostare solo con una motivazione, senza toccare gli obblighi.</li>
@@ -120,11 +120,11 @@ HOME = r"""
 
 UF = r"""
 <h1>UmbriaFacile</h1>
-<p class="lead">UmbriaFacile è l’app della Regione per i servizi a cittadini e imprese. Un servizio nuovo, se va su un’app, entra qui.</p>
+<p class="lead">UmbriaFacile è l’app regionale che raccoglie i servizi digitali per cittadini e imprese.</p>
 <h2>A cosa serve</h2>
-<p>L’app riunisce i servizi interattivi in un’unica esperienza, pensata per il telefono, disponibile sempre. Le strutture della Giunta e le altre articolazioni non pubblicano app native proprie per i servizi al cittadino, salvo un motivo tecnico dimostrato. I servizi non rivolti al cittadino si valutano caso per caso.</p>
+<p>L’app offre un unico punto di accesso ai servizi interattivi, pensato prima di tutto per lo smartphone. Le strutture della Giunta e gli altri enti regionali non pubblicano app separate per i servizi al cittadino, a meno che non ci sia un vincolo tecnico documentato. Per gli altri servizi, la scelta viene valutata caso per caso.</p>
 <h2>A chi si applica</h2>
-<p>Alla Regione e all’amministrazione regionale allargata: agenzie, enti strumentali e altri organismi controllati dalla Regione, aziende sanitarie ed enti del servizio sanitario regionale. Restano fuori i siti dedicati solo a cultura e turismo.</p>
+<p>Queste indicazioni valgono per la Regione e per gli enti collegati: agenzie, enti strumentali, organismi controllati, aziende sanitarie ed enti del servizio sanitario regionale. Non riguardano i siti dedicati esclusivamente alla cultura o al turismo.</p>
 <h2>Chi fa cosa</h2>
 <div class="table-wrap">
 <table>
@@ -141,7 +141,7 @@ UF = r"""
 </table>
 </div>
 <h2>Comitato di valutazione</h2>
-<p>Valuta i servizi candidati, le priorità, e segue realizzazione, collaudo e pubblicazione. È composto almeno da:</p>
+<p>Il comitato decide quali servizi ammettere, assegna le priorità e segue il lavoro fino alla pubblicazione. Ne fanno parte almeno:</p>
 <ul>
   <li>RTD o un delegato, che coordina;</li>
   <li>PuntoZero, tramite il responsabile della commessa;</li>
@@ -149,29 +149,29 @@ UF = r"""
   <li>il servizio regionale della sicurezza informatica;</li>
   <li>il DPO della Regione.</li>
 </ul>
-<p>Il comitato raccoglie le esigenze, ammette i servizi e ne sorveglia il miglioramento una volta online.</p>
+<p>Dopo la pubblicazione, il comitato continua a seguire il servizio e gli interventi necessari per migliorarlo.</p>
 <h2>Criteri per entrare in app</h2>
 <ul>
   <li><strong>Niente app parallele.</strong> Il servizio al cittadino si integra in UmbriaFacile.</li>
-  <li><strong>Bisogno delle persone.</strong> Si parte dai servizi che interessano di più: quanti cittadini tocca, quante richieste arrivano già oggi, quali processi non sono ancora digitali, dove l’esperienza attuale è povera, se l’app è un aiuto vero per quel pubblico, se il servizio ha un rilievo anche nazionale.</li>
-  <li><strong>Costi e fattibilità.</strong> Si tengono insieme priorità per chi usa il servizio, complessità, tempi, sistemi di terze parti, costi di realizzazione e di esercizio, lavoro manuale che si riduce.</li>
+  <li><strong>Bisogno delle persone.</strong> Hanno la precedenza i servizi più utili e più richiesti. Si considerano il numero di persone coinvolte, le richieste già ricevute, i processi ancora analogici, i problemi dell’esperienza attuale e l’eventuale rilievo nazionale.</li>
+  <li><strong>Costi e fattibilità.</strong> Si valutano insieme utilità, complessità, tempi, dipendenze da sistemi esterni, costi di sviluppo e gestione e riduzione del lavoro manuale.</li>
   <li><strong>Architettura.</strong> Si preferiscono piattaforma, cloud e microservizi, in linea con UmbriaFacile.</li>
   <li><strong>Dati.</strong> Si verifica se i dati ci sono già, se sono di qualità, se esistono API, di chi sono e quali adempimenti servono.</li>
   <li><strong>Sicurezza e interoperabilità.</strong> Si guarda a autenticazione, pagamenti, protocollo, notifiche, back-office, privacy.</li>
   <li><strong>Inclusione.</strong> Il servizio è accessibile e rispetta i diritti digitali.</li>
 </ul>
-<p>Un’eccezione è possibile solo per un vincolo tecnico di un portale molto complesso, o per cultura e turismo. Va scritta in una relazione tecnica del comitato.</p>
-<p>Se i candidati sono molti, si ordina per: cittadini coinvolti, volume d’uso, tempo risparmiato, obblighi di legge, semplicità del processo, quanto è già digitale, costo, integrazioni già disponibili.</p>
+<p>Si può fare eccezione solo per portali con vincoli tecnici particolarmente complessi o per servizi culturali e turistici. Il comitato deve motivare la scelta in una relazione tecnica.</p>
+<p>Se le proposte sono molte, la priorità dipende dal numero di persone coinvolte, dall’uso previsto, dal tempo risparmiato, dagli obblighi di legge, dalla semplicità del processo, dal livello di digitalizzazione, dai costi e dalle integrazioni già disponibili.</p>
 <h2>I quattro passi</h2>
-<p>Li svolge il comitato. Poi si passa alla realizzazione.</p>
+<p>Prima di avviare lo sviluppo, il comitato verifica quattro aspetti.</p>
 <ol class="steps">
   <li>
     <h3>Conformità</h3>
-    <p>Si guardano gli aspetti amministrativi, economici e funzionali: responsabile del procedimento, titolare del dato, finanziamento e budget, sicurezza (per esempio se serve l’autenticazione). Chi propone il servizio presenta una relazione sulla privacy fin dalla progettazione.</p>
+    <p>Si chiariscono responsabilità, titolarità dei dati, finanziamento, budget e requisiti di sicurezza, compresa l’eventuale autenticazione. Chi propone il servizio presenta anche una relazione sulla privacy fin dalla progettazione.</p>
   </li>
   <li>
     <h3>Fattibilità tecnica</h3>
-    <p>Si verifica come il servizio entra nell’infrastruttura. Se i dati e le API esistono già e bastano, o se serve un livello intermedio. Le API nuove seguono gli standard nazionali e internazionali. Le API già presenti si controllano anche sulla sicurezza richiesta da UmbriaFacile.</p>
+    <p>Si definisce come integrare il servizio nell’infrastruttura: si verifica se dati e API sono già disponibili e adeguati o se serve un livello intermedio. Le nuove API seguono gli standard nazionali e internazionali; quelle esistenti devono rispettare anche i requisiti di sicurezza di UmbriaFacile.</p>
   </li>
   <li>
     <h3>Esperienza d’uso</h3>
@@ -187,34 +187,34 @@ UF = r"""
 <p>PuntoZero prepara un piano operativo con le specifiche, i deliverable (compreso il codice sorgente e l’aggiornamento sul repository regionale), le professionalità e i costi di gestione a regime. Il piano resta allineato a quanto deciso nei quattro passi.</p>
 <p>Per definire il fabbisogno e arrivare all’offerta, la struttura è affiancata dall’Ufficio dell’RTD.</p>
 <h2>Collaudo</h2>
-<p>Prima del pubblico, il servizio si prova in pre-produzione. La struttura verifica che il processo sia giusto. Un referente tecnico del comitato verifica il resto.</p>
+<p>Prima della pubblicazione, il servizio viene provato in un ambiente di pre-produzione. La struttura responsabile controlla il processo; un referente tecnico del comitato verifica gli aspetti tecnici e di design.</p>
 <ul>
   <li>L’esperienza d’uso rispetta le linee guida AgID, l’accessibilità, Prossima, il design system .italia, e quanto approvato al passo 3.</li>
   <li>Cybersicurezza e DPO validano protezione e trattamento dei dati.</li>
 </ul>
 <h2>Pubblicazione</h2>
-<p>Dopo l’ok formale del servizio referente, solo PuntoZero integra il servizio nell’app e invia l’aggiornamento ad App Store e Play Store. I tempi di disponibilità dipendono dalla revisione degli store.</p>
+<p>Dopo l’approvazione formale della struttura responsabile, PuntoZero integra il servizio nell’app e invia l’aggiornamento ad App Store e Play Store. La data di pubblicazione dipende anche dai tempi di revisione degli store.</p>
 <h2>Quando è online</h2>
-<p>La struttura owner resta responsabile del servizio, dei dati e dell’ufficio competente. Piattaforma, rete e sicurezza restano a PuntoZero e ai servizi ICT. Va tenuta attiva la raccolta di segnalazioni e malfunzionamenti, con una presa in carico rapida.</p>
+<p>La struttura responsabile continua a occuparsi del servizio, dei dati e delle informazioni pubblicate. PuntoZero e i servizi ICT gestiscono piattaforma, rete e sicurezza. Deve inoltre essere sempre disponibile un canale per segnalare problemi e malfunzionamenti, con tempi di risposta adeguati.</p>
 """
 
 AU = r"""
 <h1>Accesso Unico</h1>
-<p class="lead">L’Accesso Unico è il portale da cui cittadini e imprese conoscono i servizi della Regione e delle sue articolazioni e, quando è previsto, inviano la pratica.</p>
-<p>L’indirizzo è <a href="https://accessounico.regione.umbria.it/">accessounico.regione.umbria.it</a>. Il portale è il riferimento anche per i siti, che non devono riscrivere per conto proprio le schede già presenti nel catalogo.</p>
+<p class="lead">Accesso Unico è il portale dove cittadini e imprese trovano i servizi regionali e, quando possibile, presentano le pratiche online.</p>
+<p>Il portale è disponibile su <a href="https://accessounico.regione.umbria.it/">accessounico.regione.umbria.it</a>. Le schede già presenti nel catalogo non vanno duplicate negli altri siti: è sufficiente collegarle.</p>
 <h2>A chi si applica</h2>
-<p>Alla Regione, alle agenzie e agli enti strumentali, agli altri organismi controllati dalla Regione, alle aziende sanitarie e agli enti del servizio sanitario regionale.</p>
-<p>Si applica anche, nel rispetto della loro autonomia, a enti locali, consorzi e associazioni, alle loro agenzie, ai concessionari di servizi pubblici e ai privati che svolgono attività di pubblico interesse nelle materie regionali. Il Consiglio regionale applica questi principi nella propria autonomia.</p>
+<p>Le indicazioni valgono per la Regione, le agenzie, gli enti strumentali, gli organismi controllati, le aziende sanitarie e gli enti del servizio sanitario regionale.</p>
+<p>Nel rispetto della loro autonomia, valgono anche per enti locali, consorzi e associazioni, per le loro agenzie, per i concessionari di servizi pubblici e per i privati che svolgono attività di interesse pubblico nelle materie regionali. Il Consiglio regionale le applica secondo la propria autonomia.</p>
 <p>Restano fuori, come eccezione da motivare, i siti dedicati solo a cultura e turismo.</p>
 <h2>Com’è fatto un servizio</h2>
-<p>Ogni servizio ha due pezzi, da non mescolare.</p>
+<p>Ogni servizio è composto da una parte informativa e, quando prevista, da una procedura online.</p>
 <h3>Scheda informativa</h3>
-<p>È uguale per tutti i servizi esposti: cos’è, la norma, l’ufficio competente, i tempi, marche da bollo o quote. La prepara l’Ufficio dell’RTD con le informazioni dell’ufficio competente, anche se la pratica non si invia dal portale. I campi di questa scheda sono quelli della <a href="../design/schede/index.html#servizio">tipologia Servizio</a>.</p>
+<p>Spiega che cos’è il servizio, quali norme lo regolano, qual è l’ufficio competente, quali sono i tempi e gli eventuali costi. La prepara l’Ufficio dell’RTD insieme all’ufficio competente, anche quando la pratica viene presentata altrove. I campi da usare sono quelli della <a href="../design/schede/index.html#servizio">tipologia Servizio</a>.</p>
 <h3>Servizio digitale</h3>
-<p>È il punto in cui si compila e si invia. Le strade sono due.</p>
+<p>È la procedura con cui si compila e si invia la pratica. Può funzionare in due modi.</p>
 <ol>
-  <li><strong>Sportello dell’Accesso Unico.</strong> Per istanze non troppo complesse: modulo, allegati, bollo o quote. Il cittadino compila un PDF a schermo e non esce dal portale. C’è un’area riservata con le pratiche presentate. Non c’è un back-office strutturato per l’istruttoria.</li>
-  <li><strong>Rinvio a un altro portale.</strong> Se l’istruttoria è complessa o esiste già un gestionale (per esempio SUAPE, o altri portali di settore), la scheda informativa linka quel portale.</li>
+  <li><strong>Sportello di Accesso Unico.</strong> È adatto alle richieste più semplici, con modulo, allegati ed eventuali pagamenti. La persona compila il PDF senza uscire dal portale e ritrova le pratiche inviate nell’area riservata. Lo sportello non comprende un sistema completo per gestire l’istruttoria.</li>
+  <li><strong>Collegamento a un altro portale.</strong> Se l’istruttoria è complessa o se esiste già un gestionale, come SUAPE o un portale di settore, la scheda rimanda direttamente a quel sistema.</li>
 </ol>
 <h2>Chi fa cosa</h2>
 <div class="table-wrap">
@@ -231,17 +231,17 @@ AU = r"""
 </table>
 </div>
 <h2>Chi valuta i nuovi servizi</h2>
-<p>Tutti i servizi della Regione e delle articolazioni possono candidarsi. La valutazione è di un gruppo con almeno:</p>
+<p>Qualsiasi servizio della Regione o degli enti collegati può essere proposto. A valutarlo è un gruppo composto almeno da:</p>
 <ul>
   <li>RTD o un delegato;</li>
   <li>un rappresentante della data governance;</li>
   <li>il DPO, per la parte nativa.</li>
 </ul>
-<p>Il gruppo raccoglie le esigenze, stabilisce le priorità e segue il servizio anche dopo la pubblicazione.</p>
+<p>Il gruppo esamina le richieste, stabilisce le priorità e continua a seguire il servizio dopo la pubblicazione.</p>
 <h2>Criteri</h2>
 <ul>
-  <li><strong>Bisogno delle persone.</strong> Gli stessi segnali dell’app: quanti cittadini, quante richieste già oggi, processi ancora cartacei, esperienze digitali deboli, utilità per fasce specifiche, rilievo nazionale.</li>
-  <li><strong>Back-office.</strong> Se l’istruttoria è obbligatoria, si valuta prima se basta una piattaforma già presente e solo dopo se serve un back-office nuovo collegato allo sportello. In ogni caso l’ufficio scrive un business case, indica i fondi e segue l’inserimento nel Piano digitale regionale triennale.</li>
+  <li><strong>Bisogno delle persone.</strong> Si considerano il numero di persone coinvolte, le richieste già ricevute, i processi ancora cartacei, i limiti dei servizi digitali esistenti, l’utilità per pubblici specifici e l’eventuale rilievo nazionale.</li>
+  <li><strong>Gestione dell’istruttoria.</strong> Quando serve un’istruttoria, si verifica prima se può bastare una piattaforma esistente. Solo in seguito si valuta un nuovo sistema collegato allo sportello. L’ufficio prepara comunque un’analisi di costi e benefici, individua i fondi e segue l’inserimento nel Piano digitale regionale triennale.</li>
   <li><strong>Costi e fattibilità.</strong> Priorità per chi usa il servizio, complessità, tempi, terze parti, costi di realizzazione e di esercizio.</li>
   <li><strong>Eccezioni.</strong> Solo per un vincolo tecnico di un portale molto complesso, o per cultura e turismo, con relazione tecnica.</li>
 </ul>
@@ -257,7 +257,7 @@ AU = r"""
   </li>
   <li>
     <h3>Accordi</h3>
-    <p>Privacy e costi. Entro due mesi dalla messa in produzione.</p>
+    <p>Si definiscono responsabilità, adempimenti sulla privacy e ripartizione dei costi. Gli accordi vanno conclusi entro due mesi dalla messa in produzione.</p>
   </li>
 </ol>
 <p>A differenza dell’app, qui non c’è un passo separato di disegno dell’interfaccia. La scheda e il modulo seguono comunque le <a href="../design/schede/index.html#servizio">regole di design del servizio</a>.</p>
@@ -269,22 +269,22 @@ AU = r"""
 </ol>
 <p>Il percorso è coordinato dall’Ufficio dell’RTD, che supporta l’ufficio anche verso il fornitore.</p>
 <h2>Collaudo e uscita</h2>
-<p>Prima del pubblico si verifica, anche in momenti diversi:</p>
+<p>Prima della pubblicazione si verifica, anche in momenti diversi:</p>
 <ul>
   <li>che la scheda informativa sia completa e corretta;</li>
   <li>che il modulo nativo sia completo e corretto, oppure che il link al portale esterno sia quello giusto.</li>
 </ul>
-<p>La prova avviene in pre-produzione. Dopo l’ok dell’ufficio competente, pubblica solo l’Ufficio dell’RTD, con il fornitore. Le singole strutture non mettono online da sole.</p>
+<p>Il collaudo si svolge in pre-produzione. Dopo l’approvazione dell’ufficio competente, la pubblicazione viene eseguita dall’Ufficio dell’RTD insieme al fornitore. Le singole strutture non possono pubblicare in autonomia.</p>
 <h2>Quando è online</h2>
-<p>L’Ufficio dell’RTD tiene la gestione operativa e amministrativa del portale. Il trattamento dei dati resta alla struttura owner. Il fornitore garantisce continuità, sicurezza e collegamenti con l’esterno. Le segnalazioni degli utenti vanno raccolte e prese in carico in tempi rapidi.</p>
+<p>L’Ufficio dell’RTD gestisce il portale sul piano operativo e amministrativo. La struttura responsabile continua a occuparsi del trattamento dei dati, mentre il fornitore garantisce continuità, sicurezza e collegamenti con i sistemi esterni. Le segnalazioni degli utenti devono essere raccolte e gestite in tempi adeguati.</p>
 """
 
 REGOLE = r"""
 <h1>Regole di design</h1>
-<p class="lead">I siti e i servizi digitali condividono un modello chiamato Prossima: una declinazione del design system .italia per la Regione Umbria e per l’amministrazione regionale allargata.</p>
-<p>Queste pagine dicono cosa è obbligatorio e come si riconoscono contenuti e card. Il disegno dell’interfaccia segue le <a href="https://designers.italia.it/">linee guida di design AgID</a> e il <a href="https://designers.italia.it/design-system/componenti/">design system .italia</a>. Per ciò che qui non è descritto, si usano quei riferimenti.</p>
+<p class="lead">Prossima è il modello di design per i siti e i servizi digitali della Regione Umbria e degli enti collegati. Nasce dal design system .italia.</p>
+<p>In questa sezione trovi gli elementi obbligatori e le regole per organizzare contenuti e card. Per tutto ciò che non è specificato qui, valgono le <a href="https://designers.italia.it/">linee guida di design AgID</a> e il <a href="https://designers.italia.it/design-system/componenti/">design system .italia</a>.</p>
 <h2>A chi si applica</h2>
-<p>A Regione, agenzie, enti strumentali e altri organismi controllati, aziende sanitarie ed enti del servizio sanitario regionale. Oggetto: siti istituzionali, siti tematici, portali di servizio, siti di progetto, di evento o di campagna, e gli altri siti e servizi usati da cittadini, imprese e pubbliche amministrazioni.</p>
+<p>Le regole valgono per la Regione, le agenzie, gli enti strumentali, gli organismi controllati, le aziende sanitarie e gli enti del servizio sanitario regionale. Riguardano siti istituzionali e tematici, portali di servizio, siti di progetto, evento o campagna e, più in generale, i servizi digitali rivolti a cittadini, imprese e pubbliche amministrazioni.</p>
 <ul>
   <li>Intranet, gestionali e strumenti per utenti interni: identità, architettura dell’informazione e componenti solo per le parti che servono davvero.</li>
   <li>App native: identità, accessibilità, usabilità e coerenza dell’esperienza. Menu e componenti pensati per i siti non si copiano sull’app. Il percorso di pubblicazione è in <a href="../umbria-facile/index.html">UmbriaFacile</a>.</li>
@@ -292,8 +292,8 @@ REGOLE = r"""
   <li>Restano sempre accessibilità, sicurezza, protezione dei dati e interoperabilità, quando la legge li chiede.</li>
 </ul>
 <h2>Sito tematico e portale di servizio</h2>
-<p><strong>Sito tematico.</strong> Comunica un tema, un programma o un ambito: notizie, eventi, documenti, approfondimenti. Non è la sede in cui si presenta un’istanza. Per quello rimanda all’Accesso Unico o a un portale di servizio.</p>
-<p><strong>Portale di servizio.</strong> Fa fare un’operazione: istanza, procedimento, autenticazione, prenotazione, pagamento, consultazione di un fascicolo. È un portale di servizio anche un sito tematico che aggrega più funzioni operative. Conta la funzione principale, non il nome.</p>
+<p><strong>Sito tematico.</strong> Raccoglie notizie, eventi, documenti e approfondimenti su un tema o un programma. Non serve a presentare una pratica: per farlo rimanda ad Accesso Unico o a un portale di servizio.</p>
+<p><strong>Portale di servizio.</strong> Permette di svolgere operazioni come presentare una pratica, autenticarsi, prenotare, pagare o consultare un fascicolo. Anche un sito tematico diventa un portale di servizio se offre soprattutto funzioni operative: conta ciò che permette di fare, non il nome.</p>
 <p>In entrambi i casi gli obblighi di questa sezione restano.</p>
 <h2>Cosa è obbligatorio</h2>
 <ul>
@@ -313,9 +313,9 @@ REGOLE = r"""
   <li><span class="badge dovrebbe">Dovrebbe</span> descrivere i servizi con il profilo nazionale CPSV-AP_IT. Diventa obbligatorio solo quando una specifica tecnica di interoperabilità lo impone;</li>
   <li><span class="badge dovrebbe">Dovrebbe</span> puntare all’<a href="../accesso-unico/index.html">Accesso Unico</a> invece di duplicare le schede servizio.</li>
 </ul>
-<p><span class="badge puo">Può</span> aggiungere altri componenti del design system .italia, se servono e se gli obblighi restano intatti. <span class="badge no">Non deve</span> avere un indirizzo fuori regola, né un design fuori dall’identità, salvo i passaggi transitori scritti nelle regole sui domini.</p>
+<p>Si <span class="badge puo">possono</span> aggiungere altri componenti del design system .italia, purché gli obblighi restino rispettati. Il sito <span class="badge no">non deve</span> usare un indirizzo o un’identità visiva non conformi, salvo i periodi transitori previsti per i domini.</p>
 <h2>Tecnologia</h2>
-<p>Non è imposto un CMS, un framework o un linguaggio. Conta il risultato: informazioni, comportamento, semantica, accessibilità. Il tema WordPress pubblicato dalla Regione è un aiuto, non un obbligo: <a href="https://github.com/RegioneUmbria-RCB/design-umbria-prossima-wordpress-theme">design-umbria-prossima-wordpress-theme</a>.</p>
+<p>Non è obbligatorio usare un CMS, un framework o un linguaggio specifico. Contano il risultato, la struttura delle informazioni e l’accessibilità. La Regione mette a disposizione un <a href="https://github.com/RegioneUmbria-RCB/design-umbria-prossima-wordpress-theme">tema WordPress</a>, ma il suo uso è facoltativo.</p>
 <p>Per i servizi che entrano in UmbriaFacile o nell’Accesso Unico restano i vincoli tecnici di quelle sezioni (piattaforma, API, fornitore, store).</p>
 <h2>Dominio</h2>
 <p>Un sito nuovo usa un nome del tipo <code>nome.regione.umbria.it</code>: lettere minuscole, cifre, trattini. Il nome è breve, chiaro e stabile. Esempi: <code>arpa.regione.umbria.it</code>, <code>usl2.regione.umbria.it</code>, <code>umbriafacile.regione.umbria.it</code>.</p>
@@ -325,7 +325,7 @@ REGOLE = r"""
 <p>Usare un componente «già accessibile» non basta: si verifica il sito vero. In particolare: contrasto, struttura semantica, uso da tastiera, focus visibile, tecnologie assistive, alternative testuali, etichette dei moduli, messaggi di errore comprensibili, testo che si può ingrandire, documenti accessibili.</p>
 <p>Vanno pubblicati, quando la legge lo chiede, la dichiarazione di accessibilità e un modo per segnalare i problemi. Una lettura vocale aggiuntiva può esserci, ma non sostituisce questi requisiti.</p>
 <h2>Responsive</h2>
-<p>Desktop, tablet e telefono. L’adattamento <span class="badge no">non deve</span> far sparire contenuti, funzioni o relazioni essenziali. Gerarchia, leggibilità e operabilità restano. Testo ridimensionabile, contenuti che si riordinano, orientamento dello schermo libero.</p>
+<p>Il sito deve funzionare su computer, tablet e smartphone. Nel passaggio da uno schermo all’altro <span class="badge no">non devono</span> scomparire contenuti o funzioni essenziali. Il testo resta ridimensionabile, i contenuti si riordinano correttamente e l’interfaccia funziona in entrambi gli orientamenti dello schermo.</p>
 <h2>Servizi e fonti</h2>
 <p>Le informazioni seguono standard aperti e vocabolari condivisi. Per i servizi pubblici il riferimento è il profilo CPSV-AP_IT.</p>
 <p>Se un dato vive già in una fonte regionale, si integra quella fonte. Vale in particolare per:</p>
@@ -341,7 +341,7 @@ REGOLE = r"""
 
 IDENTITA = r"""
 <h1>Identità e header</h1>
-<p class="lead">Il sito si riconosce dal colore, dal carattere e, subito, da chi ne è il titolare.</p>
+<p class="lead">L’identità visiva deve rendere subito riconoscibile il sito e l’ente che lo gestisce.</p>
 <h2>Colori</h2>
 <p><span class="badge dovrebbe">Dovrebbe</span> usare la palette regionale. Un’altra palette, se serve all’identità del soggetto, va motivata e valutata dall’Ufficio dell’RTD. Contrasto e riconoscibilità dei segni istituzionali restano obbligatori comunque.</p>
 <ul class="swatches">
@@ -375,7 +375,7 @@ IDENTITA = r"""
   </div>
   <div class="menu"><span>Amministrazione</span><span>Novità</span><span>Servizi</span><span>Documenti e dati</span><span>Argomenti</span></div>
 </div>
-<p>Lo schema qui sopra è un promemoria, non un layout da copiare.</p>
+<p>Lo schema mostra solo l’ordine degli elementi: non è un layout da riprodurre alla lettera.</p>
 <p>Il nome <span class="badge deve">deve</span> essere disponibile anche per chi usa una tecnologia assistiva:</p>
 <ul>
   <li>alternativa testuale con il nome del soggetto;</li>
@@ -415,7 +415,7 @@ IDENTITA = r"""
 
 NAVIGAZIONE = r"""
 <h1>Pagine e menu</h1>
-<p class="lead">Il menu consigliato è quello dei siti istituzionali pubblici. Le schede e le card restano obbligatorie anche se il menu cambia.</p>
+<p class="lead">Il menu aiuta le persone a trovare ciò che cercano. Può cambiare in base al sito, mentre schede e card seguono sempre le regole comuni.</p>
 <h2>Cinque voci</h2>
 <p>Per i siti istituzionali il menu principale <span class="badge dovrebbe">dovrebbe</span> essere:</p>
 <ol>
@@ -425,17 +425,17 @@ NAVIGAZIONE = r"""
   <li><strong>Documenti e dati</strong> — documenti pubblici e, se ci sono, dati, cercabili per tipo e per argomento.</li>
   <li><strong>Argomenti</strong> — i temi del soggetto. I Focus, se ci sono, raccolgono programmi trasversali.</li>
 </ol>
-<p>Siti tematici, portali di servizio e altri canali costruiscono il menu sulla propria funzione, tenendo riconoscibili sezioni e tipologie del modello regionale.</p>
-<p>Si <span class="badge puo">possono</span> aggiungere voci o toglierne di non pertinenti. Un ente specialistico può non avere «Argomenti», o aggiungere una voce sulle sue funzioni. Un organismo senza un proprio catalogo servizi rimanda all’Accesso Unico.</p>
+<p>Nei siti tematici e nei portali di servizio, il menu può adattarsi alle funzioni offerte. Le sezioni e le tipologie del modello regionale devono però restare riconoscibili.</p>
+<p>Si <span class="badge puo">possono</span> aggiungere voci o eliminare quelle non pertinenti. Un ente specialistico, per esempio, può rinunciare ad «Argomenti» o aggiungere una voce dedicata alle proprie funzioni. Se non ha un catalogo dei servizi, rimanda ad Accesso Unico.</p>
 <p>Lo scostamento <span class="badge no">non può</span> toccare identità, card, tipologie, accessibilità e reperibilità.</p>
 <p>Il menu <span class="badge no">non deve</span> copiare l’organigramma interno. Si parte da cosa le persone cercano e da cosa devono fare.</p>
 <h2>Argomenti e Focus</h2>
-<p>Gli argomenti classificano. I Focus aggregano un’iniziativa o un programma che attraversa più temi. Il loro uso è <span class="badge dovrebbe">Dovrebbe</span>. Un soggetto piccolo <span class="badge puo">può</span> usare una classificazione più corta, ma con le tipologie e le card previste.</p>
-<p>Una pagina di argomento, se esiste, presenta il tema e poi solo i blocchi che hanno contenuti: novità, documenti, servizi (con rinvio all’Accesso Unico), progetti, organizzazione, siti ed enti collegati, bandi. I blocchi vuoti non si mostrano. Stesse card usate nel resto del sito.</p>
+<p>Gli argomenti servono a classificare i contenuti. I Focus raccolgono invece iniziative o programmi che attraversano più temi. Il loro uso è <span class="badge dovrebbe">consigliato</span>. Un ente piccolo <span class="badge puo">può</span> adottare una classificazione più semplice, mantenendo le tipologie e le card previste.</p>
+<p>La pagina di un argomento presenta il tema e mostra solo le sezioni che contengono informazioni: novità, documenti, servizi, progetti, organizzazione, siti ed enti collegati, bandi. Le sezioni vuote non compaiono e le card restano le stesse usate nel resto del sito.</p>
 <p>I campi delle card di argomento e focus sono nella <a href="../schede/index.html#argomenti">libreria schede</a>.</p>
 <h2>Homepage</h2>
-<p>Orienta. Non è l’unica porta: si arriva anche da un motore di ricerca, da un link, da una pagina interna. Non esiste una homepage obbligatoria. La composizione segue la funzione del sito e può cambiare nel tempo.</p>
-<p>Di solito offre: le voci di menu, la ricerca, i contenuti di attualità e, se c’entrano, notizie, eventi, campagne, temi e servizi. Si scelgono in base ai bisogni delle persone, agli obblighi di pubblicazione e a cosa dicono ricerca e dati d’uso. Identità, tipologie, card e accessibilità restano.</p>
+<p>La homepage orienta, ma non è l’unico punto di ingresso: molte persone arrivano da un motore di ricerca, da un link o da una pagina interna. Non esiste quindi un modello unico. La composizione dipende dalla funzione del sito e può cambiare nel tempo.</p>
+<p>Di solito contiene il menu, la ricerca e una selezione di notizie, eventi, campagne, temi o servizi. La scelta dipende dai bisogni delle persone, dagli obblighi di pubblicazione e dai dati di utilizzo. Restano sempre valide le regole su identità, tipologie, card e accessibilità.</p>
 <h2>Ricerca in evidenza</h2>
 <p>La homepage <span class="badge puo">può</span> mettere in primo piano un campo di ricerca, con un’immagine o con una forma grafica coerente con l’identità. La ricerca è la funzione: si usa anche senza l’immagine. Immagine e animazioni <span class="badge no">non devono</span> spostare il campo, coprire il testo o ignorare chi preferisce meno movimento.</p>
 <p>I risultati di una ricerca su più fonti indicano il tipo di contenuto e portano alla fonte. I suggerimenti, se ci sono, restano accessibili e coerenti con le tipologie.</p>
@@ -446,10 +446,10 @@ NAVIGAZIONE = r"""
 
 SCHEDE = r"""
 <h1>Schede e card</h1>
-<p class="lead">Ogni contenuto ha un tipo. Il tipo dice quali informazioni ci sono nella scheda e quali, in breve, nella card. Le card sono il modo comune per elencare i contenuti.</p>
-<p>Significato, gerarchia e presenza dei campi <span class="badge deve">devono</span> restare, sia in scheda sia in card, quando il campo c’entra con quel contenuto. Un campo vuoto perché non pertinente non si mostra. Non è obbligatorio un nome tecnico uguale nel database: conta il significato.</p>
+<p class="lead">Ogni tipo di contenuto ha una scheda completa e una card sintetica, usata negli elenchi e nelle pagine di raccolta.</p>
+<p>Quando un campo è pertinente, <span class="badge deve">devono</span> restare invariati il suo significato, la sua importanza e la sua presenza nella scheda o nella card. I campi non pertinenti non si mostrano. Nel database possono avere nomi tecnici diversi: ciò che conta è il significato.</p>
 <p>Le card dello stesso tipo, nello stesso sito, <span class="badge deve">devono</span> somigliarsi. Lo stile Bootstrap Italia <span class="badge dovrebbe">dovrebbe</span> essere quello di riferimento. Altre tipologie non elencate qui, compresi i dataset, seguono i modelli nazionali.</p>
-<p>In tutte le schede, quando servono: titolo, descrizione breve, breadcrumb, indice, argomenti, data di aggiornamento, «A cura di».</p>
+<p>Tutte le schede includono, quando servono, titolo, descrizione breve, breadcrumb, indice, argomenti, data di aggiornamento e indicazione «A cura di».</p>
 <nav class="toc" aria-label="Tipologie">
   <a href="#novita">Novità</a>
   <a href="#evento">Evento</a>
@@ -684,7 +684,7 @@ SCHEDE = r"""
 
 CONFORMITA = r"""
 <h1>Verifica e nulla osta</h1>
-<p class="lead">Chi pubblica un sito nuovo, o lo rifà in modo sostanziale, chiede il nulla osta all’Ufficio dell’RTD prima della messa in esercizio.</p>
+<p class="lead">Prima di pubblicare un sito nuovo o un rifacimento sostanziale, occorre ottenere il nulla osta dell’Ufficio dell’RTD.</p>
 <h2>Chi tiene il modello</h2>
 <div class="table-wrap">
 <table>
@@ -700,15 +700,15 @@ CONFORMITA = r"""
   </tbody>
 </table>
 </div>
-<p>Affidare i lavori a un fornitore non sposta la responsabilità del titolare. Le regole di design sono vincolanti anche per chi progetta o sviluppa su incarico.</p>
-<p>Il nulla osta riguarda solo la conformità di design. Non sostituisce privacy, sicurezza, trasparenza e le verifiche previste per <a href="../../umbria-facile/index.html">UmbriaFacile</a> e per l’<a href="../../accesso-unico/index.html">Accesso Unico</a>.</p>
+<p>Il titolare resta responsabile anche quando affida il lavoro a un fornitore. Chi progetta o sviluppa il sito deve quindi rispettare le stesse regole di design.</p>
+<p>Il nulla osta verifica soltanto la conformità del design. Non sostituisce i controlli su privacy, sicurezza e trasparenza, né quelli previsti per <a href="../../umbria-facile/index.html">UmbriaFacile</a> e <a href="../../accesso-unico/index.html">Accesso Unico</a>.</p>
 <h2>Quando si chiede</h2>
 <ul>
-  <li>sito nuovo, prima della prima messa in esercizio;</li>
-  <li>aggiornamento sostanziale: cambio di template, restyling, rifacimento di header, menu o homepage, o un altro intervento strutturale su interfaccia, piattaforma, architettura o identità;</li>
-  <li>sostituzione del sito. In dismissione o migrazione restano gli obblighi di conservazione.</li>
+  <li>prima di pubblicare un sito nuovo;</li>
+  <li>dopo un aggiornamento sostanziale, come il cambio di template, il restyling di header, menu o homepage oppure un intervento strutturale su interfaccia, piattaforma, architettura o identità;</li>
+  <li>quando si sostituisce un sito. Durante la dismissione o la migrazione restano validi gli obblighi di conservazione.</li>
 </ul>
-<p>La manutenzione conservativa, che non cambia identità, card o tipologie, non richiede la scheda né il nulla osta. Se però si toccano elementi obbligatori, la conformità resta dovuta.</p>
+<p>La manutenzione ordinaria, se non modifica identità, card o tipologie, non richiede né la scheda né il nulla osta. Gli elementi obbligatori devono comunque restare conformi.</p>
 <p>Per un servizio che entra in app o nell’Accesso Unico, il controllo di design avviene nel collaudo di quel canale. Una scheda di verifica a parte non serve se l’interfaccia non cambia in modo sostanziale rispetto a un modello già verificato. Si guardano interfaccia, identità, card, tipologie, accessibilità, usabilità e, se c’entra, interoperabilità.</p>
 <h2>Come funziona</h2>
 <ol class="steps">
@@ -726,9 +726,9 @@ CONFORMITA = r"""
   </li>
 </ol>
 <h2>Cosa contiene la scheda</h2>
-<p>Identificazione: soggetto, nome del sito, URL previsto, URL di prova se c’è, tipo di sito, referente, struttura responsabile, data, data prevista di esercizio.</p>
-<p>Tipo di intervento: nuovo, aggiornamento sostanziale, sostituzione, oppure manutenzione conservativa.</p>
-<p>Poi la checklist. «Sì», «No» o «Non pertinente».</p>
+<p>La prima parte identifica il progetto: soggetto, nome e tipo di sito, URL definitivo e di prova, referente, struttura responsabile e data prevista di pubblicazione.</p>
+<p>Va poi indicato il tipo di intervento: nuovo sito, aggiornamento sostanziale, sostituzione o manutenzione ordinaria.</p>
+<p>La checklist si compila scegliendo «Sì», «No» o «Non pertinente» per ogni voce.</p>
 <h3>Obblighi</h3>
 <ul>
   <li>contrasti WCAG 2.1 A e AA;</li>
@@ -758,11 +758,11 @@ CONFORMITA = r"""
 </ul>
 <p>Firma l’RTD o il referente del soggetto. L’istruttoria (protocollo, esito, prescrizioni) è compilata dall’Ufficio dell’RTD.</p>
 <h2>Siti già online</h2>
-<p>Un sito nuovo nasce già conforme. Quelli esistenti si adeguano negli interventi di razionalizzazione e, in ogni caso, a un aggiornamento sostanziale, a un rifacimento o a una sostituzione. Gli obblighi che vengono direttamente dalla legge non aspettano il rifacimento.</p>
+<p>Un sito nuovo deve essere conforme fin dalla pubblicazione. I siti esistenti si adeguano in occasione di un intervento di razionalizzazione, di un aggiornamento sostanziale, di un rifacimento o di una sostituzione. Gli obblighi previsti direttamente dalla legge, invece, si applicano subito.</p>
 <h2>In un affidamento</h2>
-<p>Chi progetta, sviluppa, rifà o fa manutenzione evolutiva di un sito applica questi obblighi. Il committente li richiama nel capitolato o nel contratto. Il fornitore lavora sulla versione delle regole vigente al momento del bando o dell’avvio dell’affidamento.</p>
+<p>Le regole valgono anche per chi progetta, sviluppa o aggiorna il sito su incarico. Il committente le inserisce nel capitolato o nel contratto; il fornitore applica la versione in vigore al momento del bando o dell’affidamento.</p>
 <p>In sintesi il fornitore garantisce: contrasti, Titillium Web, header e barra «Regione Umbria», tipologie e card, responsive, dominio <code>*.regione.umbria.it</code> per i siti nuovi (salvo diversa indicazione motivata), coerenza con i servizi regionali, accessibilità WCAG 2.1 A e AA verificata sul sito vero.</p>
-<p>Non gli si impone uno strumento. Il tema WordPress regionale resta facoltativo. I contenuti editoriali, la dichiarazione di accessibilità e le segnalazioni degli utenti restano al committente, salvo un accordo scritto diverso.</p>
+<p>Il fornitore può scegliere gli strumenti di sviluppo: il tema WordPress regionale resta facoltativo. Salvo accordi scritti diversi, il committente continua a gestire i contenuti editoriali, la dichiarazione di accessibilità e le segnalazioni degli utenti.</p>
 <p>A collaudo si consegna la documentazione (interfaccia, elenco tipologie, report di accessibilità, manuali, codice e asset) e si collabora alla scheda di verifica. La messa in esercizio, quando il nulla osta è richiesto, avviene solo dopo il rilascio. Le difformità si correggono a cura del fornitore. Sono difformità rilevanti: omettere un obbligo, togliere campi obbligatori, mancare l’accessibilità dichiarata.</p>
 <p>Un subappalto non alleggerisce questi obblighi. Un aggiornamento successivo delle regole non riscrive da solo i contratti già firmati, ferma la legge e ferma la manutenzione pluriennale, dove l’adeguamento si può prevedere.</p>
 <p>Formula utile nel contratto: la conformità agli elementi obbligatori di design è requisito di accettazione della prestazione.</p>
