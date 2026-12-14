@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Esempi di siti — Siti e servizi digitali</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css?v=4">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="top">
+    <div class="brands">
+      <a class="mark" href="../../index.html"><img class="regione" src="../../img/regione-umbria.png" alt="Regione Umbria, Giunta regionale"></a>
+      <a class="mark" href="../../index.html"><img class="agenda" src="../../img/agenda-digitale.png" alt="Agenda digitale dell'Umbria 2030"></a>
+    </div>
+    <a class="sitename" href="../../index.html">Siti e servizi digitali</a>
+  </header>
+  <div class="shell">
+    <aside class="nav">
+      <button class="nav-toggle" type="button" aria-expanded="false">Indice</button>
+      <nav>
+<p class="group">Guide</p>
+<div><a href="../../index.html">Introduzione</a></div>
+<div><a href="../../umbria-facile/index.html">UmbriaFacile</a></div>
+<div><a href="../../accesso-unico/index.html">Accesso Unico</a></div>
+<p class="group">Design</p>
+<div class="sub"><a href="../index.html">Regole</a></div>
+<div class="sub"><a href="../identita/index.html">Identità e header</a></div>
+<div class="sub"><a href="index.html" aria-current="page">Esempi di siti</a></div>
+<div class="sub"><a href="../navigazione/index.html">Pagine e menu</a></div>
+<div class="sub"><a href="../schede/index.html">Schede e card</a></div>
+<div class="sub"><a href="../conformita/index.html">Verifica e nulla osta</a></div>
+</nav>
+    </aside>
+    <main class="content" id="contenuto">
+      
+<h1>Esempi di siti</h1>
+<p class="lead">Alcuni siti mostrano il modello già in uso. Altri sono esempi teorici di homepage: cambiano marchio, nome e, se serve, le voci di menu. Non fissano un layout unico.</p>
+<p>In tutti restano palette, carattere, card e barra «Regione Umbria», secondo il livello di ciascuna regola.</p>
+
+<h2>Già online</h2>
+<p>Sono siti del sistema regionale. L’immagine è un riferimento descrittivo: il sito vero può essere cambiato dopo.</p>
+
+<figure class="example">
+  <img src="../../img/esempi/insalute.jpg" alt="Homepage di Umbria in Salute, portale dei servizi sanitari.">
+  <figcaption>Portale dei servizi sanitari per cittadini e operatori. <a href="https://insalute.regione.umbria.it/">insalute.regione.umbria.it</a></figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/accesso-unico.jpg" alt="Homepage di Umbria Accesso Unico, catalogo dei servizi.">
+  <figcaption>Catalogo dei servizi regionali. <a href="https://accessounico.regione.umbria.it/">accessounico.regione.umbria.it</a></figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/cup.jpg" alt="Homepage del CUP Umbria, prenotazioni sanitarie.">
+  <figcaption>Portale operativo per prenotare visite ed esami. <a href="https://cup.regione.umbria.it/">cup.regione.umbria.it</a></figcaption>
+</figure>
+
+<h2>Esempi teorici</h2>
+<p>Servono a vedere come lo stesso modello si adatta a soggetti diversi. I dati e i testi nelle figure sono di esempio.</p>
+
+<figure class="example">
+  <img src="../../img/esempi/agenzia.jpg" alt="Esempio teorico di homepage di un’agenzia regionale, Arpa Umbria.">
+  <figcaption>Agenzia regionale. Menu adattato alle funzioni dell’ente, con ricerca in evidenza.</figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/sanitaria.jpg" alt="Esempio teorico di homepage di un’azienda sanitaria, USL Umbria 2.">
+  <figcaption>Azienda sanitaria, con il marchio di gruppo Umbria in salute e l’accesso ai servizi del territorio.</figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/partecipata.jpg" alt="Esempio teorico di homepage di una società partecipata, Sviluppumbria.">
+  <figcaption>Società partecipata. In evidenza bandi, novità e i destinatari del sito.</figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/tematico.jpg" alt="Esempio teorico di homepage di un sito tematico, Punto Digitale Facile.">
+  <figcaption>Sito tematico, dedicato a una sola iniziativa. Il menu segue i contenuti di quel canale.</figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/portale.jpg" alt="Esempio teorico di homepage di un portale di servizio, CURIT Umbria.">
+  <figcaption>Portale di servizio, con lo sportello online tra le voci principali.</figcaption>
+</figure>
+
+      <footer class="colophon">Testo di lavoro, in forma semplificata. Non sostituisce le specifiche quando saranno approvate.</footer>
+    </main>
+  </div>
+  <script>
+    var btn = document.querySelector(".nav-toggle");
+    var nav = document.querySelector(".nav");
+    btn.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  </script>
+</body>
+</html>

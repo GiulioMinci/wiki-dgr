@@ -12,6 +12,7 @@ NAV = [
     ("group", "Design"),
     ("regole", "Regole", "design/index.html"),
     ("identita", "Identità e header", "design/identita/index.html"),
+    ("esempi", "Esempi di siti", "design/esempi/index.html"),
     ("pagine", "Pagine e menu", "design/navigazione/index.html"),
     ("schede", "Schede e card", "design/schede/index.html"),
     ("verifica", "Verifica e nulla osta", "design/conformita/index.html"),
@@ -55,7 +56,7 @@ def page(rel, key, title, body):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{css}?v=3">
+  <link rel="stylesheet" href="{css}?v=4">
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -107,6 +108,7 @@ HOME = r"""
   <li>Vai a <a href="umbria-facile/index.html">UmbriaFacile</a> per capire come proporre e pubblicare un servizio nell’app.</li>
   <li>Vai a <a href="accesso-unico/index.html">Accesso Unico</a> per pubblicare un servizio nel portale e distinguere le informazioni dalla procedura online.</li>
   <li>Vai a <a href="design/index.html">Design</a> per progettare siti e interfacce: trovi le regole comuni e i modelli di schede e card.</li>
+  <li>Vai a <a href="design/esempi/index.html">Esempi di siti</a> per vedere homepage già online e alcuni esempi teorici.</li>
 </ul>
 <p>Le tre sezioni sono collegate. Per esempio, le regole di design spiegano come presentare un servizio; le sezioni Accesso Unico e UmbriaFacile spiegano come pubblicarlo nei rispettivi canali.</p>
 <h2>Come leggere le regole di design</h2>
@@ -405,14 +407,60 @@ IDENTITA = r"""
 </ol>
 <p>Il marchio dell’ente <span class="badge no">non può</span> prendere il posto del segno di gruppo. Può comparire anche in altre zone della homepage, per esempio nell’apertura, purché resti distinguibile dal marchio della Regione.</p>
 <p>La barra «Regione Umbria» resta, e non assorbe né l’ente né il gruppo.</p>
-<h2>Esempi già online</h2>
-<p>Sono riferimenti descrittivi, non un modello unico di homepage.</p>
-<ul>
-  <li><a href="https://insalute.regione.umbria.it/">Umbria in Salute</a> — portale di servizi sanitari.</li>
-  <li><a href="https://accessounico.regione.umbria.it/">Accesso Unico</a> — catalogo dei servizi.</li>
-  <li><a href="https://cup.regione.umbria.it/">CUP Umbria</a> — prenotazioni sanitarie.</li>
-</ul>
-<p>Gli esempi di homepage (agenzia, azienda sanitaria, partecipata, sito tematico, portale di servizio) cambiano marchio, nome e, se serve, voci di menu. Palette, carattere, card e barra «Regione Umbria» restano il filo comune. Nessuno di questi esempi fissa la composizione della pagina.</p>
+<h2>Esempi</h2>
+<p>Homepage già online ed esempi teorici sono raccolti in <a href="esempi/index.html">Esempi di siti</a>. Nessuno di questi fissa la composizione della pagina: restano il filo comune di palette, carattere, card e barra «Regione Umbria».</p>
+"""
+
+ESEMPI = r"""
+<h1>Esempi di siti</h1>
+<p class="lead">Alcuni siti mostrano il modello già in uso. Altri sono esempi teorici di homepage: cambiano marchio, nome e, se serve, le voci di menu. Non fissano un layout unico.</p>
+<p>In tutti restano palette, carattere, card e barra «Regione Umbria», secondo il livello di ciascuna regola.</p>
+
+<h2>Già online</h2>
+<p>Sono siti del sistema regionale. L’immagine è un riferimento descrittivo: il sito vero può essere cambiato dopo.</p>
+
+<figure class="example">
+  <img src="../../img/esempi/insalute.jpg" alt="Homepage di Umbria in Salute, portale dei servizi sanitari.">
+  <figcaption>Portale dei servizi sanitari per cittadini e operatori. <a href="https://insalute.regione.umbria.it/">insalute.regione.umbria.it</a></figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/accesso-unico.jpg" alt="Homepage di Umbria Accesso Unico, catalogo dei servizi.">
+  <figcaption>Catalogo dei servizi regionali. <a href="https://accessounico.regione.umbria.it/">accessounico.regione.umbria.it</a></figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/cup.jpg" alt="Homepage del CUP Umbria, prenotazioni sanitarie.">
+  <figcaption>Portale operativo per prenotare visite ed esami. <a href="https://cup.regione.umbria.it/">cup.regione.umbria.it</a></figcaption>
+</figure>
+
+<h2>Esempi teorici</h2>
+<p>Servono a vedere come lo stesso modello si adatta a soggetti diversi. I dati e i testi nelle figure sono di esempio.</p>
+
+<figure class="example">
+  <img src="../../img/esempi/agenzia.jpg" alt="Esempio teorico di homepage di un’agenzia regionale, Arpa Umbria.">
+  <figcaption>Agenzia regionale. Menu adattato alle funzioni dell’ente, con ricerca in evidenza.</figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/sanitaria.jpg" alt="Esempio teorico di homepage di un’azienda sanitaria, USL Umbria 2.">
+  <figcaption>Azienda sanitaria, con il marchio di gruppo Umbria in salute e l’accesso ai servizi del territorio.</figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/partecipata.jpg" alt="Esempio teorico di homepage di una società partecipata, Sviluppumbria.">
+  <figcaption>Società partecipata. In evidenza bandi, novità e i destinatari del sito.</figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/tematico.jpg" alt="Esempio teorico di homepage di un sito tematico, Punto Digitale Facile.">
+  <figcaption>Sito tematico, dedicato a una sola iniziativa. Il menu segue i contenuti di quel canale.</figcaption>
+</figure>
+
+<figure class="example">
+  <img src="../../img/esempi/portale.jpg" alt="Esempio teorico di homepage di un portale di servizio, CURIT Umbria.">
+  <figcaption>Portale di servizio, con lo sportello online tra le voci principali.</figcaption>
+</figure>
 """
 
 NAVIGAZIONE = r"""
@@ -777,6 +825,7 @@ PAGES = [
     ("accesso-unico/index.html", "au", "Accesso Unico", AU),
     ("design/index.html", "regole", "Regole di design", REGOLE),
     ("design/identita/index.html", "identita", "Identità e header", IDENTITA),
+    ("design/esempi/index.html", "esempi", "Esempi di siti", ESEMPI),
     ("design/navigazione/index.html", "pagine", "Pagine e menu", NAVIGAZIONE),
     ("design/schede/index.html", "schede", "Schede e card", SCHEDE),
     ("design/conformita/index.html", "verifica", "Verifica e nulla osta", CONFORMITA),
