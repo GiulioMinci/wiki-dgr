@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Identità e header — Siti e servizi digitali</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="top">
+    <a class="mark" href="../../index.html"><img class="regione" src="../../img/regione-umbria.png" alt="Regione Umbria, Giunta regionale"></a>
+    <a class="sitename" href="../../index.html">Siti e servizi digitali</a>
+    <a class="mark" href="../../index.html"><img class="agenda" src="../../img/agenda-digitale.png" alt="Agenda digitale dell'Umbria 2030"></a>
+  </header>
+  <div class="shell">
+    <aside class="nav">
+      <button class="nav-toggle" type="button" aria-expanded="false">Indice</button>
+      <nav>
+<p class="group">Guide</p>
+<div><a href="../../index.html">Introduzione</a></div>
+<div><a href="../../umbria-facile/index.html">UmbriaFacile</a></div>
+<div><a href="../../accesso-unico/index.html">Accesso Unico</a></div>
+<p class="group">Design</p>
+<div class="sub"><a href="../index.html">Regole</a></div>
+<div class="sub"><a href="index.html" aria-current="page">Identità e header</a></div>
+<div class="sub"><a href="../navigazione/index.html">Pagine e menu</a></div>
+<div class="sub"><a href="../schede/index.html">Schede e card</a></div>
+<div class="sub"><a href="../conformita/index.html">Verifica e nulla osta</a></div>
+</nav>
+    </aside>
+    <main class="content" id="contenuto">
+      
+<h1>Identità e header</h1>
+<p class="lead">Il sito si riconosce dal colore, dal carattere e, subito, da chi ne è il titolare.</p>
+<h2>Colori</h2>
+<p><span class="badge dovrebbe">Dovrebbe</span> usare la palette regionale. Un’altra palette, se serve all’identità del soggetto, va motivata e valutata dall’Ufficio dell’RTD. Contrasto e riconoscibilità dei segni istituzionali restano obbligatori comunque.</p>
+<ul class="swatches">
+  <li><span class="swatch" style="background:#007A52"></span><div><strong>#007A52</strong><small>Primario. Contrasto 5,38:1 sul bianco.</small></div></li>
+  <li><span class="swatch" style="background:#00402B"></span><div><strong>#00402B</strong><small>Verde della barra «Regione Umbria». Contrasto 11,88:1 sul bianco.</small></div></li>
+  <li><span class="swatch" style="background:#1A1A1A"></span><div><strong>#1A1A1A</strong><small>Testo. Contrasto 17,40:1 sul bianco.</small></div></li>
+  <li><span class="swatch" style="background:#2F475E"></span><div><strong>#2F475E</strong><small>Testo e interfaccia. Contrasto 9,62:1 sul bianco.</small></div></li>
+</ul>
+<p>#007A52 è il colore primario. #00402B è il verde della barra di appartenenza al sistema regionale. #1A1A1A, #2F475E e il bianco servono a testi e interfaccia. La palette non esaurisce i colori: stati, errori, avvisi e dati <span class="badge dovrebbe">dovrebbero</span> seguire i fondamenti del design system .italia.</p>
+<p>Il colore <span class="badge no">non deve</span> essere l’unico modo per capire un’informazione, uno stato o un elemento cliccabile. Ogni accoppiata di colori usata davvero <span class="badge deve">deve</span> rispettare i contrasti WCAG 1.4.3 e 1.4.11. Non basta che il singolo colore, da solo sul bianco, «sembri» a posto.</p>
+<h2>Carattere</h2>
+<p><span class="badge deve">Deve</span> essere Titillium Web per i siti e per i servizi usati via web. Scala, pesi e interlinee <span class="badge dovrebbe">dovrebbero</span> seguire il design system .italia.</p>
+<p>Un altro carattere è ammesso per contenuti specialistici, tabelle dense o come fallback, senza peggiorare leggibilità e accessibilità. Il testo <span class="badge deve">deve</span> potersi ingrandire.</p>
+<h2>Marchio</h2>
+<p>In testata c’è l’identità di chi è titolare del sito. Il marchio della Regione non sostituisce quello degli altri soggetti, salvo il co-branding e la barra «Regione Umbria».</p>
+<p>Lo stemma e il marchio della Regione seguono la legge regionale 5/2004 e il manuale d’uso (DGR 1028/2005): proporzioni, colori, niente effetti, rotazioni o deformazioni. L’uso del file del logo è autorizzato dal Servizio Affari generali della Presidenza. Dentro l’header dei siti, per accessibilità e contrasto, prevalgono le regole scritte qui sotto.</p>
+<p>Gli altri soggetti usano il proprio marchio, senza deformarlo. Se i colori ufficiali non si leggono sull’header, <span class="badge deve">deve</span> usarsi una variante ufficiale leggibile, anche monocromatica o in negativo, senza cambiare le regole del marchio fuori dal digitale.</p>
+<h2>Header</h2>
+<p>L’header segue il componente Header di Designers Italia. Al centro, da sinistra:</p>
+<ul>
+  <li>il segno del soggetto, o del gruppo se c’è un’identità comune;</li>
+  <li>il nome del soggetto, in testo oppure nel marchio grafico;</li>
+  <li>un sottotitolo facoltativo, che dice che tipo di soggetto è.</li>
+</ul>
+<p>Si può usare solo il marchio grafico, senza ripetere il nome a fianco, se il soggetto resta chiaro e accessibile.</p>
+<div class="mock" aria-hidden="true">
+  <div class="slim">Regione Umbria</div>
+  <div class="bar">
+    <span class="mark"></span>
+    <div class="who">Nome dell’ente<small>Sottotitolo</small></div>
+  </div>
+  <div class="menu"><span>Amministrazione</span><span>Novità</span><span>Servizi</span><span>Documenti e dati</span><span>Argomenti</span></div>
+</div>
+<p>Lo schema qui sopra è un promemoria, non un layout da copiare.</p>
+<p>Il nome <span class="badge deve">deve</span> essere disponibile anche per chi usa una tecnologia assistiva:</p>
+<ul>
+  <li>alternativa testuale con il nome del soggetto;</li>
+  <li>nome ancora disponibile se l’immagine non si carica;</li>
+  <li>marchio leggibile da ingrandito e da telefono;</li>
+  <li>se il marchio è un link, il nome accessibile dice dove porta;</li>
+  <li>se accanto al marchio c’è già il nome in testo, l’alternativa non va ripetuta.</li>
+</ul>
+<p>Nei siti dei soggetti destinatari, la barra compatta in alto <span class="badge deve">deve</span> dire «Regione Umbria» e linkare il sito istituzionale regionale. È il modello Prossima. Su un portale operativo un pezzo di header può non servire: si omette solo se in quel contesto non c’entra.</p>
+<h3>Contrasto dell’header</h3>
+<ul>
+  <li>Il nome in testo, se non è parte di un logotipo, e gli altri testi dell’header <span class="badge deve">devono</span> avere contrasto almeno 4,5:1 (3:1 se il testo è grande).</li>
+  <li>Il segno <span class="badge deve">deve</span> essere leggibile sullo sfondo, anche in versione chiara su fondo scuro. I logotipi hanno l’eccezione WCAG, ma la leggibilità regionale resta.</li>
+  <li>Su fondo #007A52, o su un altro fondo scuro della palette, testi e segno si verificano sull’accoppiata reale.</li>
+  <li>Su fondo chiaro, stesso controllo.</li>
+  <li>Il controllo si fa sul sito implementato, non «perché si usa Bootstrap Italia».</li>
+</ul>
+<p>Capire chi è il titolare <span class="badge no">non deve</span> dipendere solo dal colore o dalla vista del marchio.</p>
+<h2>Identità di gruppo</h2>
+<p>Se il soggetto appartiene a un ecosistema con un marchio di gruppo (per esempio le aziende sanitarie in «Umbria in salute»), l’ordine nell’header è:</p>
+<ol>
+  <li>a sinistra, il segno del gruppo;</li>
+  <li>poi il nome dell’ente, in testo o nel suo marchio, ed eventualmente il sottotitolo;</li>
+  <li>il marchio proprio dell’ente si può affiancare, se non è già stato usato al posto del nome.</li>
+</ol>
+<p>Il marchio dell’ente <span class="badge no">non può</span> prendere il posto del segno di gruppo. Può comparire anche in altre zone della homepage, per esempio nell’apertura, purché resti distinguibile dal marchio della Regione.</p>
+<p>La barra «Regione Umbria» resta, e non assorbe né l’ente né il gruppo.</p>
+<h2>Esempi già online</h2>
+<p>Sono riferimenti descrittivi, non un modello unico di homepage.</p>
+<ul>
+  <li><a href="https://insalute.regione.umbria.it/">Umbria in Salute</a> — portale di servizi sanitari.</li>
+  <li><a href="https://accessounico.regione.umbria.it/">Accesso Unico</a> — catalogo dei servizi.</li>
+  <li><a href="https://cup.regione.umbria.it/">CUP Umbria</a> — prenotazioni sanitarie.</li>
+</ul>
+<p>Gli esempi di homepage (agenzia, azienda sanitaria, partecipata, sito tematico, portale di servizio) cambiano marchio, nome e, se serve, voci di menu. Palette, carattere, card e barra «Regione Umbria» restano il filo comune. Nessuno di questi esempi fissa la composizione della pagina.</p>
+
+      <footer class="colophon">Testo di lavoro, in forma semplificata. Non sostituisce le specifiche quando saranno approvate.</footer>
+    </main>
+  </div>
+  <script>
+    var btn = document.querySelector(".nav-toggle");
+    var nav = document.querySelector(".nav");
+    btn.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Introduzione — Siti e servizi digitali</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="top">
+    <a class="mark" href="index.html"><img class="regione" src="img/regione-umbria.png" alt="Regione Umbria, Giunta regionale"></a>
+    <a class="sitename" href="index.html">Siti e servizi digitali</a>
+    <a class="mark" href="index.html"><img class="agenda" src="img/agenda-digitale.png" alt="Agenda digitale dell'Umbria 2030"></a>
+  </header>
+  <div class="shell">
+    <aside class="nav">
+      <button class="nav-toggle" type="button" aria-expanded="false">Indice</button>
+      <nav>
+<p class="group">Guide</p>
+<div><a href="index.html" aria-current="page">Introduzione</a></div>
+<div><a href="umbria-facile/index.html">UmbriaFacile</a></div>
+<div><a href="accesso-unico/index.html">Accesso Unico</a></div>
+<p class="group">Design</p>
+<div class="sub"><a href="design/index.html">Regole</a></div>
+<div class="sub"><a href="design/identita/index.html">Identità e header</a></div>
+<div class="sub"><a href="design/navigazione/index.html">Pagine e menu</a></div>
+<div class="sub"><a href="design/schede/index.html">Schede e card</a></div>
+<div class="sub"><a href="design/conformita/index.html">Verifica e nulla osta</a></div>
+</nav>
+    </aside>
+    <main class="content" id="contenuto">
+      
+<h1>Siti e servizi digitali</h1>
+<p class="lead">Regole semplici per pubblicare un servizio nell’app UmbriaFacile, sul portale Accesso Unico, e per costruire i siti dell’amministrazione regionale.</p>
+<div class="banner">Bozza di lavoro. Le pagine accorciano e ordinano i testi, senza cambiarne il senso.</div>
+<div class="cards">
+  <a class="tile" href="umbria-facile/index.html"><strong>UmbriaFacile</strong><span>Come un servizio entra nell’app, chi lo valuta e chi lo pubblica.</span></a>
+  <a class="tile" href="accesso-unico/index.html"><strong>Accesso Unico</strong><span>Come un servizio entra nel portale, tra scheda informativa e modulo.</span></a>
+  <a class="tile" href="design/index.html"><strong>Design</strong><span>Cosa è obbligatorio nei siti: identità, menu, schede e card.</span></a>
+</div>
+<h2>Come sono divise</h2>
+<ul>
+  <li><a href="umbria-facile/index.html">UmbriaFacile</a> vale per l’app. Dice chi decide, con quali criteri e in quali passi si pubblica.</li>
+  <li><a href="accesso-unico/index.html">Accesso Unico</a> vale per il portale dei servizi. Distingue la scheda che spiega il servizio dal punto in cui il cittadino invia la pratica.</li>
+  <li><a href="design/index.html">Design</a> vale per i siti e, dove c’entra, per le interfacce dei servizi. Qui ci sono le regole e la libreria di schede e card.</li>
+</ul>
+<p>Un servizio può comparire in più sezioni. La scheda che lo descrive sta nel <a href="design/schede/index.html#servizio">design</a>. Il modo in cui si pubblica sul portale sta nell’<a href="accesso-unico/index.html">Accesso Unico</a>. Il modo in cui entra in app sta in <a href="umbria-facile/index.html">UmbriaFacile</a>.</p>
+<h2>Parole usate nel design</h2>
+<p>Nel design ogni regola ha un peso.</p>
+<ul>
+  <li><span class="badge deve">Deve</span> è obbligatorio. Se manca, il sito non è conforme.</li>
+  <li><span class="badge dovrebbe">Dovrebbe</span> è il modo consigliato. Ci si può discostare solo con una motivazione, senza toccare gli obblighi.</li>
+  <li><span class="badge puo">Può</span> è una scelta del soggetto.</li>
+  <li><span class="badge no">Non deve</span> è un divieto.</li>
+</ul>
+<p>Figure ed esempi mostrano un modo possibile. Non impongono un layout.</p>
+
+      <footer class="colophon">Testo di lavoro, in forma semplificata. Non sostituisce le specifiche quando saranno approvate.</footer>
+    </main>
+  </div>
+  <script>
+    var btn = document.querySelector(".nav-toggle");
+    var nav = document.querySelector(".nav");
+    btn.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  </script>
+</body>
+</html>

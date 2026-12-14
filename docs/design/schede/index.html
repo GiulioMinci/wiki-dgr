@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schede e card — Siti e servizi digitali</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="top">
+    <a class="mark" href="../../index.html"><img class="regione" src="../../img/regione-umbria.png" alt="Regione Umbria, Giunta regionale"></a>
+    <a class="sitename" href="../../index.html">Siti e servizi digitali</a>
+    <a class="mark" href="../../index.html"><img class="agenda" src="../../img/agenda-digitale.png" alt="Agenda digitale dell'Umbria 2030"></a>
+  </header>
+  <div class="shell">
+    <aside class="nav">
+      <button class="nav-toggle" type="button" aria-expanded="false">Indice</button>
+      <nav>
+<p class="group">Guide</p>
+<div><a href="../../index.html">Introduzione</a></div>
+<div><a href="../../umbria-facile/index.html">UmbriaFacile</a></div>
+<div><a href="../../accesso-unico/index.html">Accesso Unico</a></div>
+<p class="group">Design</p>
+<div class="sub"><a href="../index.html">Regole</a></div>
+<div class="sub"><a href="../identita/index.html">Identità e header</a></div>
+<div class="sub"><a href="../navigazione/index.html">Pagine e menu</a></div>
+<div class="sub"><a href="index.html" aria-current="page">Schede e card</a></div>
+<div class="sub"><a href="../conformita/index.html">Verifica e nulla osta</a></div>
+</nav>
+    </aside>
+    <main class="content" id="contenuto">
+      
+<h1>Schede e card</h1>
+<p class="lead">Ogni contenuto ha un tipo. Il tipo dice quali informazioni ci sono nella scheda e quali, in breve, nella card. Le card sono il modo comune per elencare i contenuti.</p>
+<p>Significato, gerarchia e presenza dei campi <span class="badge deve">devono</span> restare, sia in scheda sia in card, quando il campo c’entra con quel contenuto. Un campo vuoto perché non pertinente non si mostra. Non è obbligatorio un nome tecnico uguale nel database: conta il significato.</p>
+<p>Le card dello stesso tipo, nello stesso sito, <span class="badge deve">devono</span> somigliarsi. Lo stile Bootstrap Italia <span class="badge dovrebbe">dovrebbe</span> essere quello di riferimento. Altre tipologie non elencate qui, compresi i dataset, seguono i modelli nazionali.</p>
+<p>In tutte le schede, quando servono: titolo, descrizione breve, breadcrumb, indice, argomenti, data di aggiornamento, «A cura di».</p>
+<nav class="toc" aria-label="Tipologie">
+  <a href="#novita">Novità</a>
+  <a href="#evento">Evento</a>
+  <a href="#servizio">Servizio</a>
+  <a href="#documento">Documento</a>
+  <a href="#progetto">Progetto</a>
+  <a href="#bando">Bando</a>
+  <a href="#unita">Unità organizzativa</a>
+  <a href="#persona">Persona</a>
+  <a href="#luogo">Luogo</a>
+  <a href="#argomenti">Argomenti e Focus</a>
+</nav>
+
+<section class="sheet" id="novita">
+  <h2>Novità <span class="badge deve">Deve</span></h2>
+  <p>Notizie, comunicati stampa e avvisi.</p>
+  <article class="sample-card">
+    <p class="kicker">Comunicato · 12 marzo 2026</p>
+    <h3>Titolo della notizia</h3>
+    <p>Sintesi in poche righe, abbastanza da capire se aprire la scheda.</p>
+    <p class="more">Leggi tutto</p>
+  </article>
+  <h3>Nella card</h3>
+  <ul>
+    <li>etichetta di tipologia o di argomento;</li>
+    <li>data;</li>
+    <li>titolo;</li>
+    <li>sintesi;</li>
+    <li>collegamento «Leggi tutto»;</li>
+    <li>immagine in evidenza, se c’è.</li>
+  </ul>
+  <h3>Nella scheda</h3>
+  <p>Tipologia, titolo, descrizione breve, corpo, data, tempo di lettura se calcolato, immagine, media e video, documenti collegati (sono schede a parte), allegati caricati sulla scheda, dataset, luoghi, argomenti, strutture e persone «A cura di», data di aggiornamento. Numero di comunicato e scadenza degli avvisi si mostrano se sono valorizzati.</p>
+</section>
+
+<section class="sheet" id="evento">
+  <h2>Evento <span class="badge deve">Deve</span></h2>
+  <p>Un’iniziativa con una data e, di solito, un luogo.</p>
+  <article class="sample-card">
+    <p class="kicker">12–14 aprile 2026</p>
+    <h3>Titolo dell’evento</h3>
+    <p>Sintesi: a chi è rivolto e cosa succede.</p>
+    <p class="more">Vai all’evento</p>
+  </article>
+  <h3>Nella card</h3>
+  <ul>
+    <li>titolo;</li>
+    <li>intervallo di date;</li>
+    <li>sintesi;</li>
+    <li>immagine, se c’è;</li>
+    <li>collegamento.</li>
+  </ul>
+  <h3>Nella scheda</h3>
+  <p>Titolo, descrizione breve, «Cos’è», date e orari di inizio e fine (con aggiunta al calendario se prevista), destinatari, luogo anche con mappa, costi, allegati, contatti, appuntamenti correlati, progetti collegati, patrocinio e sponsor, argomenti, immagine, data di aggiornamento.</p>
+  <p>Gli allegati sono file di supporto all’iniziativa. La distinzione tra annessi e allegati vale per i documenti, non per gli eventi.</p>
+</section>
+
+<section class="sheet" id="servizio">
+  <h2>Servizio <span class="badge deve">Deve</span></h2>
+  <p>La scheda con cui una persona capisce un servizio pubblico. Se il servizio è già nel catalogo dell’<a href="../../accesso-unico/index.html">Accesso Unico</a>, si prende da lì o si rimanda a quella scheda, senza gestire due volte le stesse informazioni. Come si pubblica sul portale o in app è nelle sezioni Accesso Unico e UmbriaFacile.</p>
+  <article class="sample-card">
+    <p class="kicker">Ambiente</p>
+    <h3>Chiedere un’autorizzazione</h3>
+    <p>Sintesi di cosa permette di fare il servizio.</p>
+    <p class="more">Accedi al servizio</p>
+  </article>
+  <h3>Nella card</h3>
+  <ul>
+    <li>etichetta di argomento o materia;</li>
+    <li>titolo, meglio con un verbo all’infinito;</li>
+    <li>sintesi;</li>
+    <li>collegamento alla scheda oppure all’azione per usare il servizio. Il testo del link dice dove porta davvero.</li>
+  </ul>
+  <h3>Nella scheda</h3>
+  <ul>
+    <li>titolo e descrizione sintetica;</li>
+    <li>«Che cos’è»;</li>
+    <li>«A chi si rivolge» e requisiti;</li>
+    <li>«Come accedere»: autenticazione, moduli, canali;</li>
+    <li>«Che cosa serve»;</li>
+    <li>costi e vincoli;</li>
+    <li>«Cosa si ottiene»;</li>
+    <li>fasi, tempi e scadenze;</li>
+    <li>controlli, contatti, documenti e allegati;</li>
+    <li>servizi collegati, materie e argomenti;</li>
+    <li>il collegamento alla procedura online, come azione distinta dalla parte informativa;</li>
+    <li>data di aggiornamento.</li>
+  </ul>
+  <p>Questi campi descrivono l’interfaccia. Non sono un secondo censimento dei servizi, accanto alle regole dell’Accesso Unico.</p>
+</section>
+
+<section class="sheet" id="documento">
+  <h2>Documento pubblico <span class="badge deve">Deve</span></h2>
+  <p>Atti e materiali da consultare.</p>
+  <article class="sample-card">
+    <p class="kicker">Delibera</p>
+    <h3>Titolo del documento</h3>
+    <p>Sintesi di che atto è e cosa contiene.</p>
+    <p class="more">Leggi tutto</p>
+  </article>
+  <h3>Nella card</h3>
+  <ul>
+    <li>etichetta di tipologia;</li>
+    <li>icona di documento;</li>
+    <li>titolo;</li>
+    <li>sintesi;</li>
+    <li>collegamento «Leggi tutto».</li>
+  </ul>
+  <h3>Nella scheda</h3>
+  <p>Titolo, descrizione breve e estesa, tipo di documento, numero e data di protocollo se servono, unità responsabile, argomenti e focus, date di creazione e di validità o pubblicazione, file principale (formato, dimensione, licenza), annessi e allegati distinti per funzione, autori, norme, documenti collegati, servizi e dataset collegati, data di aggiornamento.</p>
+  <p>Chi legge <span class="badge deve">deve</span> capire che cosa è il documento principale e che relazione hanno i file associati.</p>
+</section>
+
+<section class="sheet" id="progetto">
+  <h2>Progetto <span class="badge deve">Deve</span></h2>
+  <p>Iniziative, programmazione e risorse.</p>
+  <article class="sample-card">
+    <p class="kicker">In corso</p>
+    <h3>Titolo del progetto</h3>
+    <p>Sintesi di obiettivo e periodo.</p>
+    <p class="more">Vai al progetto</p>
+  </article>
+  <h3>Nella card</h3>
+  <ul>
+    <li>titolo;</li>
+    <li>sintesi;</li>
+    <li>stato, se è previsto;</li>
+    <li>collegamento.</li>
+  </ul>
+  <h3>Nella scheda</h3>
+  <p>Titolo, sottotitolo, descrizione, date di inizio e fine, obiettivi, risultati, programmazione e fonti di finanziamento, budget, attori (titolare, capofila, attuatore) con la card dell’unità organizzativa, documenti, allegati, codici del progetto compreso il CUP se c’è, stato, argomenti e focus, data di aggiornamento.</p>
+</section>
+
+<section class="sheet" id="bando">
+  <h2>Bando <span class="badge deve">Deve</span></h2>
+  <p>Una procedura di evidenza pubblica. I campi si usano in base al tipo di procedura e agli obblighi di pubblicazione, trasparenza e privacy. Quelli che servono a classificare, filtrare e ordinare <span class="badge deve">devono</span> essere dati strutturati e, se esistono, vocabolari controllati.</p>
+  <article class="sample-card">
+    <p class="kicker">Aperto · scade il 30 giugno 2026</p>
+    <h3>Titolo del bando</h3>
+    <p>Sintesi di chi può partecipare e per cosa.</p>
+    <p class="more">Vai al bando</p>
+  </article>
+  <h3>Nella card</h3>
+  <ul>
+    <li>titolo;</li>
+    <li>date rilevanti;</li>
+    <li>stato, se è mostrato;</li>
+    <li>sintesi;</li>
+    <li>collegamento.</li>
+  </ul>
+  <h3>Nella scheda</h3>
+  <p>Identificativo, titolo, descrizione, tipo di bando, ente, materia, argomenti, stato, data di pubblicazione, apertura e chiusura delle domande, destinatari, territorio, requisiti, come si accede, cosa serve, cosa si ottiene, costi, criteri di selezione, fasi, fonte e dotazione finanziaria, struttura e contatti, procedimento collegato, norme, atti e pubblicazioni compreso il BUR, moduli e allegati, chiarimenti e proroghe, esiti e graduatorie, data di aggiornamento, link alle piattaforme ufficiali.</p>
+  <p>Finché non c’è il collegamento alla fonte dati, si può rimandare alla piattaforma che pubblica i bandi. Sulla parte visibile nel sito restano identità, card, accessibilità e contrasto. Se la scheda è sul sito, informazioni e aggiornamento <span class="badge deve">devono</span> restare allineati alla fonte, e gli atti ufficiali devono essere consultabili.</p>
+</section>
+
+<section class="sheet" id="unita">
+  <h2>Unità organizzativa <span class="badge deve">Deve</span></h2>
+  <p>Una struttura dell’ente: direzione, servizio, ufficio.</p>
+  <article class="sample-card">
+    <p class="kicker">Servizio</p>
+    <h3>Nome della struttura</h3>
+    <p class="more">Leggi tutto</p>
+  </article>
+  <h3>Nella card</h3>
+  <ul>
+    <li>etichetta del tipo (Direzione, Servizio, altro);</li>
+    <li>denominazione;</li>
+    <li>«Leggi tutto».</li>
+  </ul>
+  <h3>Nella scheda</h3>
+  <p>Denominazione, tipologia, argomenti, competenze, sedi e contatti (collegate al luogo, se è censito), responsabile con la card della persona, strutture sopra e sotto. L’organigramma di trasparenza resta nella sezione prevista dal decreto legislativo 33/2013.</p>
+</section>
+
+<section class="sheet" id="persona">
+  <h2>Persona pubblica <span class="badge deve">Deve</span></h2>
+  <p>Una persona con un incarico pubblico.</p>
+  <article class="sample-card">
+    <p class="kicker">Direttrice</p>
+    <h3>Nome e cognome</h3>
+    <p class="more">Vai alla scheda</p>
+  </article>
+  <h3>Nella card</h3>
+  <ul>
+    <li>nominativo;</li>
+    <li>ruolo o struttura;</li>
+    <li>collegamento.</li>
+  </ul>
+  <h3>Nella scheda</h3>
+  <p>Nominativo, contatti istituzionali, strutture di cui è responsabile. Le voci di trasparenza si mostrano solo se sono valorizzate e pubblicabili.</p>
+</section>
+
+<section class="sheet" id="luogo">
+  <h2>Luogo <span class="badge deve">Deve</span></h2>
+  <p>Una sede o un punto di interesse.</p>
+  <article class="sample-card">
+    <p class="kicker">Sede</p>
+    <h3>Nome del luogo</h3>
+    <p>Via, numero, città.</p>
+    <p class="more">Vai al luogo</p>
+  </article>
+  <h3>Nella card</h3>
+  <ul>
+    <li>denominazione;</li>
+    <li>indirizzo;</li>
+    <li>collegamento.</li>
+  </ul>
+  <h3>Nella scheda</h3>
+  <p>Nome e nome alternativo, indirizzo e CAP, coordinate, descrizione breve e estesa, orari, accessibilità del luogo, contatti, servizi presenti, luoghi collegati.</p>
+</section>
+
+<section class="sheet" id="argomenti">
+  <h2>Argomento e Focus <span class="badge dovrebbe">Dovrebbe</span></h2>
+  <p>Servono a raggruppare contenuti diversi senza copiarli. Se si usano, card e struttura <span class="badge deve">devono</span> seguire queste regole. L’elenco degli argomenti del sito della Regione non è un elenco obbligatorio per gli altri soggetti.</p>
+  <article class="sample-card">
+    <p class="kicker">Argomento</p>
+    <h3>Nome del tema</h3>
+  </article>
+  <article class="sample-card">
+    <p class="kicker">Focus</p>
+    <h3>Titolo del focus</h3>
+    <p>Sintesi del programma o dell’iniziativa.</p>
+    <p class="more">Leggi tutto</p>
+  </article>
+  <h3>Nella card</h3>
+  <ul>
+    <li>Argomento: icona e nome.</li>
+    <li>Focus: immagine o icona, titolo, sintesi, «Leggi tutto».</li>
+  </ul>
+  <p>Come si compone la pagina di un argomento è descritto in <a href="../navigazione/index.html">Pagine e menu</a>.</p>
+</section>
+
+      <footer class="colophon">Testo di lavoro, in forma semplificata. Non sostituisce le specifiche quando saranno approvate.</footer>
+    </main>
+  </div>
+  <script>
+    var btn = document.querySelector(".nav-toggle");
+    var nav = document.querySelector(".nav");
+    btn.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  </script>
+</body>
+</html>
