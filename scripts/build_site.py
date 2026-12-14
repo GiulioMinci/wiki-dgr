@@ -55,7 +55,7 @@ def page(rel, key, title, body):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{css}">
+  <link rel="stylesheet" href="{css}?v=2">
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
