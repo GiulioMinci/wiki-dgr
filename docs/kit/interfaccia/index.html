@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interfaccia — Linee guida design siti Regione Umbria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css?v=10">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="top">
+    <div class="slim">
+      <div class="band">
+        <a href="https://www.regione.umbria.it/home">Regione Umbria</a>
+      </div>
+    </div>
+    <div class="center">
+      <div class="band">
+        <a class="brand" href="../../index.html">
+          <img class="regione" src="../../img/regione-umbria.png" alt="Regione Umbria, Giunta regionale">
+          <img class="agenda" src="../../img/agenda-digitale.png" alt="Agenda digitale dell'Umbria 2030">
+          <span class="sitename">Linee guida per il design dei siti della Regione Umbria</span>
+        </a>
+      </div>
+    </div>
+    <div class="menubar">
+      <div class="band">
+        <nav class="mainnav" aria-label="Sezioni"><a href="../../index.html">Introduzione</a><a href="../../umbria-facile/index.html">UmbriaFacile</a><a href="../../accesso-unico/index.html">Accesso Unico</a><a href="../../design/index.html" aria-current="page">Design</a></nav>
+      </div>
+    </div>
+  </header>
+  <div class="shell">
+    <div class="frame">
+      <aside class="nav">
+        <button class="nav-toggle" type="button" aria-expanded="false">Indice</button>
+        <nav>
+<p class="group">Guide</p>
+<div><a href="../../index.html">Introduzione</a></div>
+<div><a href="../../umbria-facile/index.html">UmbriaFacile</a></div>
+<div><a href="../../accesso-unico/index.html">Accesso Unico</a></div>
+<p class="group">Design</p>
+<div class="sub"><a href="../../design/index.html">Regole</a></div>
+<div class="sub"><a href="../../design/identita/index.html">Identità e header</a></div>
+<div class="sub"><a href="../../design/esempi/index.html">Esempi di siti</a></div>
+<div class="sub"><a href="../../design/navigazione/index.html">Pagine e menu</a></div>
+<div class="sub"><a href="../../design/schede/index.html">Schede e card</a></div>
+<div class="sub"><a href="../index.html">Componenti</a></div>
+<div class="sub deep"><a href="../navigazione/index.html">Navigazione</a></div>
+<div class="sub deep"><a href="../card/index.html">Card</a></div>
+<div class="sub deep"><a href="../form/index.html">Form</a></div>
+<div class="sub deep"><a href="index.html" aria-current="page">Interfaccia</a></div>
+<div class="sub"><a href="../../design/conformita/index.html">Verifica e nulla osta</a></div>
+</nav>
+      </aside>
+      <main class="content" id="contenuto">
+        <nav class="crumb" aria-label="Percorso"><a href="../../index.html">Inizio</a><span class="sep" aria-hidden="true">›</span><span>Design</span><span class="sep" aria-hidden="true">›</span><a href="../index.html">Componenti</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Interfaccia</span></nav>
+        <h1>Interfaccia</h1><p class="lead">Titoli, azioni e valutazione della pagina.</p><nav class="toc" aria-label="Interfaccia"><a href="#titolo-sezione">Titolo di sezione</a>
+<a href="#leggi-tutte">Link di chiusura sezione</a>
+<a href="#condividi">Dropdown</a>
+<a href="#valutazione">Valutazione della pagina</a></nav><section class="specimen" id="titolo-sezione">
+  <h2>Titolo di sezione</h2>
+  <p class="where">Dove: Home di Prossima, sopra le notizie.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Titolo di sezione" src="../anteprime/titolo-sezione.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">h2</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;titolo-notizie-home&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-center mb-4&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  Notizie</span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">h2</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="leggi-tutte">
+  <h2>Link di chiusura sezione</h2>
+  <p class="where">Dove: Home di Prossima, in fondo alle notizie.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Link di chiusura sezione" src="../anteprime/leggi-tutte.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">p</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-end mt-4 mb-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/novita/?search=&amp;#038;tipo=notizie&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    Leggi tutte le notizie</span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">      ➔</span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">p</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="condividi">
+  <h2>Dropdown</h2>
+  <p class="where">Dove: Scheda di una novità, azione Condividi.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Dropdown" src="../anteprime/condividi.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;dropdown d-inline&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">button</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;btn btn-dropdown dropdown-toggle text-decoration-underline d-inline-flex align-items-center fs-0&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;button&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;shareActions&quot;</span> <span class="tok-a">data-bs-toggle</span>=<span class="tok-s">&quot;dropdown&quot;</span> <span class="tok-a">aria-haspopup</span>=<span class="tok-s">&quot;true&quot;</span> <span class="tok-a">aria-expanded</span>=<span class="tok-s">&quot;false&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;condividi sui social&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">small</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">    Condividi</span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">small</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">button</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;dropdown-menu shadow-lg&quot;</span> <span class="tok-a">aria-labelledby</span>=<span class="tok-s">&quot;shareActions&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;link-list-wrapper&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">ul</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;link-list&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;menu&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">li</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;none&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">15</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;list-item&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://www.facebook.com/sharer/sharer.php?u=https://prossima.regione.umbria.it/novita/carlo-acutis-santo-labbraccio-dellumbria-nel-giorno-della-canonizzazione-in-piazza-san-pietro/&quot;</span> <span class="tok-a">target</span>=<span class="tok-s">&quot;_blank&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;menuitem&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">16</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">17</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">18</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">19</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">20</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">21</span><span class="src">          Facebook</span></span>
+<span class="row"><span class="ln" aria-hidden="true">22</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">23</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">24</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">25</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">li</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;none&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">26</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;list-item&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://twitter.com/intent/tweet?text=https://prossima.regione.umbria.it/novita/carlo-acutis-santo-labbraccio-dellumbria-nel-giorno-della-canonizzazione-in-piazza-san-pietro/&quot;</span> <span class="tok-a">target</span>=<span class="tok-s">&quot;_blank&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;menuitem&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">27</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">28</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">29</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">30</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">31</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">32</span><span class="src">        Twitter</span></span>
+<span class="row"><span class="ln" aria-hidden="true">33</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">34</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">35</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">36</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">li</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;none&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">37</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;list-item&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://www.linkedin.com/shareArticle?url=https://prossima.regione.umbria.it/novita/carlo-acutis-santo-labbraccio-dellumbria-nel-giorno-della-canonizzazione-in-piazza-san-pietro/&quot;</span> <span class="tok-a">target</span>=<span class="tok-s">&quot;_blank&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;menuitem&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">38</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">39</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">40</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">41</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">42</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">43</span><span class="src">      Linkedin</span></span>
+<span class="row"><span class="ln" aria-hidden="true">44</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">45</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">46</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">47</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">li</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;none&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">48</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;list-item&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://api.whatsapp.com/send?text=https://prossima.regione.umbria.it/novita/carlo-acutis-santo-labbraccio-dellumbria-nel-giorno-della-canonizzazione-in-piazza-san-pietro/&quot;</span> <span class="tok-a">target</span>=<span class="tok-s">&quot;_blank&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;menuitem&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">49</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">50</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">51</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">52</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">53</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">54</span><span class="src">    Whatsapp</span></span>
+<span class="row"><span class="ln" aria-hidden="true">55</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">56</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">57</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">58</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">ul</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">59</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">60</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">61</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="valutazione">
+  <h2>Valutazione della pagina</h2>
+  <p class="where">Dove: In fondo a una scheda di Prossima.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Valutazione della pagina" src="../anteprime/valutazione.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;cmp-rating pt-lg-80 pb-lg-80&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;rating&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card shadow card-wrapper&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;cmp-rating__card-first&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-header border-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">h2</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;title-medium-2-semi-bold mb-0&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-title&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">          Quanto sono chiare le informazioni su questa pagina?</span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">h2</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-body&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">fieldset</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;rating&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;radio&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;star5a&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;ratingA&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;5&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;full rating-star&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;star5a&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rate-5&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon icon-sm&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;img&quot;</span> <span class="tok-a">aria-labelledby</span>=<span class="tok-s">&quot;5-star&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;#it-star-full&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">15</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">16</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">17</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;visually-hidden&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;5-star&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">18</span><span class="src">            Valuta 5 stelle su 5</span></span>
+<span class="row"><span class="ln" aria-hidden="true">19</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">20</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">21</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;radio&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;star4a&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;ratingA&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;4&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">22</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;full rating-star&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;star4a&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rate-4&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">23</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon icon-sm&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;img&quot;</span> <span class="tok-a">aria-labelledby</span>=<span class="tok-s">&quot;4-star&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">24</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;#it-star-full&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">25</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">26</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">27</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;visually-hidden&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;4-star&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">28</span><span class="src">          Valuta 4 stelle su 5</span></span>
+<span class="row"><span class="ln" aria-hidden="true">29</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">30</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">31</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;radio&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;star3a&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;ratingA&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;3&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">32</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;full rating-star&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;star3a&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rate-3&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">33</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon icon-sm&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;img&quot;</span> <span class="tok-a">aria-labelledby</span>=<span class="tok-s">&quot;3-star&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">34</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;#it-star-full&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">35</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">36</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">37</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;visually-hidden&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;3-star&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">38</span><span class="src">        Valuta 3 stelle su 5</span></span>
+<span class="row"><span class="ln" aria-hidden="true">39</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">40</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">41</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;radio&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;star2a&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;ratingA&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;2&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">42</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;full rating-star&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;star2a&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rate-2&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">43</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon icon-sm&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;img&quot;</span> <span class="tok-a">aria-labelledby</span>=<span class="tok-s">&quot;2-star&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">44</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;#it-star-full&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">45</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">46</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">47</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;visually-hidden&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;2-star&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">48</span><span class="src">      Valuta 2 stelle su 5</span></span>
+<span class="row"><span class="ln" aria-hidden="true">49</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">50</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">51</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;radio&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;star1a&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;ratingA&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">52</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;full rating-star&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;star1a&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rate-1&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">53</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon icon-sm&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;img&quot;</span> <span class="tok-a">aria-labelledby</span>=<span class="tok-s">&quot;1-star&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">54</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;#it-star-full&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">55</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">56</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">57</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;visually-hidden&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;1-star&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">58</span><span class="src">    Valuta 1 stelle su 5</span></span>
+<span class="row"><span class="ln" aria-hidden="true">59</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">60</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">61</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">fieldset</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">62</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">63</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">64</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;cmp-rating__card-second d-none&quot;</span> <span class="tok-a">data-step</span>=<span class="tok-s">&quot;3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">65</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-header border-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">66</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">h2</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;title-medium-2-bold mb-0&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;rating-feedback&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">67</span><span class="src">      Grazie, il tuo parere ci aiuterà a migliorare il servizio!</span></span>
+<span class="row"><span class="ln" aria-hidden="true">68</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">h2</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">69</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">70</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">71</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-rating d-none&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">72</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-none rating-shadow&quot;</span> <span class="tok-a">data-step</span>=<span class="tok-s">&quot;1&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">73</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;cmp-steps-rating&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">74</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">fieldset</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;fieldset-rating-one d-none&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-positive&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">75</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">legend</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;iscrizioni-header w-100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">76</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">h3</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;step-title d-flex flex-wrap align-items-start justify-content-between drop-shadow&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">77</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-block&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-question&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">78</span><span class="src">              Quali sono stati gli aspetti che hai preferito?</span></span>
+<span class="row"><span class="ln" aria-hidden="true">79</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">80</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;step&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">81</span><span class="src">              1/2</span></span>
+<span class="row"><span class="ln" aria-hidden="true">82</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">83</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">h3</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">84</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">legend</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">85</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;cmp-steps-rating__body&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">86</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;cmp-radio-list&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">87</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-teaser shadow-rating&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">88</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-body&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">89</span><span class="src">                <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check m-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">90</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;radio-body border-bottom border-light cmp-radio-list__item&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">91</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;rating1&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;radio-1&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;Le indicazioni erano chiare&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">92</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;radio-1&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-answer&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">93</span><span class="src">                      Le indicazioni erano chiare</span></span>
+<span class="row"><span class="ln" aria-hidden="true">94</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">95</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">96</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;radio-body border-bottom border-light cmp-radio-list__item&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">97</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;rating1&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;radio-2&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;Le indicazioni erano complete&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">98</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;radio-2&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-answer&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">99</span><span class="src">                      Le indicazioni erano complete</span></span>
+<span class="row"><span class="ln" aria-hidden="true">100</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">101</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">102</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;radio-body border-bottom border-light cmp-radio-list__item&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">103</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;rating1&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;radio-3&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;Capivo sempre che stavo procedendo correttamente&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">104</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;radio-3&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-answer&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">105</span><span class="src">                      Capivo sempre che stavo procedendo correttamente</span></span>
+<span class="row"><span class="ln" aria-hidden="true">106</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">107</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">108</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;radio-body border-bottom border-light cmp-radio-list__item&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">109</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;rating1&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;radio-4&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;Non ho avuto problemi tecnici&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">110</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;radio-4&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-answer&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">111</span><span class="src">                      Non ho avuto problemi tecnici</span></span>
+<span class="row"><span class="ln" aria-hidden="true">112</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">113</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">114</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;radio-body border-bottom border-light cmp-radio-list__item&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">115</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;rating1&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;radio-5&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;Altro&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">116</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;radio-5&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-answer&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">117</span><span class="src">                      Altro</span></span>
+<span class="row"><span class="ln" aria-hidden="true">118</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">119</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">120</span><span class="src">                <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">121</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">122</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">123</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">124</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">125</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">fieldset</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">126</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">fieldset</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;fieldset-rating-two d-none&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-negative&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">127</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">legend</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;iscrizioni-header w-100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">128</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">h3</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;step-title d-flex flex-wrap align-items-start justify-content-between drop-shadow&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">129</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-block&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-question&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">130</span><span class="src">              Dove hai incontrato le maggiori difficoltà?</span></span>
+<span class="row"><span class="ln" aria-hidden="true">131</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">132</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;step&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">133</span><span class="src">              1/2</span></span>
+<span class="row"><span class="ln" aria-hidden="true">134</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">135</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">h3</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">136</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">legend</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">137</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;cmp-steps-rating__body&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">138</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;cmp-radio-list&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">139</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-teaser shadow-rating&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">140</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-body&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">141</span><span class="src">                <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check m-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">142</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;radio-body border-bottom border-light cmp-radio-list__item&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">143</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;rating2&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;radio-6&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;A volte le indicazioni non erano chiare&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">144</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;radio-6&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-answer&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">145</span><span class="src">                      A volte le indicazioni non erano chiare</span></span>
+<span class="row"><span class="ln" aria-hidden="true">146</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">147</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">148</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;radio-body border-bottom border-light cmp-radio-list__item&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">149</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;rating2&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;radio-7&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;A volte le indicazioni non erano complete&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">150</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;radio-7&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-answer&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">151</span><span class="src">                      A volte le indicazioni non erano complete</span></span>
+<span class="row"><span class="ln" aria-hidden="true">152</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">153</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">154</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;radio-body border-bottom border-light cmp-radio-list__item&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">155</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;rating2&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;radio-8&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;A volte non capivo se stavo procedendo correttamente&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">156</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;radio-8&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-answer&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">157</span><span class="src">                      A volte non capivo se stavo procedendo correttamente</span></span>
+<span class="row"><span class="ln" aria-hidden="true">158</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">159</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">160</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;radio-body border-bottom border-light cmp-radio-list__item&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">161</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;rating2&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;radio-9&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;Ho avuto problemi tecnici&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">162</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;radio-9&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-answer&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">163</span><span class="src">                      Ho avuto problemi tecnici</span></span>
+<span class="row"><span class="ln" aria-hidden="true">164</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">165</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">166</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;radio-body border-bottom border-light cmp-radio-list__item&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">167</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;rating2&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;radio-10&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;Altro&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">168</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;radio-10&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-rating-answer&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">169</span><span class="src">                      Altro</span></span>
+<span class="row"><span class="ln" aria-hidden="true">170</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">171</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">172</span><span class="src">                <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">173</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">174</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">175</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">176</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">177</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">fieldset</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">178</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">179</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">180</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-none&quot;</span> <span class="tok-a">data-step</span>=<span class="tok-s">&quot;2&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">181</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;cmp-steps-rating&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">182</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">fieldset</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">183</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">legend</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;iscrizioni-header w-100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">184</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">h3</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;step-title d-flex flex-wrap align-items-start justify-content-between drop-shadow mb-4&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">185</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-block&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">186</span><span class="src">              Vuoi aggiungere altri dettagli?</span></span>
+<span class="row"><span class="ln" aria-hidden="true">187</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">188</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;step&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">189</span><span class="src">              2/2</span></span>
+<span class="row"><span class="ln" aria-hidden="true">190</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">191</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">h3</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">192</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">legend</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">193</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;cmp-steps-rating__body&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">194</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-group shadow-rating&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">195</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;visually-hidden&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;formGroupExampleInputWithHelp&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">196</span><span class="src">              Dettaglio</span></span>
+<span class="row"><span class="ln" aria-hidden="true">197</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">198</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-control&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;formGroupExampleInputWithHelp&quot;</span> <span class="tok-a">aria-describedby</span>=<span class="tok-s">&quot;formGroupExampleInputWithHelpDescription&quot;</span> <span class="tok-a">maxlength</span>=<span class="tok-s">&quot;200&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;text&quot;</span> <span class="tok-a">placeholder</span>=<span class="tok-s">&quot;Dettaglio&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;feedback-input-text&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">199</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">small</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;formGroupExampleInputWithHelpDescription&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-text&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">200</span><span class="src">              Inserire massimo 200 caratteri</span></span>
+<span class="row"><span class="ln" aria-hidden="true">201</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">small</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">202</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">203</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">204</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">fieldset</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">205</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">206</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">207</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-flex flex-nowrap pt-4 w-100 justify-content-center&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">208</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">button</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;btn btn-outline-primary fw-bold me-4 btn-back&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;button&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">209</span><span class="src">      Indietro</span></span>
+<span class="row"><span class="ln" aria-hidden="true">210</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">button</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">211</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">button</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;btn btn-primary fw-bold btn-next&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;button&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">212</span><span class="src">      Avanti</span></span>
+<span class="row"><span class="ln" aria-hidden="true">213</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">button</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">214</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">215</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">216</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">217</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+        <footer class="colophon">Testo di lavoro, in forma semplificata. Non sostituisce le specifiche quando saranno approvate.</footer>
+      </main>
+    </div>
+  </div>
+  <script>
+    var btn = document.querySelector(".nav-toggle");
+    var nav = document.querySelector(".nav");
+    btn.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    function fitFrame(frame) {
+      try {
+        var doc = frame.contentDocument;
+        if (!doc || !doc.body) return;
+        var box = frame.parentElement;
+        var preview = frame.closest(".anteprima");
+        var size = preview.getAttribute("data-size") || "full";
+        var inner = size === "mobile" ? 360 : size === "tablet" ? 768 : 1280;
+        var avail = box.clientWidth;
+        if (!avail) return;
+        frame.style.width = inner + "px";
+        frame.style.height = "2400px";
+        var h = doc.body.scrollHeight;
+        var scale = inner > avail ? avail / inner : 1;
+        frame.style.height = h + "px";
+        frame.style.transformOrigin = "top left";
+        frame.style.transform = "scale(" + scale + ")";
+        box.style.height = Math.ceil(h * scale) + "px";
+      } catch (e) {}
+    }
+    document.querySelectorAll("iframe.bd-frame").forEach(function (frame) {
+      frame.addEventListener("load", function () {
+        fitFrame(frame);
+        setTimeout(function () { fitFrame(frame); }, 400);
+        setTimeout(function () { fitFrame(frame); }, 1200);
+      });
+    });
+    window.addEventListener("resize", function () {
+      document.querySelectorAll("iframe.bd-frame").forEach(fitFrame);
+    });
+    document.querySelectorAll(".anteprima").forEach(function (box) {
+      box.querySelectorAll(".viewports button").forEach(function (button) {
+        button.addEventListener("click", function () {
+          box.setAttribute("data-size", button.getAttribute("data-size"));
+          box.querySelectorAll(".viewports button").forEach(function (item) {
+            item.setAttribute("aria-pressed", item === button ? "true" : "false");
+          });
+          fitFrame(box.querySelector("iframe"));
+        });
+      });
+    });
+    document.querySelectorAll(".codebox").forEach(function (box) {
+      var pre = box.querySelector("pre");
+      var toggle = box.querySelector(".code-toggle");
+      if (toggle) {
+        toggle.addEventListener("click", function () {
+          var open = box.classList.toggle("is-open");
+          pre.hidden = !open;
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          toggle.textContent = open ? "Nascondi codice" : "Mostra codice";
+        });
+      }
+      var wrap = box.querySelector(".code-wrap");
+      if (wrap) {
+        wrap.addEventListener("change", function () {
+          pre.classList.toggle("is-wrap", wrap.checked);
+        });
+      }
+      var copy = box.querySelector(".code-copy");
+      if (copy) {
+        copy.addEventListener("click", function () {
+          var lines = box.querySelectorAll(".src");
+          var text = Array.prototype.map.call(lines, function (line) {
+            return line.textContent;
+          }).join("\n");
+          navigator.clipboard.writeText(text).then(function () {
+            copy.textContent = "Copiato";
+            setTimeout(function () { copy.textContent = "Copia"; }, 1500);
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>

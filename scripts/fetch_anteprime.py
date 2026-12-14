@@ -107,7 +107,7 @@ def clean(fragment):
     return fragment.strip()
 
 
-def document(fragment, sprite):
+def document(fragment, sprite, extra=""):
     links = "\n".join(f'  <link rel="stylesheet" href="{href}">' for href in CSS)
     return f"""<!DOCTYPE html>
 <html lang="it">
@@ -120,6 +120,7 @@ def document(fragment, sprite):
     body {{ overflow-x: hidden; }}
     body > svg {{ position: absolute; width: 0; height: 0; overflow: hidden; }}
     body > [class] {{ margin-top: 0 !important; }}
+    {extra}
   </style>
 </head>
 <body>
@@ -191,9 +192,20 @@ def main():
         except Exception as exc:
             print("fail", key, exc)
 
+    pieces["skiplink"] = by_class("div", "skiplink")
+    pieces["ricerca-modale"] = clean(first(home, lambda tag, attrs: attrs.get("id") == "search-modal"))
+
     if "scheda" in fetched:
         pieces["breadcrumb"] = by_class("div", "cmp-breadcrumbs", fetched["scheda"])
         pieces["valutazione"] = clean(first(fetched["scheda"], lambda tag, attrs: attrs.get("id") == "rating"))
+        pieces["teaser"] = by_class("div", "card-teaser-info", fetched["scheda"])
+        share_at = fetched["scheda"].find('id="shareActions"')
+        share_start = fetched["scheda"].rfind('<div class="dropdown', 0, share_at) if share_at >= 0 else -1
+        if share_start >= 0:
+            pieces["condividi"] = clean(first(
+                fetched["scheda"][share_start:],
+                lambda tag, attrs: tag == "div" and has_class(attrs, "dropdown"),
+            ))
     if "servizi" in fetched:
         pieces["servizio"] = by_class("div", "service-card", fetched["servizi"])
     if "documenti" in fetched:
@@ -207,6 +219,9 @@ def main():
         pieces["documento"] = documento
     if "progetti" in fetched:
         pieces["progetto"] = by_class("div", "progetto-card", fetched["progetti"]) or by_class("article", "progetto-card", fetched["progetti"])
+        filters = clean(first(fetched["progetti"], lambda tag, attrs: attrs.get("id") == "accordionFilters"))
+        item = first(filters, lambda tag, attrs: tag == "div" and has_class(attrs, "accordion-item")) if filters else ""
+        pieces["filtri"] = f'<div class="accordion" id="accordionFilters">{item}</div>' if item else filters
     if "giunta" in fetched:
         pieces["persona"] = by_class("div", "politician-card", fetched["giunta"]) or by_class("article", "politician-card", fetched["giunta"])
         for klass in ("card-persona", "persona-card", "luogo-card", "card-luogo"):
@@ -232,12 +247,19 @@ def main():
         if pieces.get(key):
             pieces[key] = inner_card(pieces[key], tag_name, class_name)
 
+    extra_css = {
+        "skiplink": ".skiplink a{position:static !important;width:auto !important;height:auto !important;margin:0;clip:auto !important;overflow:visible !important;display:block;padding:.45rem 1rem;}",
+        "ricerca-modale": ".modal,.modal-dialog,.modal-content{display:block;position:static;opacity:1;height:auto !important;min-height:0 !important;max-height:none !important;transform:none;} .modal-dialog{margin:0;max-width:none;}",
+        "condividi": ".dropdown-menu{display:block;position:static;float:none;}",
+        "filtri": ".accordion-collapse{display:block !important;height:auto !important;}",
+    }
+
     OUT.mkdir(parents=True, exist_ok=True)
     for key, fragment in pieces.items():
-        print(key, len(fragment))
+        print(key, len(fragment or ""))
         if not fragment:
             continue
-        (OUT / f"{key}.html").write_text(document(fragment, sprite), encoding="utf-8")
+        (OUT / f"{key}.html").write_text(document(fragment, sprite, extra_css.get(key, "")), encoding="utf-8")
         (OUT / f"{key}.fragment.html").write_text(fragment, encoding="utf-8")
 
 

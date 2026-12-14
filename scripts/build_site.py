@@ -2,7 +2,7 @@
 """Generate the static pages. Run from anywhere: python scripts/build_site.py"""
 from pathlib import Path
 
-from componenti import body as componenti_body
+from componenti import GROUPS, overview, body as group_body
 
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 
@@ -18,6 +18,10 @@ NAV = [
     ("pagine", "Pagine e menu", "design/navigazione/index.html"),
     ("schede", "Schede e card", "design/schede/index.html"),
     ("kit", "Componenti", "kit/index.html"),
+    ("kit-navigazione", "Navigazione", "kit/navigazione/index.html", "deep"),
+    ("kit-card", "Card", "kit/card/index.html", "deep"),
+    ("kit-form", "Form", "kit/form/index.html", "deep"),
+    ("kit-interfaccia", "Interfaccia", "kit/interfaccia/index.html", "deep"),
     ("verifica", "Verifica e nulla osta", "design/conformita/index.html"),
 ]
 
@@ -29,6 +33,7 @@ def href(from_rel, to_rel):
 
 def topnav_html(from_rel, current):
     design_keys = {"regole", "identita", "esempi", "pagine", "schede", "kit", "verifica"}
+    design_keys.update(f"kit-{gid}" for gid, _title, _lead, _items in GROUPS)
     items = [
         ("home", "Introduzione", "index.html"),
         ("uf", "UmbriaFacile", "umbria-facile/index.html"),
@@ -50,11 +55,14 @@ def nav_html(from_rel, current):
         if item[0] == "group":
             parts.append(f'<p class="group">{item[1]}</p>')
             continue
-        key, label, target = item
-        current_attr = ' aria-current="page"' if key == current else ""
-        cls = ""
+        key, label, target = item[:3]
+        classes = []
         if key not in ("home", "uf", "au"):
-            cls = ' class="sub"'
+            classes.append("sub")
+        if len(item) > 3:
+            classes.append(item[3])
+        current_attr = ' aria-current="page"' if key == current else ""
+        cls = f' class="{" ".join(classes)}"' if classes else ""
         parts.append(
             f'<div{cls}><a href="{href(from_rel, target)}"{current_attr}>{label}</a></div>'
         )
@@ -75,13 +83,17 @@ def crumb_html(from_rel, current):
     home = href(from_rel, "index.html")
     if current == "home":
         return f'<nav class="crumb" aria-label="Percorso"><span aria-current="page">Inizio</span></nav>'
+    tail = f'<span aria-current="page">{label}</span>'
+    if current.startswith("kit-"):
+        kit = href(from_rel, "kit/index.html")
+        tail = f'<a href="{kit}">Componenti</a><span class="sep" aria-hidden="true">›</span>{tail}'
     return (
         f'<nav class="crumb" aria-label="Percorso">'
         f'<a href="{home}">Inizio</a>'
         f'<span class="sep" aria-hidden="true">›</span>'
         f'<span>{group}</span>'
         f'<span class="sep" aria-hidden="true">›</span>'
-        f'<span aria-current="page">{label}</span>'
+        f'{tail}'
         f'</nav>'
     )
 
@@ -100,7 +112,7 @@ def page(rel, key, title, body):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{css}?v=9">
+  <link rel="stylesheet" href="{css}?v=10">
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -965,9 +977,11 @@ PAGES = [
     ("design/esempi/index.html", "esempi", "Esempi di siti", ESEMPI),
     ("design/navigazione/index.html", "pagine", "Pagine e menu", NAVIGAZIONE),
     ("design/schede/index.html", "schede", "Schede e card", SCHEDE),
-    ("kit/index.html", "kit", "Componenti", componenti_body()),
+    ("kit/index.html", "kit", "Componenti", overview()),
     ("design/conformita/index.html", "verifica", "Verifica e nulla osta", CONFORMITA),
 ]
+for _gid, _title, _lead, _items in GROUPS:
+    PAGES.append((f"kit/{_gid}/index.html", f"kit-{_gid}", _title, group_body(_gid, "../anteprime")))
 
 if __name__ == "__main__":
     for rel, key, title, body in PAGES:

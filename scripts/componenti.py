@@ -155,7 +155,7 @@ def _highlight(source):
     return "\n".join(rows)
 
 
-def _block(anchor, title, where, fragment, flush=False):
+def _block(anchor, title, where, fragment, flush=False, src="anteprime"):
     code = _highlight(standardize(fragment))
     flush_attr = ' data-flush="true"' if flush else ""
     return f"""<section class="specimen" id="{anchor}">
@@ -173,7 +173,7 @@ def _block(anchor, title, where, fragment, flush=False):
     </div>
     <div class="anteprima__stage">
       <div class="anteprima__frame">
-        <iframe class="bd-frame" title="Anteprima: {escape(title)}" src="anteprime/{anchor}.html"></iframe>
+        <iframe class="bd-frame" title="Anteprima: {escape(title)}" src="{src}/{anchor}.html"></iframe>
       </div>
     </div>
   </div>
@@ -193,47 +193,90 @@ def _block(anchor, title, where, fragment, flush=False):
 
 ANTEPRIME = Path(__file__).resolve().parent.parent / "docs" / "kit" / "anteprime"
 
-ITEMS = [
-    ("header", "Header", "Tutte le pagine di Prossima, sopra il contenuto.", True),
-    ("hero", "Hero di ricerca", "Home di Prossima, prima sezione.", True),
-    ("titolo-sezione", "Titolo di sezione", "Home di Prossima, sopra le notizie.", False),
-    ("novita", "Card novità", "Home di Prossima, sezione Notizie.", False),
-    ("leggi-tutte", "Link di chiusura sezione", "Home di Prossima, in fondo alle notizie.", False),
-    ("argomento", "Argomenti", "Home di Prossima, sezione Argomenti.", False),
-    ("focus", "Focus", "Home di Prossima, sezione Focus.", False),
-    ("campagna", "Campagne", "Home di Prossima, carosello delle campagne di comunicazione.", False),
-    ("footer", "Footer", "Tutte le pagine di Prossima, in chiusura.", True),
-    ("breadcrumb", "Breadcrumb", "Scheda di una novità su Prossima.", False),
-    ("pulsanti", "Pulsanti e chip", "Pulsante di ricerca nell’hero e chip sulla card novità.", False),
-    ("servizio", "Card servizio", "Elenco dei servizi di Prossima.", False),
-    ("progetto", "Card progetto", "Elenco dei progetti di Prossima.", False),
-    ("persona", "Card persona", "Pagina della Giunta su Prossima.", False),
-    ("valutazione", "Valutazione della pagina", "In fondo a una scheda di Prossima.", False),
+# Stessi raggruppamenti del design system (navigazione, card, form, interfaccia),
+# solo con gli elementi che Prossima pubblica davvero.
+GROUPS = [
+    ("navigazione", "Navigazione", "Gli elementi con cui ci si sposta nel sito.", [
+        ("skiplink", "Skiplink", "Tutte le pagine di Prossima, per saltare al contenuto da tastiera.", False),
+        ("header", "Header", "Tutte le pagine di Prossima, sopra il contenuto.", True),
+        ("breadcrumb", "Breadcrumb", "Scheda di una novità su Prossima.", False),
+        ("footer", "Footer", "Tutte le pagine di Prossima, in chiusura.", True),
+    ]),
+    ("card", "Card", "Le card usate in home e negli elenchi.", [
+        ("novita", "Card novità", "Home di Prossima, sezione Notizie.", False),
+        ("argomento", "Card argomento", "Home di Prossima, sezione Argomenti.", False),
+        ("focus", "Card focus", "Home di Prossima, sezione Focus.", False),
+        ("campagna", "Card campagna", "Home di Prossima, carosello delle campagne.", False),
+        ("servizio", "Card servizio", "Elenco dei servizi di Prossima.", False),
+        ("progetto", "Card progetto", "Elenco dei progetti di Prossima.", False),
+        ("persona", "Card persona", "Pagina della Giunta su Prossima.", False),
+        ("teaser", "Card teaser", "Scheda di una novità, nel blocco sull’ufficio.", False),
+    ]),
+    ("form", "Form", "Ricerca e filtri.", [
+        ("hero", "Hero di ricerca", "Home di Prossima, prima sezione.", True),
+        ("ricerca-modale", "Modale di ricerca", "Finestra di ricerca delle pagine di Prossima.", False),
+        ("filtri", "Accordion", "Elenchi di Prossima, per filtrare i risultati.", False),
+        ("pulsanti", "Pulsanti e chip", "Pulsante di ricerca nell’hero e chip sulla card novità.", False),
+    ]),
+    ("interfaccia", "Interfaccia", "Titoli, azioni e valutazione della pagina.", [
+        ("titolo-sezione", "Titolo di sezione", "Home di Prossima, sopra le notizie.", False),
+        ("leggi-tutte", "Link di chiusura sezione", "Home di Prossima, in fondo alle notizie.", False),
+        ("condividi", "Dropdown", "Scheda di una novità, azione Condividi.", False),
+        ("valutazione", "Valutazione della pagina", "In fondo a una scheda di Prossima.", False),
+    ]),
 ]
 
 
-def body():
+def _ready(anchor):
+    path = ANTEPRIME / f"{anchor}.fragment.html"
+    if not path.exists():
+        return ""
+    return path.read_text(encoding="utf-8").strip()
+
+
+def overview():
+    parts = [
+        "<h1>Componenti</h1>",
+        "<p class=\"lead\">Gli elementi usati su Prossima, divisi come nel design system: "
+        "navigazione, card, form e interfaccia.</p>",
+        "<p>Per ciascuno ci sono il punto del sito in cui compare, l’anteprima e il codice HTML. "
+        "I contenuti sono quelli pubblicati su "
+        "<a href=\"https://prossima.regione.umbria.it/\">prossima.regione.umbria.it</a>.</p>",
+    ]
+    for gid, title, lead, items in GROUPS:
+        links = []
+        for anchor, label, _where, _flush in items:
+            if _ready(anchor):
+                links.append(f'<li><a href="{gid}/index.html#{anchor}">{label}</a></li>')
+        if not links:
+            continue
+        parts.append(
+            f'<section class="sheet" id="{gid}">'
+            f"<h2>{title}</h2>"
+            f"<p>{lead}</p>"
+            f'<ul class="index">{"".join(links)}</ul>'
+            f"</section>"
+        )
+    return "\n".join(parts)
+
+
+def body(group_id, src="anteprime"):
+    group = next(item for item in GROUPS if item[0] == group_id)
+    _gid, title, lead, items = group
     blocks = []
     toc_links = []
-    for anchor, title, where, flush in ITEMS:
-        fragment_path = ANTEPRIME / f"{anchor}.fragment.html"
-        if not fragment_path.exists():
-            continue
-        fragment = fragment_path.read_text(encoding="utf-8").strip()
+    for anchor, label, where, flush in items:
+        fragment = _ready(anchor)
         if not fragment:
             continue
-        toc_links.append(f'<a href="#{anchor}">{title}</a>')
-        blocks.append(_block(anchor, title, where, fragment, flush))
+        toc_links.append(f'<a href="#{anchor}">{label}</a>')
+        blocks.append(_block(anchor, label, where, fragment, flush, src))
     toc = "\n".join(toc_links)
-    joined = "\n".join(blocks)
     return (
-        "<h1>Componenti</h1>"
-        "<p class=\"lead\">Gli elementi presi da Prossima, con il foglio di stile del sito. "
-        "Per ciascuno: dove compare, l’anteprima e il codice HTML.</p>"
-        "<p>I contenuti sono quelli pubblicati su "
-        "<a href=\"https://prossima.regione.umbria.it/\">prossima.regione.umbria.it</a>.</p>"
-        f'<nav class="toc" aria-label="Componenti">{toc}</nav>'
-        f"{joined}"
+        f"<h1>{title}</h1>"
+        f"<p class=\"lead\">{lead}</p>"
+        f'<nav class="toc" aria-label="{escape(title)}">{toc}</nav>'
+        + "\n".join(blocks)
     )
 
 

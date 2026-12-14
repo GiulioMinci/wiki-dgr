@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Card — Linee guida design siti Regione Umbria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css?v=10">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="top">
+    <div class="slim">
+      <div class="band">
+        <a href="https://www.regione.umbria.it/home">Regione Umbria</a>
+      </div>
+    </div>
+    <div class="center">
+      <div class="band">
+        <a class="brand" href="../../index.html">
+          <img class="regione" src="../../img/regione-umbria.png" alt="Regione Umbria, Giunta regionale">
+          <img class="agenda" src="../../img/agenda-digitale.png" alt="Agenda digitale dell'Umbria 2030">
+          <span class="sitename">Linee guida per il design dei siti della Regione Umbria</span>
+        </a>
+      </div>
+    </div>
+    <div class="menubar">
+      <div class="band">
+        <nav class="mainnav" aria-label="Sezioni"><a href="../../index.html">Introduzione</a><a href="../../umbria-facile/index.html">UmbriaFacile</a><a href="../../accesso-unico/index.html">Accesso Unico</a><a href="../../design/index.html" aria-current="page">Design</a></nav>
+      </div>
+    </div>
+  </header>
+  <div class="shell">
+    <div class="frame">
+      <aside class="nav">
+        <button class="nav-toggle" type="button" aria-expanded="false">Indice</button>
+        <nav>
+<p class="group">Guide</p>
+<div><a href="../../index.html">Introduzione</a></div>
+<div><a href="../../umbria-facile/index.html">UmbriaFacile</a></div>
+<div><a href="../../accesso-unico/index.html">Accesso Unico</a></div>
+<p class="group">Design</p>
+<div class="sub"><a href="../../design/index.html">Regole</a></div>
+<div class="sub"><a href="../../design/identita/index.html">Identità e header</a></div>
+<div class="sub"><a href="../../design/esempi/index.html">Esempi di siti</a></div>
+<div class="sub"><a href="../../design/navigazione/index.html">Pagine e menu</a></div>
+<div class="sub"><a href="../../design/schede/index.html">Schede e card</a></div>
+<div class="sub"><a href="../index.html">Componenti</a></div>
+<div class="sub deep"><a href="../navigazione/index.html">Navigazione</a></div>
+<div class="sub deep"><a href="index.html" aria-current="page">Card</a></div>
+<div class="sub deep"><a href="../form/index.html">Form</a></div>
+<div class="sub deep"><a href="../interfaccia/index.html">Interfaccia</a></div>
+<div class="sub"><a href="../../design/conformita/index.html">Verifica e nulla osta</a></div>
+</nav>
+      </aside>
+      <main class="content" id="contenuto">
+        <nav class="crumb" aria-label="Percorso"><a href="../../index.html">Inizio</a><span class="sep" aria-hidden="true">›</span><span>Design</span><span class="sep" aria-hidden="true">›</span><a href="../index.html">Componenti</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Card</span></nav>
+        <h1>Card</h1><p class="lead">Le card usate in home e negli elenchi.</p><nav class="toc" aria-label="Card"><a href="#novita">Card novità</a>
+<a href="#argomento">Card argomento</a>
+<a href="#focus">Card focus</a>
+<a href="#campagna">Card campagna</a>
+<a href="#servizio">Card servizio</a>
+<a href="#progetto">Card progetto</a>
+<a href="#persona">Card persona</a>
+<a href="#teaser">Card teaser</a></nav><section class="specimen" id="novita">
+  <h2>Card novità</h2>
+  <p class="where">Dove: Home di Prossima, sezione Notizie.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Card novità" src="../anteprime/novita.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">article</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-wrapper pb-3 novita-card&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-wrapper rounded bg-white shadow overflow-hidden position-relative&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card no-after rounded d-flex flex-column border-0 bg-white h-100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;row flex-grow-1 px-3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;col-12 pb-2 d-flex flex-column&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-flex gap-3 justify-content-between align-items-center mb-3 pt-4&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;novita-card__chips&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/argomento/agenzia-umbria-notizie/&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;chip chip-simple bg-success text-white text-truncate text-decoration-none&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">                <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;chip-label text-white&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src">                  Agenzia umbria notizie</span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src">                <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">time</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;data novita-card__date&quot;</span> <span class="tok-a">datetime</span>=<span class="tok-s">&quot;2025-09-07&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">15</span><span class="src">              07 SET 2025</span></span>
+<span class="row"><span class="ln" aria-hidden="true">16</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">time</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">17</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">18</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">h3</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-title novita-card__title mb-2&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;novita-title-4397&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">19</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-decoration-none text-dark&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/novita/carlo-acutis-santo-labbraccio-dellumbria-nel-giorno-della-canonizzazione-in-piazza-san-pietro/&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">20</span><span class="src">              Carlo Acutis Santo: l’abbraccio dell’Umbria nel giorno della sua canonizzazione in piazza San Pietro</span></span>
+<span class="row"><span class="ln" aria-hidden="true">21</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">22</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">h3</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">23</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">p</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-text novita-card__text mb-2 flex-grow-1&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">24</span><span class="src">            “La nostra regione - dichiara la presidente Stefania Proietti - oggi vive un momento storico di straordinaria intensità e di immensa gioia. L&amp;#039;Umbria sarà sempre la sua casa spirituale”</span></span>
+<span class="row"><span class="ln" aria-hidden="true">25</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">p</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">26</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;mt-auto&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">27</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;novita-card__cta&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/novita/carlo-acutis-santo-labbraccio-dellumbria-nel-giorno-della-canonizzazione-in-piazza-san-pietro/&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">28</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">29</span><span class="src">                LEGGI TUTTO</span></span>
+<span class="row"><span class="ln" aria-hidden="true">30</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">31</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;visually-hidden&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">32</span><span class="src">                Leggi tutto: Carlo Acutis Santo: l’abbraccio dell’Umbria nel giorno della sua canonizzazione in piazza San Pietro</span></span>
+<span class="row"><span class="ln" aria-hidden="true">33</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">34</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon icon-xs ms-1&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span> <span class="tok-a">focusable</span>=<span class="tok-s">&quot;false&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">35</span><span class="src">                <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;#it-arrow-right&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">36</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">37</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">38</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">39</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">40</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">41</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">42</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-responsive-wrapper mt-2&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">43</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-responsive img-responsive-panoramic&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">44</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">figure</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-wrapper mb-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">45</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">img</span> <span class="tok-a">width</span>=<span class="tok-s">&quot;280&quot;</span> <span class="tok-a">height</span>=<span class="tok-s">&quot;255&quot;</span> <span class="tok-a">src</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/wp-content/uploads/webp/2025/09/Carlo-Acutis-280x280.webp&quot;</span> <span class="tok-a">alt</span>=<span class="tok-s">&quot;Carlo Acutis Santo: l’abbraccio dell’Umbria nel giorno della sua canonizzazione in piazza San Pietro&quot;</span> <span class="tok-p">/&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">46</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">figure</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">47</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">48</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">49</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">50</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">51</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">article</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="argomento">
+  <h2>Card argomento</h2>
+  <p class="where">Dove: Home di Prossima, sezione Argomenti.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Card argomento" src="../anteprime/argomento.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;shadow p-3 mb-3 bg-white rounded position-relative&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/argomento/agenda-digitale/&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-decoration-none text-dark d-flex align-items-center&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">img</span> <span class="tok-a">src</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/wp-content/uploads/2024/05/icona_agenda-digitale-e1718113138925.png&quot;</span> <span class="tok-a">alt</span>=<span class="tok-s">&quot;&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;show-on-large me-3&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span> <span class="tok-a">width</span>=<span class="tok-s">&quot;40&quot;</span> <span class="tok-a">height</span>=<span class="tok-s">&quot;40&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-body&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;h5 card-title font-titillium text-center argomenti-cards__title mb-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">        Agenda digitale</span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="focus">
+  <h2>Card focus</h2>
+  <p class="where">Dove: Home di Prossima, sezione Focus.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Card focus" src="../anteprime/focus.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-wrapper rounded px-3 bg-success shadow position-relative&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card no-after rounded d-flex flex-column border-0 bg-success h-100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-flex flex-column align-items-start&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;avatar mt-3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">img</span> <span class="tok-a">width</span>=<span class="tok-s">&quot;280&quot;</span> <span class="tok-a">height</span>=<span class="tok-s">&quot;280&quot;</span> <span class="tok-a">src</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/wp-content/uploads/2024/05/Unione-europea-280x280.jpg&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-fluid&quot;</span> <span class="tok-a">alt</span>=<span class="tok-s">&quot;L&amp;#039;Umbria, L&amp;#039;Europa e le politiche di coesione&quot;</span> <span class="tok-p">/&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-start&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">h3</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;focus-cards-title h5 mb-2&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-decoration-none text-white&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/focus/le-politiche-di-coesione/&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src">            L&amp;#039;Umbria, L&amp;#039;Europa e le politiche di coesione</span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">h3</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-text-wrapper&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">p</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;focus-cards-description mb-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">15</span><span class="src">            Attraverso la politica di coesione &amp;#8211; principale pilastro del bilancio dell&amp;#8217;Unione Europea per gli investimenti &amp;#8211; la Regione Umbria tramite i fondi strutturali, offre supporto a nuove imprese innovative e alle PMI, crea occupazione sostenibile, migliora l&amp;#8217;ambiente, promuove lo sviluppo rurale, l&amp;#8217;inclusione sociale, l&amp;#8217;efficienza energetica, potenzia le competenze.</span></span>
+<span class="row"><span class="ln" aria-hidden="true">16</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">p</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">17</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">18</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">19</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">20</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;mt-auto text-start pb-3 leggi-tutto&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">21</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-white d-flex align-items-center text-decoration-none&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/focus/le-politiche-di-coesione/&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">22</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">23</span><span class="src">          LEGGI TUTTO</span></span>
+<span class="row"><span class="ln" aria-hidden="true">24</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">25</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;visually-hidden&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">26</span><span class="src">          Leggi tutto: L&amp;#039;Umbria, L&amp;#039;Europa e le politiche di coesione</span></span>
+<span class="row"><span class="ln" aria-hidden="true">27</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">28</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">img</span> <span class="tok-a">src</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/wp-content/themes/portale-regione-umbria/assets/svg/it-arrow-right.svg&quot;</span> <span class="tok-a">alt</span>=<span class="tok-s">&quot;&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;align-middle ms-1&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span> <span class="tok-a">width</span>=<span class="tok-s">&quot;16&quot;</span> <span class="tok-a">height</span>=<span class="tok-s">&quot;16&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">29</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">30</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">31</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">32</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="campagna">
+  <h2>Card campagna</h2>
+  <p class="where">Dove: Home di Prossima, carosello delle campagne.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Card campagna" src="../anteprime/campagna.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/novita/giorno-del-ricordo-presidente-proietti-foibe-capitolo-doloroso-e-atroce-della-nostra-storia/&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-wrapper&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;Giorno del ricordo, presidente Proietti: “Foibe, capitolo doloroso e atroce della nostra storia”&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card card-img no-after&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-responsive-wrapper&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-responsive&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-wrapper&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">img</span> <span class="tok-a">width</span>=<span class="tok-s">&quot;280&quot;</span> <span class="tok-a">height</span>=<span class="tok-s">&quot;158&quot;</span> <span class="tok-a">src</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/wp-content/uploads/webp/2025/02/Giorno-del-ricordo-280x280.webp&quot;</span> <span class="tok-a">alt</span>=<span class="tok-s">&quot;&quot;</span> <span class="tok-p">/&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-overlay&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src">      Giorno del ricordo, presidente Proietti: “Foibe, capitolo doloroso e atroce della nostra storia”</span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="servizio">
+  <h2>Card servizio</h2>
+  <p class="where">Dove: Elenco dei servizi di Prossima.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Card servizio" src="../anteprime/servizio.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-wrapper rounded px-3 bg-white shadow h-100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card no-after rounded d-flex flex-column border-0 bg-white h-100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;row flex-grow-1&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;col-md-12 pb-2 d-flex flex-column&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-flex justify-content-between align-items-center mb-1 pt-4&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;chip chip-simple bg-success text-white&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;chip-label text-white&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/argomento/salute/&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;Argomento: Salute&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">              Salute</span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://accessounico.regione.umbria.it/&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;small&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;Vai a Accesso Unico&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">img</span> <span class="tok-a">src</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/wp-content/uploads/2024/04/Icona-accessounico-1.webp&quot;</span> <span class="tok-a">alt</span>=<span class="tok-s">&quot;Icona Accesso Unico&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">15</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-decoration-none&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://accessounico.regione.umbria.it/it/enti-partecipanti/enti/regione-umbria/salute/accedere-al-proprio-fascicolo-sanitario-elettronico/&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;Vai al servizio: Accedere al proprio Fascicolo Sanitario Elettronico&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">16</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">h5</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-title&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">17</span><span class="src">            Accedere al proprio Fascicolo Sanitario Elettronico</span></span>
+<span class="row"><span class="ln" aria-hidden="true">18</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">h5</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">19</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">20</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-text-wrapper flex-grow-1&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">21</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">p</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-text text-secondary pt-2&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">22</span><span class="src">            Consultare e avere a disposizione online i dati e i documenti digitali riferiti a prestazioni sanitarie ed eventi clinici che compongono la storia clinica personale.</span></span>
+<span class="row"><span class="ln" aria-hidden="true">23</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">p</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">24</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">25</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;mt-3 mb-lg-3 leggi-tutto&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">26</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://accessounico.regione.umbria.it/it/enti-partecipanti/enti/regione-umbria/salute/accedere-al-proprio-fascicolo-sanitario-elettronico/&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;Vai al servizio completo&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">27</span><span class="src">            VAI AL SERVIZIO</span></span>
+<span class="row"><span class="ln" aria-hidden="true">28</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">img</span> <span class="tok-a">src</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/wp-content/themes/portale-regione-umbria/assets/svg/it-arrow-right.svg&quot;</span> <span class="tok-a">alt</span>=<span class="tok-s">&quot;Freccia&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;align-middle&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">29</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">30</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">31</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">32</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">33</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">34</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="progetto">
+  <h2>Card progetto</h2>
+  <p class="where">Dove: Elenco dei progetti di Prossima.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Card progetto" src="../anteprime/progetto.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">article</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-wrapper rounded bg-white shadow progetto-card&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;progetto-card__inner&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;mb-3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;chip chip-simple bg-success text-white&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;chip-label text-white&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">          In corso</span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-decoration-none&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/progetto/insieme-percorsi-inclusivi-e-intergenerazionali-nelle-aree-interne/&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;Leggi il progetto: “INSIEME”: percorsi inclusivi e intergenerazionali nelle Aree Interne&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">h3</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;progetto-card__title mb-2&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">        “INSIEME”: percorsi inclusivi e intergenerazionali nelle Aree Interne</span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">h3</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">15</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">p</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;progetto-card__text mb-3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">16</span><span class="src">      Nelle Aree Interne si promuove socializzazione, inclusione e invecchiamento attivo con attività intergenerazionali in spazi fisici e digitali, collegandosi all&amp;#039;OS 4.6 del PR FESR per rafforzare i legami sociali.</span></span>
+<span class="row"><span class="ln" aria-hidden="true">17</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">p</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">18</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;progetto-card__cta&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/progetto/insieme-percorsi-inclusivi-e-intergenerazionali-nelle-aree-interne/&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">19</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">20</span><span class="src">        LEGGI TUTTO</span></span>
+<span class="row"><span class="ln" aria-hidden="true">21</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">22</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon icon-xs ms-1&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">23</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">24</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">25</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">26</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">27</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">28</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">article</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="persona">
+  <h2>Card persona</h2>
+  <p class="where">Dove: Pagina della Giunta su Prossima.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Card persona" src="../anteprime/persona.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;it-card card border-primary shadow politician-card&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;it-card-image&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">img</span> <span class="tok-a">width</span>=<span class="tok-s">&quot;300&quot;</span> <span class="tok-a">height</span>=<span class="tok-s">&quot;226&quot;</span> <span class="tok-a">src</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/wp-content/uploads/2024/12/presidente-stefania-proietti.jpg&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-fluid&quot;</span> <span class="tok-a">alt</span>=<span class="tok-s">&quot;in foto la presidente stefania proietti&quot;</span> <span class="tok-p">/&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-body&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">h4</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-title&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/persona_pubblica/stefania-proietti/&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">        Stefania Proietti</span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">h4</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">p</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-text mb-2 flex-grow-1&quot;</span> <span class="tok-a">aria-labelledby</span>=<span class="tok-s">&quot;descriptionLabel&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;descriptionLabel&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">        Presidente della Regione Umbria</span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">15</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">p</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">16</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-body&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">17</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">h6</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-title&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">18</span><span class="src">        Contatti:</span></span>
+<span class="row"><span class="ln" aria-hidden="true">19</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">h6</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">20</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-text&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">21</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-flex align-items-center mb-2&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">22</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon me-2&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">23</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">24</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">25</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">26</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">27</span><span class="src">          075/5043502</span></span>
+<span class="row"><span class="ln" aria-hidden="true">28</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">29</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">30</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-flex align-items-center mb-2&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">31</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon me-2&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">32</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">33</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">34</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">35</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">36</span><span class="src">        075/5043501</span></span>
+<span class="row"><span class="ln" aria-hidden="true">37</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">38</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">39</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-flex align-items-center mb-2&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">40</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon me-2&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">41</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">42</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">43</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">44</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;mailto:stefania.proietti@regione.umbria.it&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-decoration-none&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">45</span><span class="src">      stefania.proietti@regione.umbria.it</span></span>
+<span class="row"><span class="ln" aria-hidden="true">46</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">47</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">48</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-flex align-items-center mb-2&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">49</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon me-2&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">50</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">51</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">52</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">53</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;mailto:presidente@regione.umbria.it&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-decoration-none&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">54</span><span class="src">    presidente@regione.umbria.it</span></span>
+<span class="row"><span class="ln" aria-hidden="true">55</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">56</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">57</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-flex align-items-center mb-2&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">58</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon me-2&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">59</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">60</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">61</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">62</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;mailto:segreteriapresidente@regione.umbria.it&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-decoration-none&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">63</span><span class="src">  segreteriapresidente@regione.umbria.it</span></span>
+<span class="row"><span class="ln" aria-hidden="true">64</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">65</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">66</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">67</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">68</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">69</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="teaser">
+  <h2>Card teaser</h2>
+  <p class="where">Dove: Scheda di una novità, nel blocco sull’ufficio.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Card teaser" src="../anteprime/teaser.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card card-teaser card-teaser-info rounded shadow-sm p-3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-body pe-3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">p</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-uppercase text-muted fw-bold&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">      ufficio</span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">p</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">p</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-title text-paragraph-regular-medium-semi mb-3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-decoration-none&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/amministrazione/unita_organizzativa/ufficio-stampa/&quot;</span> <span class="tok-a">data-element</span>=<span class="tok-s">&quot;service-area&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">        Ufficio Stampa</span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">p</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;card-text&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;avatar&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">15</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">img</span> <span class="tok-a">src</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/wp-content/uploads/2024/12/Palazzo-Donini.jpeg&quot;</span> <span class="tok-a">title</span>=<span class="tok-s">&quot;Palazzo Donini&quot;</span> <span class="tok-p">/&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">16</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">17</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+        <footer class="colophon">Testo di lavoro, in forma semplificata. Non sostituisce le specifiche quando saranno approvate.</footer>
+      </main>
+    </div>
+  </div>
+  <script>
+    var btn = document.querySelector(".nav-toggle");
+    var nav = document.querySelector(".nav");
+    btn.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    function fitFrame(frame) {
+      try {
+        var doc = frame.contentDocument;
+        if (!doc || !doc.body) return;
+        var box = frame.parentElement;
+        var preview = frame.closest(".anteprima");
+        var size = preview.getAttribute("data-size") || "full";
+        var inner = size === "mobile" ? 360 : size === "tablet" ? 768 : 1280;
+        var avail = box.clientWidth;
+        if (!avail) return;
+        frame.style.width = inner + "px";
+        frame.style.height = "2400px";
+        var h = doc.body.scrollHeight;
+        var scale = inner > avail ? avail / inner : 1;
+        frame.style.height = h + "px";
+        frame.style.transformOrigin = "top left";
+        frame.style.transform = "scale(" + scale + ")";
+        box.style.height = Math.ceil(h * scale) + "px";
+      } catch (e) {}
+    }
+    document.querySelectorAll("iframe.bd-frame").forEach(function (frame) {
+      frame.addEventListener("load", function () {
+        fitFrame(frame);
+        setTimeout(function () { fitFrame(frame); }, 400);
+        setTimeout(function () { fitFrame(frame); }, 1200);
+      });
+    });
+    window.addEventListener("resize", function () {
+      document.querySelectorAll("iframe.bd-frame").forEach(fitFrame);
+    });
+    document.querySelectorAll(".anteprima").forEach(function (box) {
+      box.querySelectorAll(".viewports button").forEach(function (button) {
+        button.addEventListener("click", function () {
+          box.setAttribute("data-size", button.getAttribute("data-size"));
+          box.querySelectorAll(".viewports button").forEach(function (item) {
+            item.setAttribute("aria-pressed", item === button ? "true" : "false");
+          });
+          fitFrame(box.querySelector("iframe"));
+        });
+      });
+    });
+    document.querySelectorAll(".codebox").forEach(function (box) {
+      var pre = box.querySelector("pre");
+      var toggle = box.querySelector(".code-toggle");
+      if (toggle) {
+        toggle.addEventListener("click", function () {
+          var open = box.classList.toggle("is-open");
+          pre.hidden = !open;
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          toggle.textContent = open ? "Nascondi codice" : "Mostra codice";
+        });
+      }
+      var wrap = box.querySelector(".code-wrap");
+      if (wrap) {
+        wrap.addEventListener("change", function () {
+          pre.classList.toggle("is-wrap", wrap.checked);
+        });
+      }
+      var copy = box.querySelector(".code-copy");
+      if (copy) {
+        copy.addEventListener("click", function () {
+          var lines = box.querySelectorAll(".src");
+          var text = Array.prototype.map.call(lines, function (line) {
+            return line.textContent;
+          }).join("\n");
+          navigator.clipboard.writeText(text).then(function () {
+            copy.textContent = "Copiato";
+            setTimeout(function () { copy.textContent = "Copia"; }, 1500);
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>

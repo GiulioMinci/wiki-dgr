@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form — Linee guida design siti Regione Umbria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css?v=10">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="top">
+    <div class="slim">
+      <div class="band">
+        <a href="https://www.regione.umbria.it/home">Regione Umbria</a>
+      </div>
+    </div>
+    <div class="center">
+      <div class="band">
+        <a class="brand" href="../../index.html">
+          <img class="regione" src="../../img/regione-umbria.png" alt="Regione Umbria, Giunta regionale">
+          <img class="agenda" src="../../img/agenda-digitale.png" alt="Agenda digitale dell'Umbria 2030">
+          <span class="sitename">Linee guida per il design dei siti della Regione Umbria</span>
+        </a>
+      </div>
+    </div>
+    <div class="menubar">
+      <div class="band">
+        <nav class="mainnav" aria-label="Sezioni"><a href="../../index.html">Introduzione</a><a href="../../umbria-facile/index.html">UmbriaFacile</a><a href="../../accesso-unico/index.html">Accesso Unico</a><a href="../../design/index.html" aria-current="page">Design</a></nav>
+      </div>
+    </div>
+  </header>
+  <div class="shell">
+    <div class="frame">
+      <aside class="nav">
+        <button class="nav-toggle" type="button" aria-expanded="false">Indice</button>
+        <nav>
+<p class="group">Guide</p>
+<div><a href="../../index.html">Introduzione</a></div>
+<div><a href="../../umbria-facile/index.html">UmbriaFacile</a></div>
+<div><a href="../../accesso-unico/index.html">Accesso Unico</a></div>
+<p class="group">Design</p>
+<div class="sub"><a href="../../design/index.html">Regole</a></div>
+<div class="sub"><a href="../../design/identita/index.html">Identità e header</a></div>
+<div class="sub"><a href="../../design/esempi/index.html">Esempi di siti</a></div>
+<div class="sub"><a href="../../design/navigazione/index.html">Pagine e menu</a></div>
+<div class="sub"><a href="../../design/schede/index.html">Schede e card</a></div>
+<div class="sub"><a href="../index.html">Componenti</a></div>
+<div class="sub deep"><a href="../navigazione/index.html">Navigazione</a></div>
+<div class="sub deep"><a href="../card/index.html">Card</a></div>
+<div class="sub deep"><a href="index.html" aria-current="page">Form</a></div>
+<div class="sub deep"><a href="../interfaccia/index.html">Interfaccia</a></div>
+<div class="sub"><a href="../../design/conformita/index.html">Verifica e nulla osta</a></div>
+</nav>
+      </aside>
+      <main class="content" id="contenuto">
+        <nav class="crumb" aria-label="Percorso"><a href="../../index.html">Inizio</a><span class="sep" aria-hidden="true">›</span><span>Design</span><span class="sep" aria-hidden="true">›</span><a href="../index.html">Componenti</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Form</span></nav>
+        <h1>Form</h1><p class="lead">Ricerca e filtri.</p><nav class="toc" aria-label="Form"><a href="#hero">Hero di ricerca</a>
+<a href="#ricerca-modale">Modale di ricerca</a>
+<a href="#filtri">Accordion</a>
+<a href="#pulsanti">Pulsanti e chip</a></nav><section class="specimen" id="hero">
+  <h2>Hero di ricerca</h2>
+  <p class="where">Dove: Home di Prossima, prima sezione.</p>
+  <div class="anteprima" data-size="full" data-flush="true">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Hero di ricerca" src="../anteprime/hero.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">section</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;hero-ricerca-agid&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;bg-grey pb-4&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;Ricerca e contenuti in evidenza&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">section</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;it-hero-wrapper it-hero-small-size it-dark it-overlay d-flex align-items-center hero-ricerca-agid&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;Sezione in evidenza&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-responsive-wrapper w-100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-responsive w-100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-wrapper w-100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">img</span> <span class="tok-a">src</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/wp-content/uploads/2024/05/perugia-piazza-iv-novembre-fontana-maggiore.webp&quot;</span> <span class="tok-a">alt</span>=<span class="tok-s">&quot;Fontana Maggiore, Perugia&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;img-fluid w-100&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">p</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;hero-ricerca-agid__credits&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://www.umbriatourism.it/it/search?keywords=Fontana%20Maggiore%2C%20Perugia&quot;</span> <span class="tok-a">rel</span>=<span class="tok-s">&quot;noopener noreferrer&quot;</span> <span class="tok-a">target</span>=<span class="tok-s">&quot;_blank&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">        Fontana Maggiore, Perugia</span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;visually-hidden&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src">          (si apre in una nuova finestra)</span></span>
+<span class="row"><span class="ln" aria-hidden="true">15</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">16</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">17</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">p</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">18</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;container position-absolute top-50 start-50 translate-middle hero-ricerca-agid__content&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">19</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;row justify-content-center align-items-center&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">20</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">h2</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;text-white mb-4&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">21</span><span class="src">          Cosa stai cercando?</span></span>
+<span class="row"><span class="ln" aria-hidden="true">22</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">h2</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">23</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;items-wrapper d-flex flex-wrap ms-lg-0 pb-2 d-none d-md-block&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">24</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">ul</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;list-inline d-flex flex-wrap&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">25</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">li</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;list-item me-3 mb-3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">26</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;btn btn-outline-secondary bg-white text-dark border-0&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/focus/giubileo-2025/&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">27</span><span class="src">                <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">28</span><span class="src">                  Umbria Giubileo 2025</span></span>
+<span class="row"><span class="ln" aria-hidden="true">29</span><span class="src">                <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">30</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">31</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">32</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">li</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;list-item me-3 mb-3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">33</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;btn btn-outline-secondary bg-white text-dark border-0&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/focus/le-politiche-di-coesione/&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">34</span><span class="src">                <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">35</span><span class="src">                  L&amp;#039;Umbria, L&amp;#039;Europa e le politiche di coesione</span></span>
+<span class="row"><span class="ln" aria-hidden="true">36</span><span class="src">                <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">37</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">38</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">39</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">li</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;list-item me-3 mb-3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">40</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;btn btn-outline-secondary bg-white text-dark border-0&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/focus/pac-politica-agricola-comune/&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">41</span><span class="src">                <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">42</span><span class="src">                  PAC - Politica Agricola Comune</span></span>
+<span class="row"><span class="ln" aria-hidden="true">43</span><span class="src">                <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">44</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">45</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">46</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">ul</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">47</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">48</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">49</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;search-form shadow-lg p-1 mb-2 rounded hero-ricerca-agid__search&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">50</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;col-12 d-flex justify-content-center&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">51</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">form</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-flex align-items-center w-100&quot;</span> <span class="tok-a">action</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/&quot;</span> <span class="tok-a">method</span>=<span class="tok-s">&quot;get&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;search&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">52</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;autocomplete&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;visually-hidden&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">53</span><span class="src">              Cerca contenuti</span></span>
+<span class="row"><span class="ln" aria-hidden="true">54</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">55</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;position-relative d-flex w-100 align-items-center justify-content-center&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">56</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;search&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-control me-2&quot;</span> <span class="tok-a">placeholder</span>=<span class="tok-s">&quot;Inizia a digitare&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;autocomplete&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;s&quot;</span> <span class="tok-a">autocomplete</span>=<span class="tok-s">&quot;off&quot;</span> <span class="tok-a">aria-autocomplete</span>=<span class="tok-s">&quot;list&quot;</span> <span class="tok-a">aria-controls</span>=<span class="tok-s">&quot;autocomplete-list&quot;</span> <span class="tok-a">aria-expanded</span>=<span class="tok-s">&quot;false&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">57</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">button</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;btn btn-primary d-none d-md-flex align-items-center justify-content-center&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;submit&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">58</span><span class="src">                Cerca</span></span>
+<span class="row"><span class="ln" aria-hidden="true">59</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">button</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">60</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">ul</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;autocomplete-list list-group position-center&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;autocomplete-list&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;listbox&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;Suggerimenti di ricerca&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">61</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">ul</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">62</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">63</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">form</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">64</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">65</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">66</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">67</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">section</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">68</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">section</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="ricerca-modale">
+  <h2>Modale di ricerca</h2>
+  <p class="where">Dove: Finestra di ricerca delle pagine di Prossima.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Modale di ricerca" src="../anteprime/ricerca-modale.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;modal fade search-modal&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;search-modal&quot;</span> <span class="tok-a">tabindex</span>=<span class="tok-s">&quot;-1&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;dialog&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;modal-dialog modal-lg&quot;</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;document&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;modal-content perfect-scrollbar&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;modal-body&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">form</span> <span class="tok-a">role</span>=<span class="tok-s">&quot;search&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;search-form-modal&quot;</span> <span class="tok-a">method</span>=<span class="tok-s">&quot;get&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;search-form&quot;</span> <span class="tok-a">action</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;container&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;row variable-gutters&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;col&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">                <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;modal-title&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">button</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;search-link d-md-none&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;button&quot;</span> <span class="tok-a">data-bs-toggle</span>=<span class="tok-s">&quot;modal&quot;</span> <span class="tok-a">data-bs-target</span>=<span class="tok-s">&quot;#search-modal&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;Cerca nel sito&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon icon-md&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">                      <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;#it-arrow-left&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">15</span><span class="src">                <span class="tok-p">&lt;/</span><span class="tok-t">button</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">16</span><span class="src">                <span class="tok-p">&lt;</span><span class="tok-t">h2</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">17</span><span class="src">                  Cerca</span></span>
+<span class="row"><span class="ln" aria-hidden="true">18</span><span class="src">                <span class="tok-p">&lt;/</span><span class="tok-t">h2</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">19</span><span class="src">                <span class="tok-p">&lt;</span><span class="tok-t">button</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;search-link d-none d-md-block&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;button&quot;</span> <span class="tok-a">data-bs-toggle</span>=<span class="tok-s">&quot;modal&quot;</span> <span class="tok-a">data-bs-target</span>=<span class="tok-s">&quot;#search-modal&quot;</span> <span class="tok-a">data-dismiss</span>=<span class="tok-s">&quot;modal&quot;</span> <span class="tok-a">aria-label</span>=<span class="tok-s">&quot;Chiudi e torna alla pagina precedente&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">20</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon icon-md&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">21</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;#it-close-big&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">22</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">23</span><span class="src">                <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">24</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">button</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">25</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">26</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-group&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">27</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;input-group&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">28</span><span class="src">                <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;input-group-prepend&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">29</span><span class="src">                  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;input-group-text&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">30</span><span class="src">                    <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon icon-md&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">31</span><span class="src">                      <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;#it-search&quot;</span> <span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">32</span><span class="src">                    <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">33</span><span class="src">                  <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">34</span><span class="src">                <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">35</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">36</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;search&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">37</span><span class="src">                Con Etichetta</span></span>
+<span class="row"><span class="ln" aria-hidden="true">38</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">39</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;search&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-control&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;search&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;s&quot;</span> <span class="tok-a">placeholder</span>=<span class="tok-s">&quot;Cerca su Prossima&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;&quot;</span> <span class="tok-p">/&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">40</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">41</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">button</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;submit&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;btn btn-primary&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">42</span><span class="src">              <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">43</span><span class="src">                Cerca</span></span>
+<span class="row"><span class="ln" aria-hidden="true">44</span><span class="src">              <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">45</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">button</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">46</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">47</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">48</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">49</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">50</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">form</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">51</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">52</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">53</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">54</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="filtri">
+  <h2>Accordion</h2>
+  <p class="where">Dove: Elenchi di Prossima, per filtrare i risultati.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Accordion" src="../anteprime/filtri.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;accordion&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;accordionFilters&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;accordion-item&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">h2</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;accordion-header&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;headingArgomenti&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">button</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;accordion-button collapsed&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;button&quot;</span> <span class="tok-a">data-bs-toggle</span>=<span class="tok-s">&quot;collapse&quot;</span> <span class="tok-a">data-bs-target</span>=<span class="tok-s">&quot;#collapseArgomenti&quot;</span> <span class="tok-a">aria-expanded</span>=<span class="tok-s">&quot;false&quot;</span> <span class="tok-a">aria-controls</span>=<span class="tok-s">&quot;collapseArgomenti&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">        Argomenti</span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">span</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;accordion-icon ms-auto&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">svg</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;icon icon-sm icon-primary&quot;</span> <span class="tok-a">aria-hidden</span>=<span class="tok-s">&quot;true&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">use</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;#it-expand&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">use</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">svg</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">11</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">12</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">button</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">13</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">h2</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">14</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;collapseArgomenti&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;accordion-collapse collapse&quot;</span> <span class="tok-a">aria-labelledby</span>=<span class="tok-s">&quot;headingArgomenti&quot;</span> <span class="tok-a">data-bs-parent</span>=<span class="tok-s">&quot;#accordionFilters&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">15</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;accordion-body&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">16</span><span class="src">      <span class="tok-p">&lt;</span><span class="tok-t">ul</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;list-unstyled&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">17</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">18</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">19</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;436&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-436&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">20</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-436&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">21</span><span class="src">              Agenda digitale</span></span>
+<span class="row"><span class="ln" aria-hidden="true">22</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">23</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">24</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">25</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">26</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">27</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1100&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">28</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1100&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">29</span><span class="src">              Agenzia umbria notizie</span></span>
+<span class="row"><span class="ln" aria-hidden="true">30</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">31</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">32</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">33</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">34</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">35</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;437&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-437&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">36</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-437&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">37</span><span class="src">              Agricoltura e sviluppo rurale</span></span>
+<span class="row"><span class="ln" aria-hidden="true">38</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">39</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">40</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">41</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">42</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">43</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;438&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-438&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">44</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-438&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">45</span><span class="src">              Ambiente</span></span>
+<span class="row"><span class="ln" aria-hidden="true">46</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">47</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">48</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">49</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">50</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">51</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1176&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1176&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">52</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1176&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">53</span><span class="src">              Attività generali</span></span>
+<span class="row"><span class="ln" aria-hidden="true">54</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">55</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">56</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">57</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">58</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">59</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;440&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-440&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">60</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-440&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">61</span><span class="src">              Attività produttive e imprese</span></span>
+<span class="row"><span class="ln" aria-hidden="true">62</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">63</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">64</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">65</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">66</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">67</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;483&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-483&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">68</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-483&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">69</span><span class="src">              Bilancio</span></span>
+<span class="row"><span class="ln" aria-hidden="true">70</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">71</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">72</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">73</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">74</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">75</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1210&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1210&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">76</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1210&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">77</span><span class="src">              Commercio</span></span>
+<span class="row"><span class="ln" aria-hidden="true">78</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">79</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">80</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">81</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">82</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">83</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;441&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-441&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">84</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-441&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">85</span><span class="src">              Cultura</span></span>
+<span class="row"><span class="ln" aria-hidden="true">86</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">87</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">88</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">89</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">90</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">91</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;442&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-442&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">92</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-442&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">93</span><span class="src">              Edilizia, casa</span></span>
+<span class="row"><span class="ln" aria-hidden="true">94</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">95</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">96</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">97</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">98</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">99</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;444&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-444&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">100</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-444&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">101</span><span class="src">              Energia</span></span>
+<span class="row"><span class="ln" aria-hidden="true">102</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">103</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">104</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">105</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">106</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">107</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1209&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1209&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">108</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1209&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">109</span><span class="src">              Formazione professionale</span></span>
+<span class="row"><span class="ln" aria-hidden="true">110</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">111</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">112</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">113</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">114</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">115</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1208&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1208&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">116</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1208&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">117</span><span class="src">              Giunta regionale</span></span>
+<span class="row"><span class="ln" aria-hidden="true">118</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">119</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">120</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">121</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">122</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">123</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1207&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1207&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">124</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1207&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">125</span><span class="src">              Industria</span></span>
+<span class="row"><span class="ln" aria-hidden="true">126</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">127</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">128</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">129</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">130</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">131</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1206&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1206&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">132</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1206&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">133</span><span class="src">              Informazione</span></span>
+<span class="row"><span class="ln" aria-hidden="true">134</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">135</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">136</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">137</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">138</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">139</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;445&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-445&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">140</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-445&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">141</span><span class="src">              Infrastrutture e trasporti</span></span>
+<span class="row"><span class="ln" aria-hidden="true">142</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">143</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">144</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">145</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">146</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">147</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1205&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1205&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">148</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1205&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">149</span><span class="src">              Innovazione</span></span>
+<span class="row"><span class="ln" aria-hidden="true">150</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">151</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">152</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">153</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">154</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">155</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;457&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-457&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">156</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-457&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">157</span><span class="src">              Istruzione</span></span>
+<span class="row"><span class="ln" aria-hidden="true">158</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">159</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">160</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">161</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">162</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">163</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1204&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1204&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">164</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1204&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">165</span><span class="src">              Lavoro</span></span>
+<span class="row"><span class="ln" aria-hidden="true">166</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">167</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">168</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">169</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">170</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">171</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;458&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-458&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">172</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-458&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">173</span><span class="src">              Lavoro e formazione</span></span>
+<span class="row"><span class="ln" aria-hidden="true">174</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">175</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">176</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">177</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">178</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">179</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1139&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1139&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">180</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1139&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">181</span><span class="src">              Lavoro, Formazione</span></span>
+<span class="row"><span class="ln" aria-hidden="true">182</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">183</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">184</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">185</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">186</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">187</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;463&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-463&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">188</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-463&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">189</span><span class="src">              Opere pubbliche</span></span>
+<span class="row"><span class="ln" aria-hidden="true">190</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">191</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">192</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">193</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">194</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">195</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1203&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1203&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">196</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1203&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">197</span><span class="src">              Paesaggio</span></span>
+<span class="row"><span class="ln" aria-hidden="true">198</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">199</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">200</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">201</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">202</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">203</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;462&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-462&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">204</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-462&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">205</span><span class="src">              Paesaggio, Territorio, Urbanistica</span></span>
+<span class="row"><span class="ln" aria-hidden="true">206</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">207</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">208</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">209</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">210</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">211</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1202&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1202&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">212</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1202&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">213</span><span class="src">              Parità di genere</span></span>
+<span class="row"><span class="ln" aria-hidden="true">214</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">215</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">216</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">217</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">218</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">219</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1201&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1201&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">220</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1201&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">221</span><span class="src">              Pesca</span></span>
+<span class="row"><span class="ln" aria-hidden="true">222</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">223</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">224</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">225</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">226</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">227</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1062&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1062&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">228</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1062&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">229</span><span class="src">              Piano di sviluppo</span></span>
+<span class="row"><span class="ln" aria-hidden="true">230</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">231</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">232</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">233</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">234</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">235</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;459&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-459&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">236</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-459&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">237</span><span class="src">              PNRR</span></span>
+<span class="row"><span class="ln" aria-hidden="true">238</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">239</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">240</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">241</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">242</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">243</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1200&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1200&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">244</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1200&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">245</span><span class="src">              Politiche abitative</span></span>
+<span class="row"><span class="ln" aria-hidden="true">246</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">247</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">248</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">249</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">250</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">251</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1198&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1198&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">252</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1198&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">253</span><span class="src">              Politiche venatorie</span></span>
+<span class="row"><span class="ln" aria-hidden="true">254</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">255</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">256</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">257</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">258</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">259</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1197&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1197&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">260</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1197&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">261</span><span class="src">              Presidenza</span></span>
+<span class="row"><span class="ln" aria-hidden="true">262</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">263</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">264</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">265</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">266</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">267</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;447&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-447&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">268</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-447&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">269</span><span class="src">              Protezione Civile</span></span>
+<span class="row"><span class="ln" aria-hidden="true">270</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">271</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">272</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">273</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">274</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">275</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;443&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-443&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">276</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-443&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">277</span><span class="src">              Salute</span></span>
+<span class="row"><span class="ln" aria-hidden="true">278</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">279</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">280</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">281</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">282</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">283</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1104&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1104&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">284</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1104&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">285</span><span class="src">              Sisma</span></span>
+<span class="row"><span class="ln" aria-hidden="true">286</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">287</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">288</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">289</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">290</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">291</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;461&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-461&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">292</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-461&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">293</span><span class="src">              Sociale</span></span>
+<span class="row"><span class="ln" aria-hidden="true">294</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">295</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">296</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">297</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">298</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">299</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1196&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1196&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">300</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1196&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">301</span><span class="src">              Sport</span></span>
+<span class="row"><span class="ln" aria-hidden="true">302</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">303</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">304</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">305</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">306</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">307</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1180&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1180&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">308</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1180&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">309</span><span class="src">              Sport</span></span>
+<span class="row"><span class="ln" aria-hidden="true">310</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">311</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">312</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">313</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">314</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">315</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1179&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1179&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">316</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1179&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">317</span><span class="src">              Territorio</span></span>
+<span class="row"><span class="ln" aria-hidden="true">318</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">319</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">320</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">321</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">322</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">323</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;528&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-528&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">324</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-528&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">325</span><span class="src">              Trasparenza amministrativa</span></span>
+<span class="row"><span class="ln" aria-hidden="true">326</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">327</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">328</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">329</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">330</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">331</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1195&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1195&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">332</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1195&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">333</span><span class="src">              Trasporti</span></span>
+<span class="row"><span class="ln" aria-hidden="true">334</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">335</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">336</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">337</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">338</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">339</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1149&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1149&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">340</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1149&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">341</span><span class="src">              Turismo</span></span>
+<span class="row"><span class="ln" aria-hidden="true">342</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">343</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">344</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">345</span><span class="src">        <span class="tok-p">&lt;</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">346</span><span class="src">          <span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check my-0&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">347</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">input</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;checkbox&quot;</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-input&quot;</span> <span class="tok-a">name</span>=<span class="tok-s">&quot;argomenti&quot;</span> <span class="tok-a">value</span>=<span class="tok-s">&quot;1075&quot;</span> <span class="tok-a">id</span>=<span class="tok-s">&quot;check-argomenti-1075&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">348</span><span class="src">            <span class="tok-p">&lt;</span><span class="tok-t">label</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;form-check-label&quot;</span> <span class="tok-a">for</span>=<span class="tok-s">&quot;check-argomenti-1075&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">349</span><span class="src">              Turismo , Sport, Caccia e pesca</span></span>
+<span class="row"><span class="ln" aria-hidden="true">350</span><span class="src">            <span class="tok-p">&lt;/</span><span class="tok-t">label</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">351</span><span class="src">          <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">352</span><span class="src">        <span class="tok-p">&lt;/</span><span class="tok-t">li</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">353</span><span class="src">      <span class="tok-p">&lt;/</span><span class="tok-t">ul</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">354</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">355</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">356</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">357</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+<section class="specimen" id="pulsanti">
+  <h2>Pulsanti e chip</h2>
+  <p class="where">Dove: Pulsante di ricerca nell’hero e chip sulla card novità.</p>
+  <div class="anteprima" data-size="full">
+    <div class="anteprima__tools">
+      <h3>Anteprima</h3>
+      <div class="viewports" role="group" aria-label="Larghezza dell'anteprima">
+        <span>Anteprima:</span>
+        <button type="button" data-size="mobile" aria-pressed="false">mobile</button>
+        <button type="button" data-size="tablet" aria-pressed="false">tablet</button>
+        <button type="button" data-size="full" aria-pressed="true">full</button>
+      </div>
+    </div>
+    <div class="anteprima__stage">
+      <div class="anteprima__frame">
+        <iframe class="bd-frame" title="Anteprima: Pulsanti e chip" src="../anteprime/pulsanti.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="codebox">
+    <div class="codebox__tools">
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
+    </div>
+    <pre class="codebox__pre" hidden><code><span class="row"><span class="ln" aria-hidden="true">1</span><span class="src"><span class="tok-p">&lt;</span><span class="tok-t">div</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;d-flex flex-wrap align-items-center gap-3 p-3&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">2</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">button</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;btn btn-primary d-none d-md-flex align-items-center justify-content-center&quot;</span> <span class="tok-a">type</span>=<span class="tok-s">&quot;submit&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">3</span><span class="src">    Cerca</span></span>
+<span class="row"><span class="ln" aria-hidden="true">4</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">button</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">5</span><span class="src">  <span class="tok-p">&lt;</span><span class="tok-t">a</span> <span class="tok-a">class</span>=<span class="tok-s">&quot;btn btn-outline-secondary bg-white text-dark border-0&quot;</span> <span class="tok-a">href</span>=<span class="tok-s">&quot;https://prossima.regione.umbria.it/focus/giubileo-2025/&quot;</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">6</span><span class="src">    <span class="tok-p">&lt;</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">7</span><span class="src">      Umbria Giubileo 2025</span></span>
+<span class="row"><span class="ln" aria-hidden="true">8</span><span class="src">    <span class="tok-p">&lt;/</span><span class="tok-t">span</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">9</span><span class="src">  <span class="tok-p">&lt;/</span><span class="tok-t">a</span><span class="tok-p">&gt;</span></span></span>
+<span class="row"><span class="ln" aria-hidden="true">10</span><span class="src"><span class="tok-p">&lt;/</span><span class="tok-t">div</span><span class="tok-p">&gt;</span></span></span></code></pre>
+  </div>
+</section>
+
+        <footer class="colophon">Testo di lavoro, in forma semplificata. Non sostituisce le specifiche quando saranno approvate.</footer>
+      </main>
+    </div>
+  </div>
+  <script>
+    var btn = document.querySelector(".nav-toggle");
+    var nav = document.querySelector(".nav");
+    btn.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    function fitFrame(frame) {
+      try {
+        var doc = frame.contentDocument;
+        if (!doc || !doc.body) return;
+        var box = frame.parentElement;
+        var preview = frame.closest(".anteprima");
+        var size = preview.getAttribute("data-size") || "full";
+        var inner = size === "mobile" ? 360 : size === "tablet" ? 768 : 1280;
+        var avail = box.clientWidth;
+        if (!avail) return;
+        frame.style.width = inner + "px";
+        frame.style.height = "2400px";
+        var h = doc.body.scrollHeight;
+        var scale = inner > avail ? avail / inner : 1;
+        frame.style.height = h + "px";
+        frame.style.transformOrigin = "top left";
+        frame.style.transform = "scale(" + scale + ")";
+        box.style.height = Math.ceil(h * scale) + "px";
+      } catch (e) {}
+    }
+    document.querySelectorAll("iframe.bd-frame").forEach(function (frame) {
+      frame.addEventListener("load", function () {
+        fitFrame(frame);
+        setTimeout(function () { fitFrame(frame); }, 400);
+        setTimeout(function () { fitFrame(frame); }, 1200);
+      });
+    });
+    window.addEventListener("resize", function () {
+      document.querySelectorAll("iframe.bd-frame").forEach(fitFrame);
+    });
+    document.querySelectorAll(".anteprima").forEach(function (box) {
+      box.querySelectorAll(".viewports button").forEach(function (button) {
+        button.addEventListener("click", function () {
+          box.setAttribute("data-size", button.getAttribute("data-size"));
+          box.querySelectorAll(".viewports button").forEach(function (item) {
+            item.setAttribute("aria-pressed", item === button ? "true" : "false");
+          });
+          fitFrame(box.querySelector("iframe"));
+        });
+      });
+    });
+    document.querySelectorAll(".codebox").forEach(function (box) {
+      var pre = box.querySelector("pre");
+      var toggle = box.querySelector(".code-toggle");
+      if (toggle) {
+        toggle.addEventListener("click", function () {
+          var open = box.classList.toggle("is-open");
+          pre.hidden = !open;
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          toggle.textContent = open ? "Nascondi codice" : "Mostra codice";
+        });
+      }
+      var wrap = box.querySelector(".code-wrap");
+      if (wrap) {
+        wrap.addEventListener("change", function () {
+          pre.classList.toggle("is-wrap", wrap.checked);
+        });
+      }
+      var copy = box.querySelector(".code-copy");
+      if (copy) {
+        copy.addEventListener("click", function () {
+          var lines = box.querySelectorAll(".src");
+          var text = Array.prototype.map.call(lines, function (line) {
+            return line.textContent;
+          }).join("\n");
+          navigator.clipboard.writeText(text).then(function () {
+            copy.textContent = "Copiato";
+            setTimeout(function () { copy.textContent = "Copia"; }, 1500);
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>

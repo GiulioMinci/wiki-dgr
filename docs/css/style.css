@@ -150,6 +150,7 @@ a:hover { color: var(--green); }
 }
 
 .nav .sub a { padding-left: 1.7rem; }
+.nav .deep a { padding-left: 2.55rem; }
 
 .crumb {
   display: flex;
@@ -414,6 +415,9 @@ ol.steps h3 { margin-top: 0; }
 }
 
 .toc a:hover { border-color: var(--green); }
+
+.index { margin: 0.2rem 0 0.4rem; padding-left: 1.2rem; }
+.index li { margin: 0.2rem 0; }
 
 .sheet {
   scroll-margin-top: 1rem;
