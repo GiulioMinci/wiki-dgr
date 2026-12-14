@@ -3,25 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Introduzione — Siti e servizi digitali</title>
+  <title>Introduzione — Linee guida design siti Regione Umbria</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=7">
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
   <header class="top">
-    <div class="brands">
-      <a class="mark" href="index.html"><img class="regione" src="img/regione-umbria.png" alt="Regione Umbria, Giunta regionale"></a>
-      <a class="mark" href="index.html"><img class="agenda" src="img/agenda-digitale.png" alt="Agenda digitale dell'Umbria 2030"></a>
+    <div class="slim">
+      <div class="band">
+        <a href="https://www.regione.umbria.it/home">Regione Umbria</a>
+      </div>
     </div>
-    <a class="sitename" href="index.html">Siti e servizi digitali</a>
+    <div class="center">
+      <div class="band">
+        <a class="brand" href="index.html">
+          <img class="regione" src="img/regione-umbria.png" alt="Regione Umbria, Giunta regionale">
+          <img class="agenda" src="img/agenda-digitale.png" alt="Agenda digitale dell'Umbria 2030">
+          <span class="sitename">Linee guida per il design dei siti della Regione Umbria</span>
+        </a>
+      </div>
+    </div>
+    <div class="menubar">
+      <div class="band">
+        <nav class="mainnav" aria-label="Sezioni"><a href="index.html" aria-current="page">Introduzione</a><a href="umbria-facile/index.html">UmbriaFacile</a><a href="accesso-unico/index.html">Accesso Unico</a><a href="design/index.html">Design</a></nav>
+      </div>
+    </div>
   </header>
   <div class="shell">
-    <aside class="nav">
-      <button class="nav-toggle" type="button" aria-expanded="false">Indice</button>
-      <nav>
+    <div class="frame">
+      <aside class="nav">
+        <button class="nav-toggle" type="button" aria-expanded="false">Indice</button>
+        <nav>
 <p class="group">Guide</p>
 <div><a href="index.html" aria-current="page">Introduzione</a></div>
 <div><a href="umbria-facile/index.html">UmbriaFacile</a></div>
@@ -32,11 +47,13 @@
 <div class="sub"><a href="design/esempi/index.html">Esempi di siti</a></div>
 <div class="sub"><a href="design/navigazione/index.html">Pagine e menu</a></div>
 <div class="sub"><a href="design/schede/index.html">Schede e card</a></div>
+<div class="sub"><a href="kit/index.html">Componenti</a></div>
 <div class="sub"><a href="design/conformita/index.html">Verifica e nulla osta</a></div>
 </nav>
-    </aside>
-    <main class="content" id="contenuto">
-      
+      </aside>
+      <main class="content" id="contenuto">
+        <nav class="crumb" aria-label="Percorso"><span aria-current="page">Inizio</span></nav>
+        
 <h1>Siti e servizi digitali</h1>
 <p class="lead">Qui trovi le indicazioni per pubblicare un servizio su UmbriaFacile o Accesso Unico e per realizzare i siti dell’amministrazione regionale.</p>
 <div class="banner">Questa è una bozza di lavoro: i contenuti sono stati riordinati e semplificati, senza modificarne il significato.</div>
@@ -51,6 +68,7 @@
   <li>Vai a <a href="accesso-unico/index.html">Accesso Unico</a> per pubblicare un servizio nel portale e distinguere le informazioni dalla procedura online.</li>
   <li>Vai a <a href="design/index.html">Design</a> per progettare siti e interfacce: trovi le regole comuni e i modelli di schede e card.</li>
   <li>Vai a <a href="design/esempi/index.html">Esempi di siti</a> per vedere homepage già online e alcuni esempi teorici.</li>
+  <li>Vai a <a href="kit/index.html">Componenti</a> per vedere header e card con Bootstrap Italia, come sul sito Prossima.</li>
 </ul>
 <p>Le tre sezioni sono collegate. Per esempio, le regole di design spiegano come presentare un servizio; le sezioni Accesso Unico e UmbriaFacile spiegano come pubblicarlo nei rispettivi canali.</p>
 <h2>Come leggere le regole di design</h2>
@@ -63,8 +81,9 @@
 </ul>
 <p>Figure ed esempi mostrano un modo possibile. Non impongono un layout.</p>
 
-      <footer class="colophon">Testo di lavoro, in forma semplificata. Non sostituisce le specifiche quando saranno approvate.</footer>
-    </main>
+        <footer class="colophon">Testo di lavoro, in forma semplificata. Non sostituisce le specifiche quando saranno approvate.</footer>
+      </main>
+    </div>
   </div>
   <script>
     var btn = document.querySelector(".nav-toggle");
@@ -72,6 +91,52 @@
     btn.addEventListener("click", function () {
       var open = nav.classList.toggle("is-open");
       btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.querySelectorAll("iframe.bd-frame").forEach(function (frame) {
+      function fit() {
+        try {
+          var doc = frame.contentDocument;
+          if (!doc) return;
+          frame.style.height = doc.documentElement.scrollHeight + "px";
+        } catch (e) {}
+      }
+      frame.addEventListener("load", function () {
+        fit();
+        setTimeout(fit, 400);
+        setTimeout(fit, 1200);
+      });
+    });
+    document.querySelectorAll(".anteprima").forEach(function (box) {
+      box.querySelectorAll(".viewports button").forEach(function (button) {
+        button.addEventListener("click", function () {
+          box.setAttribute("data-size", button.getAttribute("data-size"));
+          box.querySelectorAll(".viewports button").forEach(function (item) {
+            item.setAttribute("aria-pressed", item === button ? "true" : "false");
+          });
+        });
+      });
+    });
+    document.querySelectorAll(".codebox").forEach(function (box) {
+      var pre = box.querySelector("pre");
+      var wrap = box.querySelector(".code-wrap");
+      if (wrap) {
+        wrap.addEventListener("change", function () {
+          pre.classList.toggle("is-wrap", wrap.checked);
+        });
+      }
+      var copy = box.querySelector(".code-copy");
+      if (copy) {
+        copy.addEventListener("click", function () {
+          var lines = box.querySelectorAll(".src");
+          var text = Array.prototype.map.call(lines, function (line) {
+            return line.textContent;
+          }).join("\n");
+          navigator.clipboard.writeText(text).then(function () {
+            copy.textContent = "Copiato";
+            setTimeout(function () { copy.textContent = "Copia"; }, 1500);
+          });
+        });
+      }
     });
   </script>
 </body>

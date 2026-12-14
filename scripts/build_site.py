@@ -2,6 +2,8 @@
 """Generate the static pages. Run from anywhere: python scripts/build_site.py"""
 from pathlib import Path
 
+from componenti import body as componenti_body
+
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 
 NAV = [
@@ -15,6 +17,7 @@ NAV = [
     ("esempi", "Esempi di siti", "design/esempi/index.html"),
     ("pagine", "Pagine e menu", "design/navigazione/index.html"),
     ("schede", "Schede e card", "design/schede/index.html"),
+    ("kit", "Componenti", "kit/index.html"),
     ("verifica", "Verifica e nulla osta", "design/conformita/index.html"),
 ]
 
@@ -22,6 +25,23 @@ NAV = [
 def href(from_rel, to_rel):
     start = Path(from_rel).parent
     return Path(__import__("os").path.relpath(to_rel, start)).as_posix()
+
+
+def topnav_html(from_rel, current):
+    design_keys = {"regole", "identita", "esempi", "pagine", "schede", "kit", "verifica"}
+    items = [
+        ("home", "Introduzione", "index.html"),
+        ("uf", "UmbriaFacile", "umbria-facile/index.html"),
+        ("au", "Accesso Unico", "accesso-unico/index.html"),
+        ("design", "Design", "design/index.html"),
+    ]
+    parts = ['<nav class="mainnav" aria-label="Sezioni">']
+    for key, label, target in items:
+        on = key == current or (key == "design" and current in design_keys)
+        current_attr = ' aria-current="page"' if on else ""
+        parts.append(f'<a href="{href(from_rel, target)}"{current_attr}>{label}</a>')
+    parts.append("</nav>")
+    return "".join(parts)
 
 
 def nav_html(from_rel, current):
@@ -42,6 +62,30 @@ def nav_html(from_rel, current):
     return "\n".join(parts)
 
 
+def crumb_html(from_rel, current):
+    group = ""
+    label = "Introduzione"
+    for item in NAV:
+        if item[0] == "group":
+            group = item[1]
+            continue
+        if item[0] == current:
+            label = item[1]
+            break
+    home = href(from_rel, "index.html")
+    if current == "home":
+        return f'<nav class="crumb" aria-label="Percorso"><span aria-current="page">Inizio</span></nav>'
+    return (
+        f'<nav class="crumb" aria-label="Percorso">'
+        f'<a href="{home}">Inizio</a>'
+        f'<span class="sep" aria-hidden="true">›</span>'
+        f'<span>{group}</span>'
+        f'<span class="sep" aria-hidden="true">›</span>'
+        f'<span aria-current="page">{label}</span>'
+        f'</nav>'
+    )
+
+
 def page(rel, key, title, body):
     css = href(rel, "css/style.css")
     home = href(rel, "index.html")
@@ -52,30 +96,47 @@ def page(rel, key, title, body):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{title} — Siti e servizi digitali</title>
+  <title>{title} — Linee guida design siti Regione Umbria</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{css}?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{css}?v=7">
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
   <header class="top">
-    <div class="brands">
-      <a class="mark" href="{home}"><img class="regione" src="{logo_regione}" alt="Regione Umbria, Giunta regionale"></a>
-      <a class="mark" href="{home}"><img class="agenda" src="{logo_agenda}" alt="Agenda digitale dell'Umbria 2030"></a>
+    <div class="slim">
+      <div class="band">
+        <a href="https://www.regione.umbria.it/home">Regione Umbria</a>
+      </div>
     </div>
-    <a class="sitename" href="{home}">Siti e servizi digitali</a>
+    <div class="center">
+      <div class="band">
+        <a class="brand" href="{home}">
+          <img class="regione" src="{logo_regione}" alt="Regione Umbria, Giunta regionale">
+          <img class="agenda" src="{logo_agenda}" alt="Agenda digitale dell'Umbria 2030">
+          <span class="sitename">Linee guida per il design dei siti della Regione Umbria</span>
+        </a>
+      </div>
+    </div>
+    <div class="menubar">
+      <div class="band">
+        {topnav_html(rel, key)}
+      </div>
+    </div>
   </header>
   <div class="shell">
-    <aside class="nav">
-      <button class="nav-toggle" type="button" aria-expanded="false">Indice</button>
-      {nav_html(rel, key)}
-    </aside>
-    <main class="content" id="contenuto">
-      {body}
-      <footer class="colophon">Testo di lavoro, in forma semplificata. Non sostituisce le specifiche quando saranno approvate.</footer>
-    </main>
+    <div class="frame">
+      <aside class="nav">
+        <button class="nav-toggle" type="button" aria-expanded="false">Indice</button>
+        {nav_html(rel, key)}
+      </aside>
+      <main class="content" id="contenuto">
+        {crumb_html(rel, key)}
+        {body}
+        <footer class="colophon">Testo di lavoro, in forma semplificata. Non sostituisce le specifiche quando saranno approvate.</footer>
+      </main>
+    </div>
   </div>
   <script>
     var btn = document.querySelector(".nav-toggle");
@@ -83,6 +144,52 @@ def page(rel, key, title, body):
     btn.addEventListener("click", function () {{
       var open = nav.classList.toggle("is-open");
       btn.setAttribute("aria-expanded", open ? "true" : "false");
+    }});
+    document.querySelectorAll("iframe.bd-frame").forEach(function (frame) {{
+      function fit() {{
+        try {{
+          var doc = frame.contentDocument;
+          if (!doc) return;
+          frame.style.height = doc.documentElement.scrollHeight + "px";
+        }} catch (e) {{}}
+      }}
+      frame.addEventListener("load", function () {{
+        fit();
+        setTimeout(fit, 400);
+        setTimeout(fit, 1200);
+      }});
+    }});
+    document.querySelectorAll(".anteprima").forEach(function (box) {{
+      box.querySelectorAll(".viewports button").forEach(function (button) {{
+        button.addEventListener("click", function () {{
+          box.setAttribute("data-size", button.getAttribute("data-size"));
+          box.querySelectorAll(".viewports button").forEach(function (item) {{
+            item.setAttribute("aria-pressed", item === button ? "true" : "false");
+          }});
+        }});
+      }});
+    }});
+    document.querySelectorAll(".codebox").forEach(function (box) {{
+      var pre = box.querySelector("pre");
+      var wrap = box.querySelector(".code-wrap");
+      if (wrap) {{
+        wrap.addEventListener("change", function () {{
+          pre.classList.toggle("is-wrap", wrap.checked);
+        }});
+      }}
+      var copy = box.querySelector(".code-copy");
+      if (copy) {{
+        copy.addEventListener("click", function () {{
+          var lines = box.querySelectorAll(".src");
+          var text = Array.prototype.map.call(lines, function (line) {{
+            return line.textContent;
+          }}).join("\\n");
+          navigator.clipboard.writeText(text).then(function () {{
+            copy.textContent = "Copiato";
+            setTimeout(function () {{ copy.textContent = "Copia"; }}, 1500);
+          }});
+        }});
+      }}
     }});
   </script>
 </body>
@@ -109,6 +216,7 @@ HOME = r"""
   <li>Vai a <a href="accesso-unico/index.html">Accesso Unico</a> per pubblicare un servizio nel portale e distinguere le informazioni dalla procedura online.</li>
   <li>Vai a <a href="design/index.html">Design</a> per progettare siti e interfacce: trovi le regole comuni e i modelli di schede e card.</li>
   <li>Vai a <a href="design/esempi/index.html">Esempi di siti</a> per vedere homepage già online e alcuni esempi teorici.</li>
+  <li>Vai a <a href="kit/index.html">Componenti</a> per vedere header e card con Bootstrap Italia, come sul sito Prossima.</li>
 </ul>
 <p>Le tre sezioni sono collegate. Per esempio, le regole di design spiegano come presentare un servizio; le sezioni Accesso Unico e UmbriaFacile spiegano come pubblicarlo nei rispettivi canali.</p>
 <h2>Come leggere le regole di design</h2>
@@ -418,7 +526,7 @@ ESEMPI = r"""
 
 <h2>Già online</h2>
 <p>Sono siti del sistema regionale. L’immagine è un riferimento descrittivo: il sito vero può essere cambiato dopo.</p>
-
+<div class="examples">
 <figure class="example">
   <img src="../../img/esempi/insalute.jpg" alt="Homepage di Umbria in Salute, portale dei servizi sanitari.">
   <figcaption>Portale dei servizi sanitari per cittadini e operatori. <a href="https://insalute.regione.umbria.it/">insalute.regione.umbria.it</a></figcaption>
@@ -433,10 +541,11 @@ ESEMPI = r"""
   <img src="../../img/esempi/cup.jpg" alt="Homepage del CUP Umbria, prenotazioni sanitarie.">
   <figcaption>Portale operativo per prenotare visite ed esami. <a href="https://cup.regione.umbria.it/">cup.regione.umbria.it</a></figcaption>
 </figure>
+</div>
 
 <h2>Esempi teorici</h2>
 <p>Servono a vedere come lo stesso modello si adatta a soggetti diversi. I dati e i testi nelle figure sono di esempio.</p>
-
+<div class="examples">
 <figure class="example">
   <img src="../../img/esempi/agenzia.jpg" alt="Esempio teorico di homepage di un’agenzia regionale, Arpa Umbria.">
   <figcaption>Agenzia regionale. Menu adattato alle funzioni dell’ente, con ricerca in evidenza.</figcaption>
@@ -461,6 +570,7 @@ ESEMPI = r"""
   <img src="../../img/esempi/portale.jpg" alt="Esempio teorico di homepage di un portale di servizio, CURIT Umbria.">
   <figcaption>Portale di servizio, con lo sportello online tra le voci principali.</figcaption>
 </figure>
+</div>
 """
 
 NAVIGAZIONE = r"""
@@ -499,6 +609,7 @@ SCHEDE = r"""
 <p class="lead">Ogni tipo di contenuto ha una scheda completa e una card sintetica, usata negli elenchi e nelle pagine di raccolta.</p>
 <p>Quando un campo è pertinente, <span class="badge deve">devono</span> restare invariati il suo significato, la sua importanza e la sua presenza nella scheda o nella card. I campi non pertinenti non si mostrano. Nel database possono avere nomi tecnici diversi: ciò che conta è il significato.</p>
 <p>Le card dello stesso tipo, nello stesso sito, <span class="badge deve">devono</span> somigliarsi. Lo stile Bootstrap Italia <span class="badge dovrebbe">dovrebbe</span> essere quello di riferimento. Altre tipologie non elencate qui, compresi i dataset, seguono i modelli nazionali.</p>
+<p>Il markup usato sul sito Prossima, con header, menu e card già montati, è nella pagina <a href="../../kit/index.html">Componenti</a>.</p>
 <p>Tutte le schede includono, quando servono, titolo, descrizione breve, breadcrumb, indice, argomenti, data di aggiornamento e indicazione «A cura di».</p>
 <nav class="toc" aria-label="Tipologie">
   <a href="#novita">Novità</a>
@@ -828,6 +939,7 @@ PAGES = [
     ("design/esempi/index.html", "esempi", "Esempi di siti", ESEMPI),
     ("design/navigazione/index.html", "pagine", "Pagine e menu", NAVIGAZIONE),
     ("design/schede/index.html", "schede", "Schede e card", SCHEDE),
+    ("kit/index.html", "kit", "Componenti", componenti_body()),
     ("design/conformita/index.html", "verifica", "Verifica e nulla osta", CONFORMITA),
 ]
 
