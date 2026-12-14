@@ -59,6 +59,8 @@ a:hover { color: var(--green); }
   display: block;
   line-height: 0;
   flex: 0 0 auto;
+  border: 0;
+  height: auto;
 }
 
 .top .mark:first-child { width: calc(3.35rem * 292 / 97); }
@@ -311,7 +313,7 @@ ol.steps h3 { margin-top: 0; }
   padding: 0.7rem;
 }
 
-.mark {
+.mock .mark {
   width: 2rem;
   height: 2rem;
   border: 2px solid #fff;
