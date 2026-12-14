@@ -118,6 +118,8 @@ def document(fragment, sprite):
   <style>
     html, body {{ margin: 0; height: auto; background: #fff; }}
     body {{ overflow-x: hidden; }}
+    body > svg {{ position: absolute; width: 0; height: 0; overflow: hidden; }}
+    body > [class] {{ margin-top: 0 !important; }}
   </style>
 </head>
 <body>
