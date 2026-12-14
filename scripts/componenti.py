@@ -87,6 +87,56 @@ def _paint_tag(tag):
     )
 
 
+_VOID = {
+    "area", "base", "br", "col", "embed", "hr", "img", "input", "link",
+    "meta", "param", "source", "track", "wbr", "image", "use",
+}
+_TOKEN = re.compile(r"(<!--.*?-->)|(<[^>]+>)|([^<]+)", re.S)
+_ATTR_DROP = re.compile(
+    r"""\s(?:style|srcset|sizes|decoding|fetchpriority|data-cursor-ref)=(?:"[^"]*"|'[^']*')""",
+    re.S,
+)
+_WP_CLASS = re.compile(r"^(?:attachment-|size-|wp-)")
+
+
+def _tag_name(tag):
+    matched = re.match(r"</?\s*([^\s>/]+)", tag)
+    return matched.group(1).lower() if matched else ""
+
+
+def _clean_classes(tag):
+    def repl(match):
+        names = [name for name in match.group(1).split() if not _WP_CLASS.match(name)]
+        return f' class="{" ".join(names)}"' if names else ""
+
+    return re.sub(r'\sclass="([^"]*)"', repl, tag)
+
+
+def standardize(source):
+    """Markup da copiare: niente CSS in linea, niente attributi del tema WordPress."""
+    source = re.sub(r"<style\b[^>]*>.*?</style>", "", source, flags=re.S | re.I)
+    source = re.sub(r"<!--.*?-->", "", source, flags=re.S)
+    source = _ATTR_DROP.sub("", source)
+    source = re.sub(r"""\sxlink:href=(?:"[^"]*"|'[^']*')""", "", source)
+    parts = []
+    depth = 0
+    for comment, tag, text in _TOKEN.findall(source):
+        if comment or not (tag or (text and text.strip())):
+            continue
+        if text:
+            parts.append("  " * depth + " ".join(text.split()))
+            continue
+        tag = _clean_classes(" ".join(tag.split()))
+        name = _tag_name(tag)
+        closing = tag.startswith("</")
+        if closing:
+            depth = max(0, depth - 1)
+        parts.append("  " * depth + tag)
+        if not closing and name not in _VOID and not tag.endswith("/>"):
+            depth += 1
+    return "\n".join(parts)
+
+
 def _highlight(source):
     rows = []
     for number, line in enumerate(source.strip().split("\n"), start=1):
@@ -106,7 +156,7 @@ def _highlight(source):
 
 
 def _block(anchor, title, where, fragment, flush=False):
-    code = _highlight(fragment)
+    code = _highlight(standardize(fragment))
     flush_attr = ' data-flush="true"' if flush else ""
     return f"""<section class="specimen" id="{anchor}">
   <h2>{title}</h2>
@@ -129,11 +179,13 @@ def _block(anchor, title, where, fragment, flush=False):
   </div>
   <div class="codebox">
     <div class="codebox__tools">
-      <span>Codice</span>
-      <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
-      <button type="button" class="code-copy">Copia</button>
+      <button type="button" class="code-toggle" aria-expanded="false">Mostra codice</button>
+      <span class="code-extra">
+        <label><input class="code-wrap" type="checkbox"> Mostra codice a capo</label>
+        <button type="button" class="code-copy">Copia</button>
+      </span>
     </div>
-    <pre class="codebox__pre"><code>{code}</code></pre>
+    <pre class="codebox__pre" hidden><code>{code}</code></pre>
   </div>
 </section>
 """

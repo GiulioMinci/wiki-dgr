@@ -527,8 +527,29 @@ ol.steps h3 { margin-top: 0; }
   font-weight: 600;
 }
 
-.codebox__tools label {
+.code-toggle {
+  font: inherit;
+  font-weight: 700;
+  font-size: 1rem;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.code-toggle:hover { color: var(--green); }
+
+.code-extra {
+  display: none;
   margin-left: auto;
+  align-items: center;
+  gap: 1rem;
+}
+
+.codebox.is-open .code-extra { display: flex; }
+
+.codebox__tools label {
   font-weight: 400;
   font-size: 0.92rem;
   color: var(--ink);

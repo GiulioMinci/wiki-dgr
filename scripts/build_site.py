@@ -100,7 +100,7 @@ def page(rel, key, title, body):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{css}?v=8">
+  <link rel="stylesheet" href="{css}?v=9">
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -188,6 +188,15 @@ def page(rel, key, title, body):
     }});
     document.querySelectorAll(".codebox").forEach(function (box) {{
       var pre = box.querySelector("pre");
+      var toggle = box.querySelector(".code-toggle");
+      if (toggle) {{
+        toggle.addEventListener("click", function () {{
+          var open = box.classList.toggle("is-open");
+          pre.hidden = !open;
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          toggle.textContent = open ? "Nascondi codice" : "Mostra codice";
+        }});
+      }}
       var wrap = box.querySelector(".code-wrap");
       if (wrap) {{
         wrap.addEventListener("change", function () {{
