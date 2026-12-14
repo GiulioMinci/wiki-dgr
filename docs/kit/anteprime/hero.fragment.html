@@ -1,0 +1,130 @@
+<section id="hero-ricerca-agid" class="bg-grey pb-4" aria-label="Ricerca e contenuti in evidenza">
+		<style>
+.hero-ricerca-agid { position: relative; }
+.hero-ricerca-agid__credits {
+	position: absolute;
+	bottom: 10px;
+	right: 10px;
+	color: #fff;
+	text-align: right;
+	z-index: 3;
+	margin: 0;
+	font-size: 0.875rem;
+}
+.hero-ricerca-agid__credits a {
+	color: #fff;
+	text-decoration: underline;
+}
+.hero-ricerca-agid__content { z-index: 3; }
+.hero-ricerca-agid__search { background-color: #fff; }
+.autocomplete-list {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	width: 93%;
+	z-index: 1050;
+	background: #fff;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	max-height: 300px;
+	overflow-y: auto;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: none;
+}
+.autocomplete-list .list-group-item {
+	padding: 10px;
+	border-bottom: 1px solid #ddd;
+	cursor: pointer;
+}
+.autocomplete-list .list-group-item:hover,
+.autocomplete-list .list-group-item.active {
+	background-color: #e6f0f9;
+	color: #17324d;
+	font-weight: bold;
+}
+.autocomplete-list .list-group-item a {
+	color: inherit;
+	text-decoration: none;
+}
+</style>
+
+<section class="it-hero-wrapper it-hero-small-size it-dark it-overlay d-flex align-items-center hero-ricerca-agid" aria-label="Sezione in evidenza">
+	<div class="img-responsive-wrapper w-100">
+		<div class="img-responsive w-100">
+			<div class="img-wrapper w-100">
+				<img
+					src="https://prossima.regione.umbria.it/wp-content/uploads/2024/05/todi-todi-centro-storico-scaled.webp"
+					alt="Centro Storico, Todi"
+					class="img-fluid w-100"
+				>
+			</div>
+		</div>
+	</div>
+
+			<p class="hero-ricerca-agid__credits">
+							<a href="https://www.umbriatourism.it/it/search?keywords=Centro%20Storico%2C%20Todi" rel="noopener noreferrer" target="_blank">
+					Centro Storico, Todi					<span class="visually-hidden"> (si apre in una nuova finestra)</span>
+				</a>
+								</p>
+	
+	<div class="container position-absolute top-50 start-50 translate-middle hero-ricerca-agid__content">
+		<div class="row justify-content-center align-items-center">
+			<h2 class="text-white mb-4">Cosa stai cercando?</h2>
+			<div class="items-wrapper d-flex flex-wrap ms-lg-0 pb-2 d-none d-md-block">
+				<ul class="list-inline d-flex flex-wrap">
+											<li class="list-item me-3 mb-3">
+							<a class="btn btn-outline-secondary bg-white text-dark border-0" href="https://prossima.regione.umbria.it/focus/giubileo-2025/">
+								<span>Umbria Giubileo 2025</span>
+							</a>
+						</li>
+											<li class="list-item me-3 mb-3">
+							<a class="btn btn-outline-secondary bg-white text-dark border-0" href="https://prossima.regione.umbria.it/focus/le-politiche-di-coesione/">
+								<span>L&#039;Umbria, L&#039;Europa e le politiche di coesione</span>
+							</a>
+						</li>
+											<li class="list-item me-3 mb-3">
+							<a class="btn btn-outline-secondary bg-white text-dark border-0" href="https://prossima.regione.umbria.it/focus/pac-politica-agricola-comune/">
+								<span>PAC - Politica Agricola Comune</span>
+							</a>
+						</li>
+									</ul>
+			</div>
+		</div>
+
+		<div class="search-form shadow-lg p-1 mb-2 rounded hero-ricerca-agid__search">
+			<div class="col-12 d-flex justify-content-center">
+				<form class="d-flex align-items-center w-100" action="https://prossima.regione.umbria.it/" method="get" role="search">
+					<label for="autocomplete" class="visually-hidden">Cerca contenuti</label>
+					<div class="position-relative d-flex w-100 align-items-center justify-content-center">
+						<input
+							type="search"
+							class="form-control me-2"
+							placeholder="Inizia a digitare"
+							id="autocomplete"
+							name="s"
+						
+							autocomplete="off"
+							aria-autocomplete="list"
+							aria-controls="autocomplete-list"
+							aria-expanded="false"
+						>
+						<button class="btn btn-primary d-none d-md-flex align-items-center justify-content-center" type="submit">
+							Cerca						</button>
+						<ul
+							class="autocomplete-list list-group position-center"
+							id="autocomplete-list"
+							role="listbox"
+							aria-label="Suggerimenti di ricerca"
+							style="top: 100%; left: 0; z-index: 1050; display: none; width: 93%;"
+						></ul>
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+	</section>

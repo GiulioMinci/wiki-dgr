@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/style.css?v=7">
+  <link rel="stylesheet" href="../../css/style.css?v=8">
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -117,19 +117,35 @@
       var open = nav.classList.toggle("is-open");
       btn.setAttribute("aria-expanded", open ? "true" : "false");
     });
+    function fitFrame(frame) {
+      try {
+        var doc = frame.contentDocument;
+        if (!doc || !doc.body) return;
+        var box = frame.parentElement;
+        var preview = frame.closest(".anteprima");
+        var size = preview.getAttribute("data-size") || "full";
+        var inner = size === "mobile" ? 360 : size === "tablet" ? 768 : 1280;
+        var avail = box.clientWidth;
+        if (!avail) return;
+        frame.style.width = inner + "px";
+        frame.style.height = "2400px";
+        var h = doc.body.scrollHeight;
+        var scale = inner > avail ? avail / inner : 1;
+        frame.style.height = h + "px";
+        frame.style.transformOrigin = "top left";
+        frame.style.transform = "scale(" + scale + ")";
+        box.style.height = Math.ceil(h * scale) + "px";
+      } catch (e) {}
+    }
     document.querySelectorAll("iframe.bd-frame").forEach(function (frame) {
-      function fit() {
-        try {
-          var doc = frame.contentDocument;
-          if (!doc) return;
-          frame.style.height = doc.documentElement.scrollHeight + "px";
-        } catch (e) {}
-      }
       frame.addEventListener("load", function () {
-        fit();
-        setTimeout(fit, 400);
-        setTimeout(fit, 1200);
+        fitFrame(frame);
+        setTimeout(function () { fitFrame(frame); }, 400);
+        setTimeout(function () { fitFrame(frame); }, 1200);
       });
+    });
+    window.addEventListener("resize", function () {
+      document.querySelectorAll("iframe.bd-frame").forEach(fitFrame);
     });
     document.querySelectorAll(".anteprima").forEach(function (box) {
       box.querySelectorAll(".viewports button").forEach(function (button) {
@@ -138,6 +154,7 @@
           box.querySelectorAll(".viewports button").forEach(function (item) {
             item.setAttribute("aria-pressed", item === button ? "true" : "false");
           });
+          fitFrame(box.querySelector("iframe"));
         });
       });
     });

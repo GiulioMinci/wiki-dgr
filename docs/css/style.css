@@ -495,20 +495,26 @@ ol.steps h3 { margin-top: 0; }
 .anteprima[data-flush="true"] .anteprima__stage { padding: 0; }
 
 .anteprima__frame {
+  position: relative;
   background: #fff;
   margin: 0 auto;
+  width: 100%;
   max-width: 100%;
+  overflow: hidden;
 }
 
 .anteprima[data-size="mobile"] .anteprima__frame { max-width: 360px; }
 .anteprima[data-size="tablet"] .anteprima__frame { max-width: 768px; }
 
 .anteprima iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
   display: block;
-  width: 100%;
+  width: 1280px;
+  height: 1px;
   border: 0;
   background: #fff;
-  min-height: 4.5rem;
 }
 
 .codebox { margin-top: 0.85rem; }
