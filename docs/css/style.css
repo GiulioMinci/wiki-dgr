@@ -55,6 +55,13 @@ a:hover { color: var(--green); }
 
 .top a { color: #fff; text-decoration: none; }
 
+.top .brands {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  flex: none;
+}
+
 .top .mark {
   display: block;
   line-height: 0;
@@ -63,21 +70,21 @@ a:hover { color: var(--green); }
   height: auto;
 }
 
-.top .mark:first-child { width: calc(3.35rem * 292 / 97); }
-.top .mark:last-child { width: calc(3.35rem * 174 / 97); }
-
 .top .mark img {
   display: block;
-  width: 100%;
   height: 3.35rem;
+  width: auto;
 }
+
+.top .mark img.regione { width: calc(3.35rem * 292 / 97); }
+.top .mark img.agenda { width: calc(3.35rem * 174 / 97); }
 
 .top .sitename {
   font-weight: 600;
-  text-align: center;
+  text-align: right;
   line-height: 1.2;
   font-size: 1.05rem;
-  flex: 1;
+  margin-left: auto;
   min-width: 0;
 }
 
@@ -391,9 +398,10 @@ footer.colophon {
 
 @media (max-width: 860px) {
   .top { gap: 0.4rem; padding: 0.3rem 0.45rem; min-height: 3.4rem; }
-  .top .mark:first-child { width: calc(2.35rem * 292 / 97); }
-  .top .mark:last-child { width: calc(2.35rem * 174 / 97); }
+  .top .brands { gap: 0.55rem; }
   .top .mark img { height: 2.35rem; }
+  .top .mark img.regione { width: calc(2.35rem * 292 / 97); }
+  .top .mark img.agenda { width: calc(2.35rem * 174 / 97); }
   .top .sitename { font-size: 0.82rem; }
 
   .shell { display: block; }

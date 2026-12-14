@@ -55,14 +55,16 @@ def page(rel, key, title, body):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{css}?v=2">
+  <link rel="stylesheet" href="{css}?v=3">
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
   <header class="top">
-    <a class="mark" href="{home}"><img class="regione" src="{logo_regione}" alt="Regione Umbria, Giunta regionale"></a>
+    <div class="brands">
+      <a class="mark" href="{home}"><img class="regione" src="{logo_regione}" alt="Regione Umbria, Giunta regionale"></a>
+      <a class="mark" href="{home}"><img class="agenda" src="{logo_agenda}" alt="Agenda digitale dell'Umbria 2030"></a>
+    </div>
     <a class="sitename" href="{home}">Siti e servizi digitali</a>
-    <a class="mark" href="{home}"><img class="agenda" src="{logo_agenda}" alt="Agenda digitale dell'Umbria 2030"></a>
   </header>
   <div class="shell">
     <aside class="nav">
