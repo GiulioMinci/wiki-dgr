@@ -128,17 +128,9 @@ def document(fragment, sprite):
 """
 
 
-WRAPS = {
-    "titolo-sezione": '<div class="container py-4">@@</div>',
-    "novita": '<div class="container py-4"><div class="row"><div class="col-12 col-lg-4">@@</div></div></div>',
-    "leggi-tutte": '<div class="container py-3">@@</div>',
-    "breadcrumb": '<div class="container py-3">@@</div>',
-    "servizio": '<div class="container py-4"><div class="row"><div class="col-12 col-lg-6">@@</div></div></div>',
-    "documento": '<div class="container py-4">@@</div>',
-    "progetto": '<div class="container py-4"><div class="row"><div class="col-12 col-lg-4">@@</div></div></div>',
-    "persona": '<div class="container py-4"><div class="row"><div class="col-12 col-lg-6">@@</div></div></div>',
-    "valutazione": '<div class="container py-4">@@</div>',
-}
+def inner_card(fragment, tag_name, class_name):
+    found = first(fragment, lambda tag, attrs: tag == tag_name and has_class(attrs, class_name))
+    return clean(found) if found else fragment
 
 
 def main():
@@ -228,13 +220,22 @@ def main():
     if bits:
         pieces["pulsanti"] = '<div class="d-flex flex-wrap align-items-center gap-3 p-3">' + "".join(bits) + "</div>"
 
+    CARD_ROOT = {
+        "servizio": ("div", "card-wrapper"),
+        "focus": ("div", "card-wrapper"),
+        "campagna": ("a", "card-wrapper"),
+        "argomento": ("div", "shadow"),
+    }
+    for key, (tag_name, class_name) in CARD_ROOT.items():
+        if pieces.get(key):
+            pieces[key] = inner_card(pieces[key], tag_name, class_name)
+
     OUT.mkdir(parents=True, exist_ok=True)
     for key, fragment in pieces.items():
         print(key, len(fragment))
         if not fragment:
             continue
-        shown = WRAPS[key].replace("@@", fragment) if key in WRAPS else fragment
-        (OUT / f"{key}.html").write_text(document(shown, sprite), encoding="utf-8")
+        (OUT / f"{key}.html").write_text(document(fragment, sprite), encoding="utf-8")
         (OUT / f"{key}.fragment.html").write_text(fragment, encoding="utf-8")
 
 
